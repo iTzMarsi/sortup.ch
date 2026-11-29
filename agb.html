@@ -27,7 +27,7 @@ nav.toc{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0} 
 <p>Stand: 27. November 2026.</p>
 <nav class="toc"><b>Inhalt</b><ol><li><a href="#geltungsbereich-und-anbieter">Geltungsbereich und Anbieter</a></li><li><a href="#was-sortup-leistet">Was SortUp leistet</a></li><li><a href="#nutzungsrecht">Nutzungsrecht</a></li><li><a href="#abos-und-kaeufe">Abos und Käufe</a></li><li><a href="#rueckerstattung">Rückerstattung</a></li><li><a href="#alter-und-minderjaehrige">Alter und Minderjährige</a></li><li><a href="#preisschaetzungen-ohne-gewaehr">Preisschätzungen ohne Gewähr</a></li><li><a href="#daten-von-dritten">Daten von Dritten</a></li><li><a href="#marken-und-keine-verbindung-zu-rechteinhabern">Marken und keine Verbindung zu Rechteinhabern</a></li><li><a href="#verfuegbarkeit-und-weiterentwicklung">Verfügbarkeit und Weiterentwicklung</a></li><li><a href="#deine-verantwortung">Deine Verantwortung</a></li><li><a href="#haftung">Haftung</a></li><li><a href="#zusaetzliche-bestimmungen-fuer-apple-geraete">Zusätzliche Bestimmungen für Apple-Geräte</a></li><li><a href="#datenschutz">Datenschutz</a></li><li><a href="#aenderungen-dieser-bedingungen">Änderungen dieser Bedingungen</a></li><li><a href="#anwendbares-recht-und-gerichtsstand">Anwendbares Recht und Gerichtsstand</a></li></ol></nav>
 <h2 id="geltungsbereich-und-anbieter">1. Geltungsbereich und Anbieter</h2>
-<p>Diese Nutzungsbedingungen gelten für die App SortUp für Android und iOS. Anbieter und dein Vertragspartner ist Sören Rechberger, Einzelunternehmer, Büelhofstrasse 44, 8405 Winterthur, Schweiz («wir»). Kontakt: <a href="mailto:support@sortup.ch">support@sortup.ch</a>. Mit der Bestätigung beim ersten Start bzw. mit der Nutzung der App akzeptierst du diese Bedingungen. Du findest sie jederzeit in der App und auf <a href="agb.html">sortup.ch/agb</a>. Für den Kaufvorgang und die Zahlung gelten zusätzlich die Bedingungen von Google Play bzw. des Apple App Store.</p>
+<p>Diese Nutzungsbedingungen gelten für die App SortUp für Android und iOS. Anbieter und dein Vertragspartner ist Sören Rechberger, Einzelunternehmer, Büelhofstrasse 44, 8405 Winterthur, Schweiz («wir»). Kontakt: <a href="mailto:support@sortup.ch">support@sortup.ch</a>. Mit der Bestätigung beim ersten Start akzeptierst du diese Bedingungen. Ändern sie sich wesentlich, bitten wir dich in der App erneut um deine Zustimmung. Du findest sie jederzeit in der App und auf <a href="agb.html">sortup.ch/agb</a>. Für den Kaufvorgang und die Zahlung gelten zusätzlich die Bedingungen von Google Play bzw. des Apple App Store.</p>
 <h2 id="was-sortup-leistet">2. Was SortUp leistet</h2>
 <p>SortUp erkennt Sammelkarten (Yu-Gi-Oh!, Pokémon international und japanisch) per Kamera, schätzt ihren Preis in CHF und sortiert sie in drei Stapel: Bulk, Lot und Einzeln. Die App funktioniert grundsätzlich offline. Für die Aktualisierung von Karten-, Preis- und Kursdaten braucht sie eine Internetverbindung.</p>
 <ul>
@@ -64,8 +64,10 @@ nav.toc{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0} 
 <p><strong>So entsteht die Schätzung</strong></p>
 <ul>
 <li>Grundlage ist der öffentliche Price Guide von Cardmarket. Verwendet wird der Mittelwert aus dem Durchschnittspreis der letzten 7 Tage und dem Tiefstpreis.</li>
-<li>Bei Pokémon gilt der Preis pro Druck. Bei Yu-Gi-Oh! gilt die günstigste Cardmarket-Fassung pro Kartenname. Für höhere Raritäten nehmen wir den US-Preis von TCGplayer (über YGOPRODeck), wenn dieser höher ist.</li>
-<li>In CHF umgerechnet wird mit Referenzkursen der Europäischen Zentralbank, die an Arbeitstagen einmal täglich veröffentlicht werden, ersatzweise mit Kursen von ExchangeRate-API.</li>
+<li>Bei Pokémon gilt der Preis pro Druck.</li>
+<li>Bei Yu-Gi-Oh! gilt grundsätzlich der Cardmarket-Preis. Hat ein Set-Code mehrere Raritäten, gilt jede Rarität als «höher», deren TCGplayer-Preis über dem der günstigsten Rarität desselben Codes liegt. Für eine solche Rarität nehmen wir den US-Preis von TCGplayer (über YGOPRODeck, umgerechnet aus USD), aber nur, wenn er über dem Cardmarket-Preis liegt. Für die günstigste Rarität und für Karten mit nur einer Rarität gilt immer der Cardmarket-Preis. Wählst du keine Rarität, zählt die günstigste Rarität mit Preis.</li>
+<li>Hat eine Karte keinen Preis, kommt sie in den Stapel Bulk. Im Scanner und im CSV-Export steht dann der Hinweis «Preis fehlt – auf Cardmarket prüfen».</li>
+<li>In CHF umgerechnet wird mit Referenzkursen der Europäischen Zentralbank, die an Arbeitstagen einmal täglich veröffentlicht werden. Sind keine neuen Kurse erhältlich, gilt der zuletzt gespeicherte Kurs.</li>
 <li>Die Preise sind nur so aktuell wie das letzte Daten-Update in der App.</li>
 </ul>
 <p><strong>Warum der tatsächliche Wert abweichen kann</strong></p>
@@ -82,7 +84,7 @@ nav.toc{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0} 
 <li><strong>YGOPRODeck:</strong> Yu-Gi-Oh!-Kartendaten und US-Preise von TCGplayer</li>
 <li><strong>TCGdex:</strong> Pokémon-Kartendaten</li>
 <li><strong>Cardmarket:</strong> öffentlicher Price Guide</li>
-<li><strong>Frankfurter</strong> bzw. <strong>ExchangeRate-API:</strong> Wechselkurse</li>
+<li><strong>Frankfurter:</strong> Wechselkurse der Europäischen Zentralbank</li>
 </ul>
 <p>Diese Anbieter stellen ihre Daten selbst bereit. Auf Inhalt, Qualität und Verfügbarkeit haben wir keinen Einfluss. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Gewähr. Die Anbieter können ihre Daten jederzeit ändern, einschränken oder einstellen, auch ohne Vorankündigung. Dann können einzelne Funktionen vorübergehend oder dauerhaft wegfallen. Die Rechte an den Daten liegen bei den Anbietern bzw. deren Rechteinhabern. Dass wir einen Anbieter nennen, bedeutet keine Partnerschaft und keine Empfehlung durch diesen Anbieter.</p>
 <h2 id="marken-und-keine-verbindung-zu-rechteinhabern">9. Marken und keine Verbindung zu Rechteinhabern</h2>
@@ -96,7 +98,7 @@ nav.toc{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0} 
 </ul>
 <p>Rechteinhaber, die einen Inhalt beanstanden möchten, erreichen uns unter <a href="mailto:support@sortup.ch">support@sortup.ch</a>.</p>
 <h2 id="verfuegbarkeit-und-weiterentwicklung">10. Verfügbarkeit und Weiterentwicklung</h2>
-<p>Wir bemühen uns um einen störungsfreien Betrieb, garantieren aber keine ununterbrochene Verfügbarkeit, insbesondere nicht für Datenquellen und Stores von Dritten. Wir dürfen die App weiterentwickeln und Funktionen ändern, solange der Kern der bezahlten Leistung erhalten bleibt. Stellen wir die App ein, kündigen wir das mindestens 30 Tage im Voraus an und beenden die automatische Verlängerung der Abos. Fällt eine wesentliche Funktion eines bezahlten Abos dauerhaft weg oder stellen wir die App ein, kannst du dein Abo beenden. Für bereits bezahlte, nicht genutzte Zeiträume erstatten wir dir den anteiligen Betrag, über den Store, soweit er das zulässt, sonst auf anderem Weg.</p>
+<p>Wir bemühen uns um einen störungsfreien Betrieb, garantieren aber keine ununterbrochene Verfügbarkeit, insbesondere nicht für Datenquellen und Stores von Dritten. Wir dürfen die App weiterentwickeln und Funktionen ändern, solange die in Ziffer 2 genannten Funktionen deines Abos erhalten bleiben. Stellen wir die App ein, kündigen wir das mindestens 30 Tage im Voraus an und beenden die automatische Verlängerung der Abos. Fällt eine wesentliche Funktion eines bezahlten Abos dauerhaft weg oder stellen wir die App ein, kannst du dein Abo beenden. Für bereits bezahlte, nicht genutzte Zeiträume erstatten wir dir den anteiligen Betrag, über den Store, soweit er das zulässt, sonst auf anderem Weg.</p>
 <h2 id="deine-verantwortung">11. Deine Verantwortung</h2>
 <p>Du nutzt die App rechtmässig und auf eigene Verantwortung. Deine Sammlungsdaten liegen nur auf deinem Gerät. Für Sicherungen, zum Beispiel per CSV-Export, bist du selbst verantwortlich.</p>
 <h2 id="haftung">12. Haftung</h2>
