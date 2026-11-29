@@ -453,13 +453,16 @@ details a{color:var(--cyan)}
 @media (max-width:860px){.wl{grid-template-columns:1fr}.wl-main{padding:26px 22px 22px}}
 @media (max-width:460px){.wl-form .chunky{flex:1 1 100%}}
 
-/* ---------- Ei / Schluss ---------- */
+/* ---------- Booster-Pack (früher Ei) / Schluss ---------- */
 .final{text-align:center;padding:100px 0 110px}
 .egg-stage{width:220px;height:220px;margin:10px auto 0;position:relative;cursor:pointer}
 .egg-stage svg{position:absolute;inset:0;width:100%;height:100%}
 .egg-stage .hl{opacity:0;transform:scale(.4) translateY(30px);transition:all .6s var(--pop)}
 .egg-stage.hatched .hl{opacity:1;transform:none}
-.egg-stage.hatched .egg{opacity:0;transform:translateY(-40px) rotate(20deg) scale(.8);transition:all .5s}
+.egg-stage.hatched .egg{opacity:0;transition:opacity .35s .35s}
+.egg .pk-top{transform-box:fill-box;transform-origin:50% 100%;transition:transform .55s cubic-bezier(.3,.7,.4,1),opacity .55s}
+.egg-stage.hatched .pk-top{transform:translate(30%,-170%) rotate(38deg);opacity:0}
+.egg .pk-dash{transition:opacity .2s}
 .egg.wob{animation:wob .5s ease-in-out}
 @keyframes wob{25%{rotate:-8deg}75%{rotate:8deg}}
 .egg{transform-origin:50% 93%}
@@ -741,18 +744,40 @@ footer .disc{max-width:860px;line-height:1.6}
             <p class="sub">Trag deine E-Mail ein. Wir schreiben dir, sobald du SortUp im App Store oder bei Google Play laden kannst. Sonst nichts.</p>
           </div>
           <div class="eggcol">
-            <div class="egg-stage" id="egg" role="button" tabindex="0" aria-label="Ei antippen">
+            <div class="egg-stage" id="egg" role="button" tabindex="0" aria-label="Booster-Pack aufreissen">
       <svg class="egg" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><linearGradient id="eggG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F3FF"/><stop offset=".5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
-        <ellipse cx="100" cy="190" rx="45" ry="6" fill="#000" opacity=".28"/>
-        <path d="M100 40C140 40 160 100 160 128C160 162 134 186 100 186C66 186 40 162 40 128C40 100 60 40 100 40Z" fill="url(#eggG)"/>
-        <g fill="#FBBF24" opacity=".85"><circle cx="78" cy="70" r="7"/><circle cx="122" cy="88" r="9"/><circle cx="70" cy="150" r="8"/><circle cx="128" cy="156" r="6"/><circle cx="100" cy="128" r="5"/></g>
-        <path d="M100 40C140 40 160 100 160 128C160 162 134 186 100 186C66 186 40 162 40 128C40 100 60 40 100 40Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="3"/>
-        <path id="crack" d="M42 118L54 108L64 122L76 106L88 124L100 106L112 124L124 106L136 122L148 108L158 118" fill="none" stroke="#4C1D95" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" style="transition:stroke-dashoffset .4s"/>
+        <defs>
+          <linearGradient id="pkFoil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B79CFF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+          <linearGradient id="pkHolo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67E8F9"/><stop offset=".5" stop-color="#F9A8D4"/><stop offset="1" stop-color="#FDE68A"/></linearGradient>
+          <linearGradient id="pkCoin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+          <clipPath id="pkClip"><path d="M54 40 L57.83 34 L61.67 40 L65.5 34 L69.33 40 L73.17 34 L77 40 L80.83 34 L84.67 40 L88.5 34 L92.33 40 L96.17 34 L100 40 L103.83 34 L107.67 40 L111.5 34 L115.33 40 L119.17 34 L123 40 L126.83 34 L130.67 40 L134.5 34 L138.33 40 L142.17 34 L146 40 L146 180 L142.17 186 L138.33 180 L134.5 186 L130.67 180 L126.83 186 L123 180 L119.17 186 L115.33 180 L111.5 186 L107.67 180 L103.83 186 L100 180 L96.17 186 L92.33 180 L88.5 186 L84.67 180 L80.83 186 L77 180 L73.17 186 L69.33 180 L65.5 186 L61.67 180 L57.83 186 L54 180Z"/></clipPath>
+          <clipPath id="pkAbove"><path d="M0 0 L200 0 L200 57 L146 57 L136.8 63 L127.6 57 L118.4 63 L109.2 57 L100 63 L90.8 57 L81.6 63 L72.4 57 L63.2 63 L54 57 L0 57 Z"/></clipPath>
+          <clipPath id="pkBelow"><path d="M0 57 L54 57 L63.2 63 L72.4 57 L81.6 63 L90.8 57 L100 63 L109.2 57 L118.4 63 L127.6 57 L136.8 63 L146 57 L200 57 L200 200 L0 200 Z"/></clipPath>
+          <g id="pkArt"><g clip-path="url(#pkClip)">
+<rect x="54" y="34" width="92" height="152" fill="url(#pkFoil)"/>
+<path d="M54 132L146 78L146 100L54 154Z" fill="url(#pkHolo)" opacity=".32"/>
+<rect x="54" y="34" width="92" height="14" fill="#5B21B6"/><rect x="54" y="172" width="92" height="14" fill="#5B21B6"/>
+<path d="M59 36V47M59 173V184M65 36V47M65 173V184M71 36V47M71 173V184M77 36V47M77 173V184M83 36V47M83 173V184M89 36V47M89 173V184M95 36V47M95 173V184M101 36V47M101 173V184M107 36V47M107 173V184M113 36V47M113 173V184M119 36V47M119 173V184M125 36V47M125 173V184M131 36V47M131 173V184M137 36V47M137 173V184M143 36V47M143 173V184" stroke="#fff" stroke-opacity=".16" stroke-width="1.4"/>
+<rect x="54" y="150" width="92" height="10" fill="#FBBF24"/><rect x="54" y="150" width="92" height="2.5" fill="#FDE68A"/>
+<rect x="61" y="70" width="6" height="70" rx="3" fill="#fff" opacity=".35"/>
+</g>
+<circle cx="100" cy="110.5" r="25" fill="#D97706"/><circle cx="100" cy="108" r="25" fill="url(#pkCoin)"/>
+<circle cx="100" cy="108" r="18" fill="none" stroke="#D97706" stroke-opacity=".7" stroke-width="2"/>
+<path d="M100 96Q103.36 104.64 112 108Q103.36 111.36 100 120Q96.64 111.36 88 108Q96.64 104.64 100 96Z" fill="#6D28D9"/>
+<ellipse cx="91" cy="96" rx="4.5" ry="2.25" fill="#fff" opacity=".55"/>
+<path d="M129 131Q130.4 134.6 134 136Q130.4 137.4 129 141Q127.6 137.4 124 136Q127.6 134.6 129 131Z" fill="#FDE68A"/><path d="M70 76.4Q71.01 78.99 73.6 80Q71.01 81.01 70 83.6Q68.99 81.01 66.4 80Q68.99 78.99 70 76.4Z" fill="#fff" opacity=".8"/>
+<path d="M54 40 L57.83 34 L61.67 40 L65.5 34 L69.33 40 L73.17 34 L77 40 L80.83 34 L84.67 40 L88.5 34 L92.33 40 L96.17 34 L100 40 L103.83 34 L107.67 40 L111.5 34 L115.33 40 L119.17 34 L123 40 L126.83 34 L130.67 40 L134.5 34 L138.33 40 L142.17 34 L146 40 L146 180 L142.17 186 L138.33 180 L134.5 186 L130.67 180 L126.83 186 L123 180 L119.17 186 L115.33 180 L111.5 186 L107.67 180 L103.83 186 L100 180 L96.17 186 L92.33 180 L88.5 186 L84.67 180 L80.83 186 L77 180 L73.17 186 L69.33 180 L65.5 186 L61.67 180 L57.83 186 L54 180Z" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2.5" stroke-linejoin="round"/></g>
+        </defs>
+        <ellipse cx="100" cy="192" rx="48" ry="6" fill="#000" opacity=".28"/>
+        <g class="pk-body"><use href="#pkArt" clip-path="url(#pkBelow)"/></g>
+        <g class="pk-top"><use href="#pkArt" clip-path="url(#pkAbove)"/></g>
+        <path class="pk-notch" d="M53.5 56L59 60L53.5 64Z" fill="#0F1020"/>
+        <path class="pk-dash" d="M54 57 L63.2 63 L72.4 57 L81.6 63 L90.8 57 L100 63 L109.2 57 L118.4 63 L127.6 57 L136.8 63 L146 57" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4.5 4.5"/>
+        <path id="crack" d="M54 57 L63.2 63 L72.4 57 L81.6 63 L90.8 57 L100 63 L109.2 57 L118.4 63 L127.6 57 L136.8 63 L146 57" fill="none" stroke="#3B1A78" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" style="transition:stroke-dashoffset .4s"/>
       </svg>
       <span data-hortli="excited" data-crown></span>
     </div>
-            <p class="egg-hint" id="eggHint">Tipp aufs Ei</p>
+            <p class="egg-hint" id="eggHint">Reiss das Pack auf</p>
           </div>
         </div>
         <form id="wlForm" class="wl-form" novalidate>
@@ -1199,7 +1224,7 @@ const shots = document.getElementById('shots');
 document.querySelectorAll('.shots-nav button').forEach(b => b.addEventListener('click', () => shots.scrollBy({ left: +b.dataset.dir * 342, behavior: 'smooth' })));
 
 /* =========================================================
-   Ei schlüpfen lassen
+   Booster-Pack aufreissen, Hortli springt raus (früher: Ei)
    ========================================================= */
 const egg = document.getElementById('egg'); let taps = 0;
 function tapEgg() {
@@ -1207,6 +1232,7 @@ function tapEgg() {
   taps++;
   const e = egg.querySelector('.egg'); e.classList.remove('wob'); void e.getBoundingClientRect(); e.classList.add('wob');
   document.getElementById('crack').style.strokeDashoffset = 200 - taps * 70;
+  e.querySelector('.pk-dash').style.opacity = 0;
   const hints = ['Nochmal!', 'Fast …', ''];
   document.getElementById('eggHint').textContent = hints[taps - 1] ?? '';
   if (taps >= 3) {
