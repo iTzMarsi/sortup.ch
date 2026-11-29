@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SortUp – Sammelkarten blitzschnell nach Wert sortieren</title>
-<meta name="description" content="Handy über die Karte halten, SortUp liest den Set-Code und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Ohne Konto, deine Sammlung bleibt auf deinem Handy.">
+<meta name="description" content="Handy über die Karte halten, SortUp liest Set-Code oder Kartennummer und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Deine Sammlung bleibt auf deinem Handy.">
 <meta name="theme-color" content="#0F1020">
 <meta property="og:title" content="SortUp – Sortier deinen Hort. Blitzschnell.">
-<meta property="og:description" content="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Jetzt auf die Beta-Warteliste.">
+<meta property="og:description" content="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Start im Januar 2027, jetzt auf die Warteliste.">
 <link rel="canonical" href="https://sortup.ch/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sortup.ch/">
@@ -248,6 +248,10 @@ nav .links a:hover{color:var(--text)}
 .badges{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em}
 .badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.25em;padding:.6em .3em .5em;border-radius:1em;background:var(--surface);border:1px solid var(--stroke)}
 .badge .em{width:2.6em;height:2.6em;border-radius:.8em;display:grid;place-items:center;font-size:1.3em;border:.14em solid}
+.badge .em .su{width:1.35em;height:1.35em}
+.chip .su{width:1.1em;height:1.1em}
+.streak .fl .su{width:1.1em;height:1.1em}
+.ttl h4 .su{width:1.05em;height:1.05em}
 .badge b{font-size:.7em;font-weight:900;line-height:1.15}
 .badge small{font-size:.55em;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
 .badge.c .em{border-color:#94A3B8;background:rgba(148,163,184,.15)}.badge.c small{color:#94A3B8}
@@ -256,7 +260,7 @@ nav .links a:hover{color:var(--text)}
 .badge.ur .em{border-color:var(--gold);background:rgba(251,191,36,.16)}.badge.ur small{color:var(--gold)}
 .badge.sec .em{border-color:transparent;background:var(--holo) border-box;background-size:300%;animation:holoMove 4s linear infinite}
 .badge.sec small{background:var(--holo);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoMove 4s linear infinite}
-.badge.lock{opacity:.4}.badge.lock .em{border-color:var(--stroke);background:var(--surface2);filter:grayscale(1)}
+.badge.lock{opacity:.45}.badge.lock .em{border-color:var(--stroke);background:var(--surface2);filter:grayscale(1)}
 .streak{display:flex;align-items:center;gap:.6em}
 .streak .fl{font-size:2em;filter:drop-shadow(0 0 .4em rgba(255,159,28,.7))}
 .streak b{font-weight:900;display:block}
@@ -366,7 +370,7 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 .mode-vis{width:180px;height:180px;display:grid;place-items:center;position:relative}
 .mode-vis > *{position:absolute;inset:0;transition:opacity .35s,transform .45s var(--pop)}
 .mode-vis .tool{opacity:0;transform:scale(.6)}
-.mode.is-tool .mode-vis .hl{opacity:0;transform:scale(.6) rotate(-10deg)}
+.mode.is-tool .mode-vis .hl{opacity:.32;filter:grayscale(1);transform:scale(.42) translate(62%,62%)}
 .mode.is-tool .mode-vis .tool{opacity:1;transform:none}
 .switch{display:inline-flex;align-items:center;gap:14px;margin-top:20px;font-weight:900;cursor:pointer;user-select:none}
 .switch .t{width:64px;height:36px;border-radius:99px;background:var(--primary);position:relative;box-shadow:inset 0 2px 6px rgba(0,0,0,.3);transition:background .25s}
@@ -376,13 +380,12 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 @media (max-width:700px){.mode{grid-template-columns:1fr;text-align:center;padding:28px 22px}.mode-vis{margin:0 auto}}
 
 /* Features */
-.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px;max-width:900px;margin-left:auto;margin-right:auto}
 .feat{background:var(--surface);border:1px solid var(--stroke);border-radius:var(--r-lg);padding:24px;transition:transform .25s var(--pop),border-color .25s}
 .feat:hover{transform:translateY(-4px);border-color:var(--primary)}
 .feat .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:16px;font-size:24px;background:var(--surface2);border:1px solid var(--stroke)}
 .feat h3{font-size:19px;font-weight:900;margin-bottom:6px}
 .feat p{color:var(--dim);font-weight:600;font-size:15.5px}
-@media (max-width:900px){.feats{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.feats{grid-template-columns:1fr}}
 
 /* Stufen */
@@ -411,8 +414,19 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{color:var(--dim);font-weight:600;margin-top:10px}
 details a{color:var(--cyan)}
 
+/* Hortli-Icons (inline SVG) */
+.su{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.28em;flex:none}
+.su svg{display:block;width:100%;height:100%}
+.feat .ic .su{width:34px;height:34px}
+.xr .bi .su{width:22px;height:22px;vertical-align:middle}
+.bubble .su,.sbub .su{margin-left:.25em}
+
 /* Warteliste + Messe */
 .wl{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:stretch}
+.wl-top{display:grid;grid-template-columns:1fr 150px;gap:18px;align-items:center}
+.wl-top .egg-stage{width:150px;height:150px;margin:0}
+.wl-top .egg-hint{text-align:center;margin-top:0;font-size:14px}
+@media (max-width:560px){.wl-top{grid-template-columns:1fr}.wl-top .eggcol{order:-1;justify-self:center}}
 .wl-main{background:linear-gradient(135deg,rgba(139,92,246,.22),var(--surface) 60%);border:1.5px solid rgba(167,139,250,.5);border-radius:var(--r-xl);padding:34px 34px 28px;box-shadow:0 10px 0 #0b0c1c}
 .wl-form{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
 .wl-form input[type=email],.wl-form select{font:inherit;font-weight:800;font-size:16px;color:var(--text);background:var(--bg);border:1.5px solid var(--stroke);border-radius:var(--r-md);padding:14px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
@@ -429,11 +443,15 @@ details a{color:var(--cyan)}
 .wl-fine{color:var(--mute);font-size:14px;font-weight:600;margin-top:6px}
 .wl-fine a{color:var(--dim)}
 .messe{display:flex;flex-direction:column;justify-content:center;gap:14px;background:linear-gradient(160deg,rgba(251,191,36,.16),var(--surface) 65%);border:1.5px solid rgba(251,191,36,.45);border-radius:var(--r-xl);padding:28px;box-shadow:0 10px 0 #0b0c1c}
-.messe .hl{width:110px}
+.messe .dates{display:grid;gap:10px;margin-top:14px}
+.messe .date{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:rgba(0,0,0,.22);border:1px solid rgba(251,191,36,.3)}
+.messe .date b.d{flex:none;width:74px;text-align:center;font-size:13px;line-height:1.15;color:var(--gold);font-weight:900}
+.messe .date span{font-weight:700;color:var(--dim);font-size:14.5px;line-height:1.35}
+.messe .date span strong{color:var(--text)}
 .messe h3{font-size:24px;font-weight:900;margin:6px 0 8px;line-height:1.15}
 .messe p{color:var(--dim);font-weight:600}
-@media (max-width:860px){.wl{grid-template-columns:1fr}.wl-main{padding:26px 22px 22px}.messe{flex-direction:row;align-items:center}.messe .hl{width:90px;flex:none}}
-@media (max-width:460px){.messe{flex-direction:column;align-items:flex-start}.wl-form .chunky{flex:1 1 100%}}
+@media (max-width:860px){.wl{grid-template-columns:1fr}.wl-main{padding:26px 22px 22px}}
+@media (max-width:460px){.wl-form .chunky{flex:1 1 100%}}
 
 /* ---------- Ei / Schluss ---------- */
 .final{text-align:center;padding:100px 0 110px}
@@ -510,7 +528,7 @@ footer .disc{max-width:860px;line-height:1.6}
       <a href="#stufen">Stufen</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="chunky small" href="#warteliste">Beta-Warteliste</a>
+    <a class="chunky small" href="#warteliste">Benachrichtige mich</a>
   </div>
 </nav>
 
@@ -521,24 +539,16 @@ footer .disc{max-width:860px;line-height:1.6}
     <div>
       <span class="tag"><i></i>Für Yu-Gi-Oh! &amp; Pokémon TCG</span>
       <h1>Sortier deinen Hort.<br><span class="holo-text">Blitzschnell.</span></h1>
-      <p class="lead">Halt das Handy über die Karte – SortUp liest den Set-Code, kennt den Preis und zeigt dir sofort den Stapel: <b>Bulk, Lot oder Einzeln</b>. Kein Antippen, kein Konto – und deine Sammlung bleibt auf deinem Handy.</p>
+      <p class="lead">Halt das Handy über die Karte. SortUp liest Set-Code oder Kartennummer, kennt den Preis und zeigt dir sofort den Stapel: <b>Bulk, Lot oder Einzeln</b>. Deine Sammlung bleibt dabei auf deinem Handy.</p>
       <div class="cta-row">
-        <button class="chunky dark store" data-store="ios" type="button">
-          <span class="soon">BALD</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
-          <span><small>Bald im</small><b>App Store</b></span>
-        </button>
-        <button class="chunky dark store" data-store="android" type="button">
-          <span class="soon">BALD</span>
-          <svg viewBox="0 0 24 24"><path d="M5 3.2v17.6c0 .6.7 1 1.2.7l14.6-8.8c.5-.3.5-1.1 0-1.4L6.2 2.5C5.7 2.2 5 2.6 5 3.2z" fill="url(#gp)"/><defs><linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".45" stop-color="#2EE59D"/><stop offset=".75" stop-color="#FFC93C"/><stop offset="1" stop-color="#FF5A5F"/></linearGradient></defs></svg>
-          <span><small>Bald bei</small><b>Google Play</b></span>
-        </button>
+        <a class="chunky" href="#warteliste">Benachrichtige mich zum Start</a>
+        <a class="chunky dark" href="#so-gehts">So funktioniert's</a>
       </div>
+      <!-- Store-Knöpfe erst einblenden, wenn es echte Links gibt (CSS .store ist vorbereitet). -->
       <div class="hero-stats">
         <div class="stat"><b>3</b> Stapel</div>
-        <div class="stat"><b>0</b> Konten nötig</div>
-        <div class="stat"><b>YGO</b> + Pokémon</div>
-        <div class="stat"><b>CHF</b> zuerst</div>
+                <div class="stat"><b>YGO</b> + Pokémon</div>
+        <div class="stat"><b>Offline</b> scannen</div>
       </div>
     </div>
 
@@ -546,7 +556,7 @@ footer .disc{max-width:860px;line-height:1.6}
       <div class="fcard holo" style="right:2%;top:7%;rotate:14deg;animation-delay:-1s"></div>
       <div class="fcard g" style="right:-1%;bottom:16%;rotate:-10deg;animation-delay:-3s"></div>
       <div class="fcard y" style="left:6%;top:12%;rotate:-16deg;animation-delay:-2s;width:70px;height:100px"></div>
-      <div class="bubble" id="heroBubble">Grün! Ab in den Binder ✨</div>
+      <div class="bubble" id="heroBubble">Grün! Ab in den Binder<i class="su" data-su="funkeln"></i></div>
       <div class="float-hortli" data-hortli="excited" data-jump id="heroHortli"></div>
       <div class="phone" aria-label="SortUp Scanner-Ansicht">
         <div class="island"></div>
@@ -561,11 +571,11 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">So geht's</div>
     <h2 class="reveal">Drei Schritte. Null Tipperei.</h2>
-    <p class="sub reveal">Der Scanner läuft im Dauerbetrieb. Du legst Karten drunter, SortUp erledigt den Rest – sprachunabhängig: <span class="mono">HRT-DE001</span> ist gleich <span class="mono">HRT-EN001</span>, bei Pokémon zählt die Nummer unten links wie <span class="mono">LUM 087/165</span> – auch japanisch.</p>
+    <p class="sub reveal">Der Scanner läuft im Dauerbetrieb. Du legst Karten drunter, SortUp erledigt den Rest. Die Sprache spielt keine Rolle: <span class="mono">HRT-DE001</span> ist gleich <span class="mono">HRT-EN001</span>, bei Pokémon zählt die Nummer unten links wie <span class="mono">LUM 087/165</span>, auch japanisch.</p>
     <div class="steps" style="text-align:left">
-      <div class="step reveal"><div class="num">1</div><h3>Sitzung starten</h3><p>Kiste, Ankauf oder Pack-Opening – jede Runde bekommt ihre eigene Sitzung mit Zähler, Wert und Verlauf.</p></div>
-      <div class="step reveal"><div class="num">2</div><h3>Karte drunter halten</h3><p>Die Kamera liest den Set-Code oder die Kartennummer, die App holt den Preis aus der Kartendatenbank auf deinem Handy. Kein Antippen.</p></div>
-      <div class="step reveal"><div class="num">3</div><h3>Auf den Stapel</h3><p>Der Bildschirm leuchtet rot, gelb oder grün – gross genug, dass du ihn aus einem Meter siehst. Nächste Karte.</p></div>
+      <div class="step reveal"><div class="num">1</div><h3>Sitzung starten</h3><p>Ob Kiste, Ankauf oder Pack-Opening: Jede Runde bekommt ihre eigene Sitzung mit Zähler, Wert und Verlauf.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Karte drunter halten</h3><p>Die Kamera liest den Set-Code oder die Kartennummer, die App holt den Preis aus der Kartendatenbank auf deinem Handy.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>Auf den Stapel</h3><p>Der Bildschirm leuchtet rot, gelb oder grün, und zwar so gross, dass du ihn aus einem Meter siehst. Nächste Karte.</p></div>
     </div>
   </div>
 </section>
@@ -575,11 +585,11 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">Drei Stapel</div>
     <h2 class="reveal">Rot, Gelb, Grün. Fertig.</h2>
-    <p class="sub reveal">SortUp ist zum Aussortieren gebaut, nicht zum Feilschen um Rappen. Lieber konservativ – damit ein guter Pull nie ungesehen im Bulk landet.</p>
+    <p class="sub reveal">SortUp ist zum Aussortieren gebaut, nicht zum Feilschen um Rappen. Lieber zu vorsichtig als zu knapp, damit ein guter Pull nie ungesehen im Bulk landet.</p>
     <div class="piles" style="text-align:left">
       <div class="pile reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">BULK</div><span class="rng mono">&lt; CHF 0.30</span><p>Masse für die Kiste. Geht im grossen Bündel weg oder wandert ins Tauschfach.</p></div>
-      <div class="pile y reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">LOT</div><span class="rng mono">CHF 0.30 – 0.99</span><p>Kleingeld, das sich lohnt. Perfekt für Playsets und gemischte Angebote.</p></div>
-      <div class="pile g reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">EINZELN</div><span class="rng mono">ab CHF 1.00</span><p>Die guten Karten. Einzeln listen, in den Binder – oder Hortli feiert mit Konfetti.</p></div>
+      <div class="pile y reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">LOT</div><span class="rng mono">CHF 0.30–0.99</span><p>Kleingeld, das sich lohnt. Perfekt für Playsets und gemischte Angebote.</p></div>
+      <div class="pile g reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">EINZELN <i class="su" data-su="funkeln" style="font-size:.7em"></i></div><span class="rng mono">ab CHF 1.00</span><p>Die guten Karten. Einzeln listen oder in den Binder. Hortli feiert mit Konfetti.</p></div>
     </div>
     <p class="note reveal">Grenzen frei einstellbar · CHF, EUR oder USD · mehrere Raritäten unter einem Code? Der Rarity-Tap fragt kurz nach.</p>
   </div>
@@ -590,7 +600,7 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">Einblicke</div>
     <h2 class="reveal">Ein Hort voller Funktionen</h2>
-    <p class="sub reveal">Vom Scanner bis zur Auswertung deiner Booster – so sieht SortUp aus.</p>
+    <p class="sub reveal">Vom Scanner bis zur Auswertung deiner Booster: So sieht SortUp aus.</p>
   </div>
   <div class="shots-wrap">
     <div class="shots" id="shots">
@@ -600,7 +610,7 @@ footer .disc{max-width:860px;line-height:1.6}
         <div class="phone"><div class="island"></div><div class="screen" data-screen="home"></div></div></div>
       <div class="shot s3"><h3>Packs öffnen, Gewinn sehen</h3><p>Hat sich das Display gelohnt?</p>
         <div class="phone"><div class="island"></div><div class="screen" data-screen="pack"></div></div></div>
-      <div class="shot s4"><h3>Level, Ränge &amp; Abzeichen</h3><p>17 Abzeichen – bis Secret Rare.</p>
+      <div class="shot s4"><h3>Level, Ränge &amp; Abzeichen</h3><p>17 Abzeichen, von Common bis Secret Rare.</p>
         <div class="phone"><div class="island"></div><div class="screen" data-screen="badges"></div></div></div>
       <div class="shot s5"><h3>Ankauf in Sekunden</h3><p>Sammlung scannen, Angebot steht.</p>
         <div class="phone"><div class="island"></div><div class="screen" data-screen="offer"></div></div></div>
@@ -619,12 +629,12 @@ footer .disc{max-width:860px;line-height:1.6}
       <div>
         <div class="eyebrow reveal">Spielmodus</div>
         <h2 class="reveal">Sortieren, das sich wie Leveln anfühlt.</h2>
-        <p class="sub reveal">Hortli, der kleine Hort-Drache, begleitet dich durch jede Kiste. Jede Karte gibt XP, Combos belohnen Tempo, und dein Wochenziel hält die Flamme am Brennen – mit Streak-Schutz statt Strafe.</p>
+        <p class="sub reveal">Hortli, der kleine Hort-Drache, begleitet dich durch jede Kiste. Jede Karte gibt XP, Combos belohnen Tempo, und dein Wochenziel hält die Flamme am Brennen. Verpasst du eine Woche, springt der Streak-Schutz ein.</p>
         <div class="xp-rules reveal">
           <div class="xr"><i class="d" style="background:var(--bulk)"></i><span>Bulk</span><b>+1 XP</b></div>
           <div class="xr"><i class="d" style="background:var(--lot)"></i><span>Lot</span><b>+3 XP</b></div>
           <div class="xr"><i class="d" style="background:var(--single)"></i><span>Einzeln</span><b>+10 XP</b></div>
-          <div class="xr bonus"><span class="bi">✨</span><span>Bonus, wenn die Karte seltener als Ultra Rare ist</span><b>+15 XP</b></div>
+          <div class="xr bonus"><span class="bi"><i class="su" data-su="funkeln"></i></span><span>Bonus, wenn die Karte seltener als Ultra Rare ist</span><b>+15 XP</b></div>
         </div>
         <div class="ladder reveal" id="ladder"></div>
       </div>
@@ -650,7 +660,7 @@ footer .disc{max-width:860px;line-height:1.6}
 <!-- ============ TOOL-MODUS ============ -->
 <section style="padding-top:10px">
   <div class="wrap">
-    <div class="mode reveal" id="mode">
+    <div class="mode reveal is-tool" id="mode">
       <div class="mode-vis">
         <span data-hortli="idle"></span>
         <svg class="tool" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="62" fill="rgba(167,139,250,.14)"/><g fill="none" stroke="#A78BFA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M70 82V74a6 6 0 0 1 6-6h8M116 68h8a6 6 0 0 1 6 6v8M130 118v8a6 6 0 0 1-6 6h-8M84 132h-8a6 6 0 0 1-6-6v-8"/><path d="M80 100h40"/></g></svg>
@@ -658,8 +668,8 @@ footer .disc{max-width:860px;line-height:1.6}
       <div>
         <div class="eyebrow">Tool-Modus</div>
         <h2 style="font-size:clamp(28px,3.4vw,40px)">Lieber nüchtern? Ein Schalter.</h2>
-        <p class="sub">Für Händler am Sortiertisch: SortUp wird zum reinen Werkzeug – gleiche Funktionen, ohne Maskottchen, Streaks und Effekte. Jederzeit umschaltbar.</p>
-        <label class="switch"><span class="t" role="switch" aria-checked="true" tabindex="0" id="modeSwitch"></span><span id="modeLabel">Spielmodus an</span></label>
+        <p class="sub">Für Händler am Sortiertisch: SortUp wird zum reinen Werkzeug, mit allen Funktionen, aber ohne Maskottchen, Streaks und Effekte. Jederzeit umschaltbar.</p>
+        <label class="switch"><span class="t" role="switch" aria-checked="false" aria-label="Spielmodus" tabindex="0" id="modeSwitch"></span><span id="modeLabel">Tool-Modus an</span></label>
       </div>
     </div>
   </div>
@@ -671,12 +681,10 @@ footer .disc{max-width:860px;line-height:1.6}
     <div class="eyebrow reveal">Alles drin</div>
     <h2 class="reveal">Gebaut für den Sortiertisch</h2>
     <div class="feats" style="text-align:left">
-      <div class="feat reveal"><div class="ic">🔒</div><h3>Deine Sammlung bleibt bei dir</h3><p>Kein Konto nötig. Deine Sammlung liegt auf keinem Server: Scans, Sitzungen und Werte bleiben auf deinem Handy. Scannen klappt auch ohne WLAN.</p></div>
-      <div class="feat reveal"><div class="ic">🎁</div><h3>Pack-Openings auswerten</h3><p>Bezahlt vs. Marktwert, Gewinn in Prozent, Ø pro Pack, Top-Pulls und dein Verlauf pro Produkt.</p></div>
-      <div class="feat reveal"><div class="ic">🤝</div><h3>Ankaufs-Modus</h3><p>x&nbsp;% vom Wert der guten Karten, y&nbsp;% vom Lot, Bulk pauschal – das Angebot steht, sobald die Kiste durch ist.</p></div>
-      <div class="feat reveal"><div class="ic">💎</div><h3>Rarity-Tap</h3><p>Gibt's die Karte in mehreren Raritäten mit grossem Preisunterschied, fragt SortUp kurz nach – teuerste zuerst. Ein Tipp, und der richtige Preis zählt.</p></div>
-      <div class="feat reveal"><div class="ic">🔎</div><h3>Suche über alles</h3><p>Name oder Set-Code eintippen und sehen, in welcher Sitzung die Karte liegt.</p></div>
-      <div class="feat reveal"><div class="ic">📊</div><h3>CSV-Export</h3><p>Für Excel und Google Sheets, mit Code, Rarität, Preis und Stapel. Oder als kurze Zusammenfassung teilen.</p></div>
+      <div class="feat reveal"><div class="ic"><i class="su" data-su="truhe"></i></div><h3>Deine Sammlung bleibt bei dir</h3><p>Kein Konto nötig. Deine Sammlung liegt auf keinem Server: Scans, Sitzungen und Werte bleiben auf deinem Handy. Scannen klappt auch ohne WLAN.</p></div>
+      <div class="feat reveal"><div class="ic"><i class="su" data-su="edelstein"></i></div><h3>Rarity-Tap</h3><p>Gibt's die Karte in mehreren Raritäten mit grossem Preisunterschied, fragt SortUp kurz nach und zeigt die teuerste Variante zuerst. Ein Tipp, und der richtige Preis zählt.</p></div>
+      <div class="feat reveal"><div class="ic"><i class="su" data-su="lupe"></i></div><h3>Suche über alles</h3><p>Name oder Set-Code eintippen und sehen, in welcher Sitzung die Karte liegt.</p></div>
+      <div class="feat reveal"><div class="ic"><i class="su" data-su="export"></i></div><h3>CSV-Export</h3><p>Für Excel und Google Sheets, mit Code, Rarität, Preis und Stapel. Oder als kurze Zusammenfassung teilen.</p></div>
     </div>
   </div>
 </section>
@@ -686,14 +694,14 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">Stufen</div>
     <h2 class="reveal">Gratis starten, bei Bedarf aufleveln</h2>
-    <p class="sub reveal">Pro und Business gibt's wöchentlich, monatlich oder jährlich – kündbar im App Store bzw. bei Google Play. Preise geben wir zum Launch bekannt.</p>
+    <p class="sub reveal">Pro und Business gibt's als Wochen-, Monats- oder Jahresabo. Kündigen kannst du direkt im App Store oder bei Google Play. Preise geben wir zum Start bekannt.</p>
     <div class="tiers" style="text-align:left">
-      <div class="tier-c t1 reveal"><span class="rar">Common</span><h3>Gratis</h3><div class="pr">für immer</div><ul>
+      <div class="tier-c t1 reveal"><span class="rar">Common</span><h3>Gratis</h3><div class="pr">ohne Abo</div><ul>
         <li>100 Scans pro Woche (Mo–So)</li>
-        <li>4 Sitzungen – also z.&nbsp;B. 4 Kisten, Ankäufe oder Pack-Openings gleichzeitig</li>
+        <li>4 Sitzungen gleichzeitig, z.&nbsp;B. zwei Kisten und zwei Pack-Openings</li>
         <li>Alle Sortier-Grundfunktionen</li>
         <li>Rarity-Tap</li></ul></div>
-      <div class="tier-c t3 reveal"><span class="pop">EMPFOHLEN</span><span class="rar">Super Rare</span><h3>Pro</h3><div class="pr">Woche, Monat oder Jahr</div><ul>
+      <div class="tier-c t3 reveal"><span class="pop">EMPFOHLEN</span><span class="rar">Rare</span><h3>Pro</h3><div class="pr">Woche, Monat oder Jahr</div><ul>
         <li>Unbegrenzt scannen</li>
         <li>Unbegrenzt Sitzungen &amp; Verlauf</li>
         <li>Pack-Auswertung</li>
@@ -701,7 +709,7 @@ footer .disc{max-width:860px;line-height:1.6}
       <div class="tier-c t4 reveal"><span class="rar">Ultra Rare</span><h3>Business</h3><div class="pr">Woche, Monat oder Jahr</div><ul>
         <li>Alles aus Pro</li>
         <li>Ankaufs-Modus: Angebot in Sekunden</li>
-        <li>Für Shops &amp; Händler</li></ul></div>
+        <li>Eigene Ankaufsquoten als Vorlage speichern</li></ul></div>
     </div>
   </div>
 </section>
@@ -712,11 +720,11 @@ footer .disc{max-width:860px;line-height:1.6}
     <div class="eyebrow reveal">FAQ</div>
     <h2 class="reveal">Fragen an Hortli</h2>
     <div class="faq" style="text-align:left">
-      <details class="reveal"><summary>Welche Karten erkennt SortUp?</summary><p>Yu-Gi-Oh! TCG über den Set-Code (<span class="mono">HRT-DE001</span>) – Deutsch, Englisch und weitere Sprachen landen beim selben Eintrag. Pokémon TCG über die Nummer unten links (<span class="mono">LUM DE 087/165</span>), auch japanische Karten.</p></details>
+      <details class="reveal"><summary>Welche Karten erkennt SortUp?</summary><p>Yu-Gi-Oh! TCG über den Set-Code (<span class="mono">HRT-DE001</span>): Deutsch, Englisch und weitere Sprachen landen beim selben Eintrag. Pokémon TCG über die Nummer unten links (<span class="mono">LUM DE 087/165</span>), auch japanische Karten.</p></details>
       <details class="reveal"><summary>Brauche ich Internet?</summary><p>Nur, um die Kartendaten und Preise zu laden oder zu aktualisieren. Das Scannen selbst läuft komplett auf deinem Handy, auch im Keller oder an der Messe ohne WLAN.</p></details>
-      <details class="reveal"><summary>Wie genau sind die Preise?</summary><p>SortUp ist zum Aussortieren gedacht und bewertet eher vorsichtig. Für Bulk, Lot oder Einzeln reicht das locker – den genauen Verkaufspreis einer grünen Karte schaust du am besten nochmal nach. Fehlt ein Preis, markiert die App die Karte grau.</p></details>
+      <details class="reveal"><summary>Wie genau sind die Preise?</summary><p>SortUp ist zum Aussortieren gedacht und bewertet eher vorsichtig. Für Bulk, Lot oder Einzeln reicht das locker. Den genauen Verkaufspreis einer grünen Karte schaust du am besten nochmal nach. Fehlt ein Preis, markiert die App die Karte grau.</p></details>
       <details class="reveal"><summary>Was passiert mit meinen Daten?</summary><p>Deine Sammlung liegt auf keinem Server. Scans, Sitzungen und Einstellungen bleiben auf deinem Gerät und in deiner eigenen Handy-Datensicherung. Die App lädt Kartendaten, Preise und Wechselkurse herunter, und Feedback geht nur an uns, wenn du es selbst abschickst. Diese Webseite setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Schriften von Drittanbietern. Alles Weitere steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></details>
-      <details class="reveal"><summary>Wann kann ich SortUp laden?</summary><p>Wir sind gerade in der Testphase. Trag dich auf die <a href="#warteliste">Beta-Warteliste</a> ein, dann melden wir uns, sobald du mittesten kannst. Die Store-Links findest du dann genau hier.</p></details>
+      <details class="reveal"><summary>Wann kann ich SortUp laden?</summary><p>Der Start ist für Januar 2027 geplant. Trag dich in die <a href="#warteliste">Warteliste</a> ein, dann schreiben wir dir, sobald die App im App Store und bei Google Play ist.</p></details>
     </div>
   </div>
 </section>
@@ -726,37 +734,14 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap">
     <div class="wl reveal">
       <div class="wl-main">
-        <div class="eyebrow">Beta-Warteliste</div>
-        <h2 style="font-size:clamp(30px,3.6vw,44px)">Als Erste:r mittesten</h2>
-        <p class="sub">Trag deine E-Mail ein. Wir schreiben dir, sobald du SortUp im App Store oder bei Google Play testen kannst – sonst nichts.</p>
-        <form id="wlForm" class="wl-form" novalidate>
-          <label class="sr" for="wlMail">E-Mail-Adresse</label>
-          <input id="wlMail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="du@beispiel.ch" required maxlength="200">
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <select id="wlOs" name="os" aria-label="Dein Handy"><option value="">Handy?</option><option>iPhone</option><option>Android</option></select>
-          <button class="chunky" type="submit" id="wlBtn">Eintragen</button>
-        </form>
-        <p class="wl-msg" id="wlMsg" role="status" aria-live="polite"></p>
-        <p class="wl-fine">Wir nutzen deine Adresse nur für Infos zur Beta und zum Launch. Abmelden jederzeit per Antwort auf unsere Mail. Mehr in der <a href="datenschutz.html#warteliste">Datenschutzerklärung</a>.</p>
-      </div>
-      <div class="messe">
-        <span data-hortli="excited"></span>
-        <div>
-          <div class="eyebrow" style="color:var(--gold)">Live erleben · Januar 2027</div>
-          <h3>Triff Hortli an der Messe</h3>
-          <p>Wir sind an der <b>TCC Switzerland</b> und der <b>CollectXCon</b>. Bring eine Kiste mit und sortier live mit – den QR-Code findest du am Stand.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SCHLUSS ============ -->
-<section class="final">
-  <div class="wrap">
-    <div class="eyebrow">Fast geschlüpft</div>
-    <h2>Hortli wartet auf deinen Hort.</h2>
-    <div class="egg-stage" id="egg" role="button" tabindex="0" aria-label="Ei antippen">
+        <div class="wl-top">
+          <div>
+            <div class="eyebrow">Warteliste</div>
+            <h2 style="font-size:clamp(30px,3.6vw,44px)">Sei beim Start dabei</h2>
+            <p class="sub">Trag deine E-Mail ein. Wir schreiben dir, sobald du SortUp im App Store oder bei Google Play laden kannst. Sonst nichts.</p>
+          </div>
+          <div class="eggcol">
+            <div class="egg-stage" id="egg" role="button" tabindex="0" aria-label="Ei antippen">
       <svg class="egg" viewBox="0 0 200 200" aria-hidden="true">
         <defs><linearGradient id="eggG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F3FF"/><stop offset=".5" stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
         <ellipse cx="100" cy="190" rx="45" ry="6" fill="#000" opacity=".28"/>
@@ -767,17 +752,34 @@ footer .disc{max-width:860px;line-height:1.6}
       </svg>
       <span data-hortli="excited" data-crown></span>
     </div>
-    <p class="egg-hint" id="eggHint">Tipp aufs Ei 🥚</p>
-    <div class="cta-row">
-      <button class="chunky dark store" data-store="ios" type="button"><span class="soon">BALD</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
-        <span><small>Bald im</small><b>App Store</b></span></button>
-      <button class="chunky dark store" data-store="android" type="button"><span class="soon">BALD</span>
-        <svg viewBox="0 0 24 24"><path d="M5 3.2v17.6c0 .6.7 1 1.2.7l14.6-8.8c.5-.3.5-1.1 0-1.4L6.2 2.5C5.7 2.2 5 2.6 5 3.2z" fill="url(#gp)"/></svg>
-        <span><small>Bald bei</small><b>Google Play</b></span></button>
+            <p class="egg-hint" id="eggHint">Tipp aufs Ei</p>
+          </div>
+        </div>
+        <form id="wlForm" class="wl-form" novalidate>
+          <label class="sr" for="wlMail">E-Mail-Adresse</label>
+          <input id="wlMail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="du@beispiel.ch" required maxlength="200">
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <select id="wlOs" name="os" aria-label="Dein Handy"><option value="">Handy?</option><option>iPhone</option><option>Android</option></select>
+          <button class="chunky" type="submit" id="wlBtn">Eintragen</button>
+        </form>
+        <p class="wl-msg" id="wlMsg" role="status" aria-live="polite"></p>
+        <p class="wl-fine">Wir nutzen deine Adresse nur für Infos zum Start von SortUp. Abmelden jederzeit per Antwort auf unsere Mail. Mehr in der <a href="datenschutz.html#warteliste">Datenschutzerklärung</a>.</p>
+      </div>
+      <div class="messe">
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">Live erleben · Januar 2027</div>
+          <h3>Triff Hortli an der Messe</h3>
+          <p>Bring eine Kiste mit und sortier live mit. Am Stand gibt's den QR-Code zum Download.</p>
+          <div class="dates">
+            <div class="date"><b class="d">Sa<br>23.&nbsp;Jan</b><span><strong>TCC Switzerland</strong><br>Stadthalle Dietikon · 9–18 Uhr</span></div>
+            <div class="date"><b class="d">Sa–So<br>30.–31.&nbsp;Jan</b><span><strong>COLLECTXCON</strong><br>Eulachhallen Winterthur · 10–18 Uhr</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
 </main>
 
 <footer>
@@ -792,6 +794,32 @@ footer .disc{max-width:860px;line-height:1.6}
 </footer>
 
 <script>
+/* =========================================================
+   Icons im Hortli-Stil (Sören, 29.11.2026) – inline, ohne externe Dateien.
+   Quelle: Drive «Assets», gleiche SVGs wie in der App (assets/icons/).
+   ========================================================= */
+const SU = {
+"ankauf": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-ankauf\"><defs><linearGradient id=\"an-k\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient><linearGradient id=\"an-m\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<rect x=\"7\" y=\"8\" width=\"20\" height=\"28\" rx=\"3\" fill=\"url(#an-k)\" transform=\"rotate(-12 17 22)\"/>\n<rect x=\"10.5\" y=\"12\" width=\"13\" height=\"10\" rx=\"1.5\" fill=\"#DDD6FE\" opacity=\".85\" transform=\"rotate(-12 17 22)\"/>\n<ellipse cx=\"12.5\" cy=\"12\" rx=\"3\" ry=\"1.4\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(-12 17 22)\"/>\n<circle cx=\"31\" cy=\"31\" r=\"11\" fill=\"#D97706\"/>\n<circle cx=\"31\" cy=\"30\" r=\"11\" fill=\"url(#an-m)\"/>\n<circle cx=\"31\" cy=\"30\" r=\"7.5\" fill=\"none\" stroke=\"#D97706\" stroke-width=\"1.6\" opacity=\".7\"/>\n<path fill=\"#D97706\" d=\"M31 25.8 Q32.176 28.823999999999998 35.2 30 Q32.176 31.176000000000002 31 34.2 Q29.823999999999998 31.176000000000002 26.8 30 Q29.823999999999998 28.823999999999998 31 25.8Z\"/>\n<ellipse cx=\"26.5\" cy=\"24.5\" rx=\"3\" ry=\"1.5\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(-30 26.5 24.5)\"/>\n</svg>",
+"beutel": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-beutel\"><defs><linearGradient id=\"be-s\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient><linearGradient id=\"be-m\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<path d=\"M18 14c-8 5-12 12-12 18 0 6 5 9 13 9h10c8 0 13-3 13-9 0-6-4-13-12-18z\" fill=\"url(#be-s)\"/>\n<path d=\"M17 8c2 2 4 2 7 0 3 2 5 2 7 0l-2 6H19z\" fill=\"#B79CFF\"/>\n<rect x=\"17\" y=\"13\" width=\"14\" height=\"3.4\" rx=\"1.7\" fill=\"#FBBF24\"/>\n<ellipse cx=\"13\" cy=\"27\" rx=\"2\" ry=\"4\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(20 13 27)\"/>\n<circle cx=\"32\" cy=\"34\" r=\"7.5\" fill=\"#D97706\"/>\n<circle cx=\"32\" cy=\"33.3\" r=\"7.5\" fill=\"url(#be-m)\"/>\n<path fill=\"#D97706\" d=\"M32 30.099999999999998 Q32.896 32.403999999999996 35.2 33.3 Q32.896 34.196 32 36.5 Q31.104 34.196 28.8 33.3 Q31.104 32.403999999999996 32 30.099999999999998Z\"/>\n</svg>",
+"booster": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-booster\"><defs><linearGradient id=\"bo-c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient><linearGradient id=\"bo-p\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient></defs>\n<rect x=\"17\" y=\"5\" width=\"15\" height=\"19\" rx=\"2.5\" fill=\"url(#bo-c)\" transform=\"rotate(10 24 14)\"/>\n<path fill=\"#fff\" d=\"M25.5 9.4 Q26.508 11.991999999999999 29.1 13 Q26.508 14.008000000000001 25.5 16.6 Q24.492 14.008000000000001 21.9 13 Q24.492 11.991999999999999 25.5 9.4Z\"/>\n<path d=\"M12 17l3-2 3 2 3-2 3 2 3-2 3 2 3-2 3 2v22a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z\" fill=\"url(#bo-p)\"/>\n<rect x=\"12\" y=\"25\" width=\"24\" height=\"5\" fill=\"#FBBF24\"/>\n<circle cx=\"24\" cy=\"35\" r=\"2.2\" fill=\"#DDD6FE\" opacity=\".8\"/>\n<ellipse cx=\"16.5\" cy=\"21\" rx=\"1.6\" ry=\"3.2\" fill=\"#fff\" opacity=\".55\"/>\n<path fill=\"#FBBF24\" d=\"M39 5.6 Q39.952 8.048 42.4 9 Q39.952 9.952 39 12.4 Q38.048 9.952 35.6 9 Q38.048 8.048 39 5.6Z\"/><path fill=\"#B79CFF\" d=\"M9 7.8 Q9.616 9.384 11.2 10 Q9.616 10.616 9 12.2 Q8.384 10.616 6.8 10 Q8.384 9.384 9 7.8Z\"/>\n</svg>",
+"edelstein": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-edelstein\"><defs></defs>\n<path d=\"M14 10h20l8 10-18 20L6 20z\" fill=\"#8B5CF6\"/>\n<path d=\"M14 10h20l-4 10H18z\" fill=\"#DDD6FE\"/>\n<path d=\"M6 20h12l6 20z\" fill=\"#B79CFF\"/>\n<path d=\"M30 20h12L24 40z\" fill=\"#6D28D9\"/>\n<path d=\"M18 20h12l-6 20z\" fill=\"#8B5CF6\"/>\n<path d=\"M14 10l4 10H6zM34 10l8 10H30z\" fill=\"#B79CFF\"/>\n<path d=\"M15.5 12.5l2 5\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".7\"/>\n<path fill=\"#FBBF24\" d=\"M40 4 Q41.12 6.88 44 8 Q41.12 9.120000000000001 40 12 Q38.88 9.120000000000001 36 8 Q38.88 6.88 40 4Z\"/>\n</svg>",
+"export": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-export\"><defs><linearGradient id=\"ex-g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<rect x=\"8\" y=\"6\" width=\"25\" height=\"33\" rx=\"3.5\" fill=\"#EDE9FE\"/>\n<rect x=\"8\" y=\"6\" width=\"25\" height=\"8\" rx=\"3.5\" fill=\"#8B5CF6\"/>\n<rect x=\"8\" y=\"11\" width=\"25\" height=\"3\" fill=\"#8B5CF6\"/>\n<g stroke=\"#B79CFF\" stroke-width=\"1.6\"><line x1=\"12\" y1=\"20\" x2=\"29\" y2=\"20\"/><line x1=\"12\" y1=\"26\" x2=\"29\" y2=\"26\"/><line x1=\"12\" y1=\"32\" x2=\"22\" y2=\"32\"/><line x1=\"18\" y1=\"16\" x2=\"18\" y2=\"35\"/></g>\n<circle cx=\"34\" cy=\"35\" r=\"9\" fill=\"#D97706\"/>\n<circle cx=\"34\" cy=\"34\" r=\"9\" fill=\"url(#ex-g)\"/>\n<path d=\"M30 34h7m-3-3.5l3.5 3.5-3.5 3.5\" stroke=\"#3B1A78\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/>\n</svg>",
+"flamme": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-flamme\"><defs><linearGradient id=\"fl-a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient><linearGradient id=\"fl-b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<path d=\"M24 5c2 6 11 11 11 22a11 11 0 0 1-22 0c0-6 3-9 5-12 1 3 2 5 4 6-1-6 0-11 2-16z\" fill=\"url(#fl-a)\"/>\n<path d=\"M24 22c1 3 6 5 6 11a6 6 0 0 1-12 0c0-3 2-5 3-6 .5 1.5 1 2.5 2 3 0-3 .2-5 1-8z\" fill=\"url(#fl-b)\"/>\n<ellipse cx=\"17.5\" cy=\"26\" rx=\"1.4\" ry=\"3\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(15 17.5 26)\"/>\n</svg>",
+"funkeln": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-funkeln\"><defs><linearGradient id=\"fu-g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<path fill=\"url(#fu-g)\" d=\"M21 10 Q25.2 20.8 36 25 Q25.2 29.2 21 40 Q16.8 29.2 6 25 Q16.8 20.8 21 10Z\"/>\n<path fill=\"#B79CFF\" d=\"M37 4.5 Q38.82 9.18 43.5 11 Q38.82 12.82 37 17.5 Q35.18 12.82 30.5 11 Q35.18 9.18 37 4.5Z\"/>\n<path fill=\"#8B5CF6\" d=\"M37 33 Q38.12 35.88 41 37 Q38.12 38.12 37 41 Q35.88 38.12 33 37 Q35.88 35.88 37 33Z\"/>\n<ellipse cx=\"17.5\" cy=\"20\" rx=\"2.2\" ry=\"1.2\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(-40 17.5 20)\"/>\n</svg>",
+"hortli": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-hortli\"><defs><linearGradient id=\"ho-h\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#8B5CF6\"/></linearGradient></defs>\n<path d=\"M12 15L9 4l9 7zM36 15l3-11-9 7z\" fill=\"#FBBF24\"/>\n<path d=\"M21 9l3-5 3 5z\" fill=\"#F9A8D4\"/>\n<path d=\"M6 22l-3 6 6-1zM42 22l3 6-6-1z\" fill=\"#8B5CF6\"/>\n<ellipse cx=\"24\" cy=\"26\" rx=\"17\" ry=\"15\" fill=\"url(#ho-h)\"/>\n<ellipse cx=\"24\" cy=\"33\" rx=\"8\" ry=\"5.5\" fill=\"#DDD6FE\"/>\n<circle cx=\"17\" cy=\"24\" r=\"4\" fill=\"#3B1A78\"/><circle cx=\"31\" cy=\"24\" r=\"4\" fill=\"#3B1A78\"/>\n<circle cx=\"18.3\" cy=\"22.6\" r=\"1.5\" fill=\"#fff\"/><circle cx=\"32.3\" cy=\"22.6\" r=\"1.5\" fill=\"#fff\"/>\n<ellipse cx=\"11.5\" cy=\"30\" rx=\"2.6\" ry=\"1.6\" fill=\"#F9A8D4\" opacity=\".8\"/>\n<ellipse cx=\"36.5\" cy=\"30\" rx=\"2.6\" ry=\"1.6\" fill=\"#F9A8D4\" opacity=\".8\"/>\n<path d=\"M21 33q3 2.8 6 0\" stroke=\"#3B1A78\" stroke-width=\"1.8\" stroke-linecap=\"round\" fill=\"none\"/>\n<ellipse cx=\"17\" cy=\"15.5\" rx=\"5\" ry=\"2.2\" fill=\"#fff\" opacity=\".55\"/>\n</svg>",
+"lupe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-lupe\"><defs><linearGradient id=\"lu-g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#DDD6FE\"/><stop offset=\"1\" stop-color=\"#B79CFF\"/></linearGradient></defs>\n<rect x=\"6\" y=\"7\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#6D28D9\" opacity=\".55\" transform=\"rotate(-8 16 21)\"/>\n<line x1=\"29\" y1=\"29\" x2=\"40\" y2=\"40\" stroke=\"#3B1A78\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<line x1=\"29\" y1=\"29\" x2=\"40\" y2=\"40\" stroke=\"#8B5CF6\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n<circle cx=\"22\" cy=\"22\" r=\"11\" fill=\"#D97706\"/>\n<circle cx=\"22\" cy=\"21.5\" r=\"11\" fill=\"#FBBF24\"/>\n<circle cx=\"22\" cy=\"21.5\" r=\"7.5\" fill=\"url(#lu-g)\"/>\n<path d=\"M17.5 19a5 5 0 0 1 4-4\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>\n</svg>",
+"truhe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-truhe\"><defs><linearGradient id=\"tr-l\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#8B5CF6\"/></linearGradient><linearGradient id=\"tr-b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8B5CF6\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient></defs>\n<path d=\"M7 24v-5a9 9 0 0 1 9-9h16a9 9 0 0 1 9 9v5z\" fill=\"url(#tr-l)\"/>\n<rect x=\"7\" y=\"23\" width=\"34\" height=\"18\" rx=\"4\" fill=\"url(#tr-b)\"/>\n<rect x=\"7\" y=\"22\" width=\"34\" height=\"4\" fill=\"#FBBF24\"/>\n<rect x=\"12\" y=\"10.5\" width=\"3.5\" height=\"30.5\" fill=\"#FBBF24\"/>\n<rect x=\"32.5\" y=\"10.5\" width=\"3.5\" height=\"30.5\" fill=\"#FBBF24\"/>\n<rect x=\"7\" y=\"37\" width=\"34\" height=\"4\" rx=\"2\" fill=\"#3B1A78\" opacity=\".35\"/>\n<rect x=\"19\" y=\"19\" width=\"10\" height=\"11\" rx=\"3\" fill=\"#FBBF24\"/>\n<rect x=\"19\" y=\"19\" width=\"10\" height=\"4\" rx=\"2\" fill=\"#FDE68A\"/>\n<circle cx=\"24\" cy=\"24.5\" r=\"1.8\" fill=\"#3B1A78\"/><rect x=\"23.2\" y=\"25\" width=\"1.6\" height=\"3\" rx=\".8\" fill=\"#3B1A78\"/>\n<ellipse cx=\"17\" cy=\"14.5\" rx=\"4.5\" ry=\"2\" fill=\"#fff\" opacity=\".55\"/>\n</svg>"
+};
+let SUID = 0;
+function suSvg(name) {
+  const raw = SU[name]; if (!raw) return '';
+  const n = ++SUID; // eindeutige Verlaufs-IDs, damit mehrfach eingebettete Icons sich nicht stören
+  return raw.replace(/id="([^"]+)"/g, (_, id) => `id="${id}-${n}"`).replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${id}-${n})`);
+}
+function su(name) { return `<i class="su" aria-hidden="true">${suSvg(name)}</i>`; }
+function mountSu(root = document) { root.querySelectorAll('i.su[data-su]').forEach(el => { el.innerHTML = suSvg(el.dataset.su); el.removeAttribute('data-su'); el.setAttribute('aria-hidden', 'true'); }); }
+mountSu();
+
 /* =========================================================
    Hortli – SVG-Port von lib/ui/mascot/hortli.dart (200×200-Raster)
    ========================================================= */
@@ -903,7 +931,7 @@ const SCREENS = {
   scanner: () => `${sbar}<div class="scr scanner">
     <div class="cam"><div class="rcard"></div></div>
     <div class="edge"></div>
-    <div class="sc-top"><span class="pill glass">‹</span><span class="pill glass grow">Kiste 3 <small>· <span data-game>YGO</span></small></span><span class="pill glass" style="color:var(--xp)">⚡ <span data-cpm>38</span>/min</span></div>
+    <div class="sc-top"><span class="pill glass">‹</span><span class="pill glass grow">Kiste 3 <small>· <span data-game>YGO</span></small></span><span class="pill glass" style="color:var(--xp)"><span data-cpm>38</span>/min</span></div>
     <div class="counts"><div class="r" data-c="r">212</div><div class="y" data-c="y">47</div><div class="g" data-c="g">9</div></div>
     <div class="combo" data-combo>Combo ×3</div>
     <div class="xppop" data-xp>+10 XP</div>
@@ -916,8 +944,8 @@ const SCREENS = {
       <span class="rar" data-rar>Ultra Rare</span>
     </div></div>`,
   home: () => `${sbar}<div class="scr">
-    <div class="ttl"><div><small>Freitag</small><h4>Hoi Alex!</h4></div><div class="chips"><span class="chip f">🔥 3</span><span class="chip x">⚡ Lv 7</span></div></div>
-    <div class="hortli-row"><span data-hortli="happy"></span><div class="sbub">Noch 82 Karten bis zum Wochenziel – weiter so!</div></div>
+    <div class="ttl"><div><small>Freitag</small><h4>Hoi Alex!</h4></div><div class="chips"><span class="chip f"><i class="su" data-su="flamme"></i> 3</span><span class="chip x">Lv 7</span></div></div>
+    <div class="hortli-row"><span data-hortli="happy"></span><div class="sbub">Noch 82 Karten bis zum Wochenziel. Weiter so!</div></div>
     <div class="card"><h5>Diese Woche</h5><div class="goal">
       <svg class="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="#2F3260" stroke-width="6"/><circle cx="22" cy="22" r="18" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="26.5" transform="rotate(-90 22 22)"/><defs><linearGradient id="rg"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs><text x="22" y="25.5" text-anchor="middle" font-size="10" font-weight="900" fill="#F4F2FF" font-family="Nunito">77%</text></svg>
       <div><b>268 / 350</b><p>Noch 82 Karten · 2 Tage übrig</p></div></div>
@@ -926,7 +954,7 @@ const SCREENS = {
     <div class="scanbtn">${ICON.scan}Scannen</div>
     </div>${tabbar('hort')}`,
   pack: () => `${sbar}<div class="scr">
-    <div class="ttl"><div><small>Pack-Opening</small><h4>🎁 Booster-Display #4</h4></div></div>
+    <div class="ttl"><div><small>Pack-Opening</small><h4><i class="su" data-su="booster"></i> Booster-Display #4</h4></div></div>
     <div class="kpi"><div class="card"><h5>Bezahlt</h5><b>CHF 89.00</b></div><div class="card"><h5>Marktwert</h5><b>CHF 112.40</b></div></div>
     <div class="profit"><small>Gewinn</small><b>+CHF 23.40</b><span>+26 % · über deinem Schnitt</span></div>
     <div class="mini3"><div><small>Ø / Pack</small><b>4.68</b></div><div><small>Ø / Karte</small><b>0.52</b></div><div><small>Median</small><b>0.09</b></div></div>
@@ -937,16 +965,16 @@ const SCREENS = {
       <div class="pull"><span class="dot" style="background:var(--single)"></span><div class="n"><b>Kristall-Golem</b><span class="mono">HRT-DE042</span></div><b>3.20</b></div>
     </div></div>`,
   badges: () => `${sbar}<div class="scr">
-    <div class="ttl"><div><small>Profil</small><h4>Erfolge</h4></div><div class="chips"><span class="chip x">⚡ 2’480 XP</span></div></div>
+    <div class="ttl"><div><small>Profil</small><h4>Erfolge</h4></div><div class="chips"><span class="chip x">2’480 XP</span></div></div>
     <div class="rank"><span data-hortli="happy" data-crown data-nocard></span><div style="flex:1"><small>Rang</small><b>Holo-Jäger</b><small>Level 10 · noch 270 XP</small><div class="xpbar"><i style="width:64%"></i></div></div></div>
-    <div class="card"><div class="streak"><span class="fl">🔥</span><div><b>3 Wochen in Folge</b><small>Streak-Schutz 1 von 2</small></div></div></div>
+    <div class="card"><div class="streak"><span class="fl"><i class="su" data-su="flamme"></i></span><div><b>3 Wochen in Folge</b><small>Streak-Schutz 1 von 2</small></div></div></div>
     <div class="badges">
-      <div class="badge c"><div class="em">📷</div><b>Erster Scan</b><small>Common</small></div>
-      <div class="badge ra"><div class="em">📦</div><b>1’000 Karten</b><small>Rare</small></div>
-      <div class="badge sr"><div class="em">⚡</div><b>Combo ×10</b><small>Super Rare</small></div>
-      <div class="badge ur"><div class="em">🎁</div><b>Pack-Glück</b><small>Ultra Rare</small></div>
-      <div class="badge sec"><div class="em">🐉</div><b>Hort-Hüter</b><small>Secret Rare</small></div>
-      <div class="badge lock"><div class="em">❔</div><b>???</b><small>Gesperrt</small></div>
+      <div class="badge c"><div class="em"><i class="su" data-su="lupe"></i></div><b>Erster Fund</b><small>Common</small></div>
+      <div class="badge ra"><div class="em"><i class="su" data-su="truhe"></i></div><b>Tausendsassa</b><small>Rare</small></div>
+      <div class="badge sr"><div class="em"><i class="su" data-su="flamme"></i></div><b>Dranbleiben</b><small>Common</small></div>
+      <div class="badge ur"><div class="em"><i class="su" data-su="edelstein"></i></div><b>Jackpot</b><small>Ultra Rare</small></div>
+      <div class="badge sec"><div class="em"><i class="su" data-su="hortli"></i></div><b>Drachenschatz</b><small>Secret Rare</small></div>
+      <div class="badge lock"><div class="em"><i class="su" data-su="funkeln"></i></div><b>???</b><small>Gesperrt</small></div>
     </div></div>${tabbar('prof')}`,
   offer: () => `${sbar}<div class="scr">
     <div class="ttl"><div><small>Ankauf</small><h4>Sammlung Huber</h4></div><span class="biz">BUSINESS</span></div>
@@ -961,6 +989,7 @@ const SCREENS = {
     </div>${tabbar('ses')}`
 };
 document.querySelectorAll('[data-screen]').forEach(el => { el.innerHTML = SCREENS[el.dataset.screen](); });
+mountSu();
 document.querySelectorAll('[data-hortli]').forEach(mountHortli);
 
 /* =========================================================
@@ -1016,8 +1045,8 @@ function scannerDemo(root, offset = 0, isHero = false) {
     setTimeout(() => scr.classList.remove('hit'), 1500);
     if (isHero) {
       const bub = document.getElementById('heroBubble');
-      const txt = { r: 'Bulk. Ab in die Kiste 📦', y: 'Lot! Kleines Geld 💰', g: c.holo ? 'WOW! Secret Rare! 🤩' : 'Grün! Ab in den Binder ✨', u: 'Hmm, kein Preis – grau markiert' }[c.t];
-      bub.textContent = txt; bub.style.animation = 'none'; void bub.offsetWidth; bub.style.animation = '';
+      const txt = { r: 'Bulk. Ab in die Kiste', y: 'Lot! Kleines Geld' + su('beutel'), g: c.holo ? 'WOW! Secret Rare!' + su('funkeln') : 'Grün! Ab in den Binder' + su('funkeln'), u: 'Hmm, kein Preis. Ich mach sie grau.' }[c.t];
+      bub.innerHTML = txt; bub.style.animation = 'none'; void bub.offsetWidth; bub.style.animation = '';
       const h = document.getElementById('heroHortli');
       setMood(h, t.mood);
       if (c.t === 'g') { jump(h); if (c.holo) { const r = h.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) confetti(r.left + r.width / 2, r.top + r.height / 3, 60); } }
@@ -1063,22 +1092,22 @@ function toast(msg) {
 }
 document.querySelectorAll('[data-store]').forEach(b => b.addEventListener('click', () => {
   const s = b.dataset.store;
-  toast(s === 'ios' ? 'Bald im App Store – trag dich für die Beta ein! 🥚' : 'Bald bei Google Play – trag dich für die Beta ein! 🥚');
+  toast(s === 'ios' ? 'Bald im App Store. Trag dich in die Warteliste ein!' : 'Bald bei Google Play. Trag dich in die Warteliste ein!');
   const r = b.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 40);
   const os = document.getElementById('wlOs'); if (os) os.value = s === 'ios' ? 'iPhone' : 'Android';
   setTimeout(() => { document.getElementById('warteliste').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); document.getElementById('wlMail').focus({ preventScroll: true }); }, 500);
 }));
 
 /* =========================================================
-   Beta-Warteliste: Firebase-Function «waitlist» (Zürich), speichert nichts,
+   Warteliste zum Start: Firebase-Function «waitlist» (Zürich), speichert nichts,
    leitet die Anmeldung als Mail an support@sortup.ch weiter.
    Fällt bei Fehlern auf die eigene Mail-App zurück.
    ========================================================= */
 const WAITLIST_URL = 'https://europe-west6-sortup.cloudfunctions.net/waitlist';
 const wlForm = document.getElementById('wlForm'), wlMsg = document.getElementById('wlMsg'), wlBtn = document.getElementById('wlBtn');
 function wlFallback(mail, os) {
-  const body = encodeURIComponent(`Bitte nehmt mich auf die Beta-Warteliste.\nE-Mail: ${mail}${os ? '\nHandy: ' + os : ''}`);
-  return `mailto:support@sortup.ch?subject=${encodeURIComponent('Beta-Warteliste')}&body=${body}`;
+  const body = encodeURIComponent(`Bitte nehmt mich auf die Warteliste zum Start von SortUp.\nE-Mail: ${mail}${os ? '\nHandy: ' + os : ''}`);
+  return `mailto:support@sortup.ch?subject=${encodeURIComponent('Warteliste SortUp')}&body=${body}`;
 }
 wlForm.addEventListener('submit', async e => {
   e.preventDefault();
@@ -1094,13 +1123,13 @@ wlForm.addEventListener('submit', async e => {
   } catch (_) { ok = false; }
   wlBtn.disabled = false; wlBtn.textContent = 'Eintragen';
   if (ok) {
-    wlMsg.classList.add('ok'); wlMsg.textContent = 'Du bist drauf! Wir melden uns zum Beta-Start. 🐉';
+    wlMsg.classList.add('ok'); wlMsg.innerHTML = 'Du bist drauf! Wir melden uns zum Start.' + su('hortli');
     wlForm.reset();
     const r = wlBtn.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top, 90);
-    toast('Willkommen auf der Warteliste! 🎉');
+    toast('Willkommen auf der Warteliste!');
   } else {
     wlMsg.classList.add('err');
-    wlMsg.innerHTML = 'Das hat gerade nicht geklappt. <a href="' + wlFallback(mail, os) + '">Schick uns die Anmeldung per Mail</a> – wir tragen dich ein.';
+    wlMsg.innerHTML = 'Das hat gerade nicht geklappt. <a href="' + wlFallback(mail, os) + '">Schick uns die Anmeldung per Mail</a>, wir tragen dich ein.';
   }
 });
 
@@ -1136,7 +1165,7 @@ document.querySelectorAll('[data-scan]').forEach(btn => btn.addEventListener('cl
   const after = levelOf(pxp);
   const cb = document.getElementById('pgCombo');
   if (pcombo >= 3) { cb.textContent = 'Combo ×' + pcombo; cb.classList.remove('on'); void cb.offsetWidth; cb.classList.add('on'); } else cb.classList.remove('on');
-  const names = { r: 'Bulk', y: 'Lot', g: rare ? 'Einzeln – Secret Rare! 🌈' : 'Einzeln' };
+  const names = { r: 'Bulk', y: 'Lot', g: rare ? 'Einzeln · Secret Rare!' + su('funkeln') : 'Einzeln' };
   document.getElementById('pgLog').innerHTML = `${names[t]} · <b>+${gain} XP</b>${pcombo >= 3 ? ' · Combo ×' + pcombo : ''}`;
   setMood(pgH, t === 'g' ? 'excited' : t === 'y' ? 'happy' : 'idle'); pgH.dataset.jump = '';
   if (t === 'g') jump(pgH);
@@ -1144,7 +1173,7 @@ document.querySelectorAll('[data-scan]').forEach(btn => btn.addEventListener('cl
     jump(pgH);
     const r = pgH.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 70);
     const nr = rankOf(after);
-    toast(nr !== beforeRank ? `Neuer Rang: ${nr}! 🎉` : `Level-Up! Level ${after} ⚡`);
+    toast(nr !== beforeRank ? `Neuer Rang: ${nr}!` : `Level-Up! Level ${after}`);
   }
   renderPg();
 }));
@@ -1158,6 +1187,7 @@ function toggleMode() {
   const tool = mode.classList.toggle('is-tool');
   sw.setAttribute('aria-checked', String(!tool));
   document.getElementById('modeLabel').textContent = tool ? 'Tool-Modus an' : 'Spielmodus an';
+  if (!tool) jump(mode.querySelector('.mode-vis [data-hortli]'));
 }
 mode.querySelector('.switch').addEventListener('click', e => { e.preventDefault(); toggleMode(); });
 sw.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggleMode(); } });
@@ -1177,12 +1207,12 @@ function tapEgg() {
   taps++;
   const e = egg.querySelector('.egg'); e.classList.remove('wob'); void e.getBoundingClientRect(); e.classList.add('wob');
   document.getElementById('crack').style.strokeDashoffset = 200 - taps * 70;
-  const hints = ['Nochmal! 🥚', 'Fast … 🐣', ''];
+  const hints = ['Nochmal!', 'Fast …', ''];
   document.getElementById('eggHint').textContent = hints[taps - 1] ?? '';
   if (taps >= 3) {
     setTimeout(() => {
       egg.classList.add('hatched');
-      document.getElementById('eggHint').textContent = 'Hoi! Ich bin Hortli. Bis bald in deinem Hort! 🐉';
+      document.getElementById('eggHint').innerHTML = 'Hoi! Ich bin Hortli. Bis bald in deinem Hort!' + su('hortli');
       const r = egg.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 120);
     }, 350);
   }
