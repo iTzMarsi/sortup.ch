@@ -4,10 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SortUp – Sammelkarten blitzschnell nach Wert sortieren</title>
-<meta name="description" content="Handy über die Karte halten, SortUp liest den Set-Code und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Offline, ohne Konto.">
+<meta name="description" content="Handy über die Karte halten, SortUp liest den Set-Code und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Ohne Konto, deine Sammlung bleibt auf deinem Handy.">
 <meta name="theme-color" content="#0F1020">
 <meta property="og:title" content="SortUp – Sortier deinen Hort. Blitzschnell.">
-<meta property="og:description" content="Sammelkarten per Kamera nach Wert sortieren. Mit Hortli, dem kleinen Hort-Drachen.">
+<meta property="og:description" content="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Jetzt auf die Beta-Warteliste.">
+<link rel="canonical" href="https://sortup.ch/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sortup.ch/">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="SortUp">
+<meta property="og:image" content="https://sortup.ch/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SortUp: Hortli, der kleine Hort-Drache, neben dem Scanner mit dem Ergebnis «Einzeln»">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sortup.ch/og-image.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Nunito;src:url(fonts/Nunito-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -18,7 +29,7 @@
 
 :root{
   --bg:#0F1020;--bg-deep:#090A16;--surface:#1A1B33;--surface2:#24264A;--surface3:#2F3260;--stroke:#363A6B;
-  --text:#F4F2FF;--dim:#B4B2D6;--mute:#7E7CA8;
+  --text:#F4F2FF;--dim:#CCCAE8;--mute:#A3A1CC;
   --primary:#8B5CF6;--primary-l:#A78BFA;--primary-d:#6D28D9;--primary-s:#4C1D95;
   --gold:#FBBF24;--gold-d:#C88A04;--flame:#FF9F1C;--flame-d:#D9700A;--xp:#38BDF8;--xp-d:#0284C7;--pink:#F472B6;--cyan:#22D3EE;
   --bulk:#FF5A5F;--bulk-d:#C7343A;--lot:#FFC93C;--lot-d:#CC9400;--single:#2EE59D;--single-d:#13A86E;--unknown:#94A3B8;
@@ -299,8 +310,9 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 
 /* App-Store-artige Screenshots */
 .shots-wrap{position:relative;margin-top:44px}
-.shots{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(24px,calc((100vw - 1180px)/2 + 24px)) 40px;scrollbar-width:none}
+.shots{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);padding:10px max(24px,calc((100vw - 1180px)/2 + 24px)) 40px;scrollbar-width:none}
 .shots::-webkit-scrollbar{display:none}
+.shots::after{content:"";flex:none;width:1px}
 .shot{flex:none;scroll-snap-align:center;width:320px;height:740px;border-radius:34px;position:relative;overflow:hidden;padding:34px 26px 0;display:flex;flex-direction:column;align-items:center;
   box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.08)}
 .shot > h3{font-size:30px;line-height:1.08;font-weight:900;text-align:center;letter-spacing:-.01em;text-wrap:balance}
@@ -334,10 +346,12 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 .pg-log b{color:var(--xp)}
 .pg-combo{position:absolute;top:18px;right:18px;font-weight:900;padding:5px 12px;border-radius:99px;background:linear-gradient(90deg,var(--flame),var(--pink));box-shadow:0 3px 0 var(--flame-d);rotate:5deg;opacity:0;transition:opacity .2s}
 .pg-combo.on{opacity:1;animation:bump .4s var(--pop)}
-.xp-rules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.xp-rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
 .xr{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:var(--surface);border:1px solid var(--stroke)}
 .xr .d{width:14px;height:14px;border-radius:50%;flex:none}
-.xr b{margin-left:auto;color:var(--xp);font-weight:900}
+.xr b{margin-left:auto;color:var(--xp);font-weight:900;white-space:nowrap}
+.xr.bonus{grid-column:1/-1;border-style:dashed;border-color:rgba(167,139,250,.55);background:rgba(139,92,246,.10)}
+.xr .bi{font-size:16px;line-height:1}
 .xr span{font-weight:800}
 .ladder{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .ladder span{padding:7px 12px;border-radius:12px;background:var(--surface2);border:1px solid var(--stroke);font-weight:800;font-size:14px;color:var(--dim);transition:all .3s}
@@ -372,7 +386,7 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 @media (max-width:600px){.feats{grid-template-columns:1fr}}
 
 /* Stufen */
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;max-width:1000px;margin-left:auto;margin-right:auto}
 .tier-c{position:relative;background:var(--surface);border:1.5px solid var(--stroke);border-radius:var(--r-xl);padding:26px 22px;display:flex;flex-direction:column}
 .tier-c .rar{font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
 .tier-c h3{font-size:24px;font-weight:900;margin:6px 0 4px}
@@ -384,8 +398,7 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;font-weight:900;letter-spac
 .tier-c.t3{border-color:var(--primary);box-shadow:0 0 50px -15px var(--primary)}
 .tier-c.t3 .pop{position:absolute;top:-12px;right:18px;background:var(--primary);font-size:11px;font-weight:900;padding:4px 10px;border-radius:99px;letter-spacing:.08em;box-shadow:0 3px 0 var(--primary-s)}
 .tier-c.t4{border-color:rgba(251,191,36,.5)}
-@media (max-width:980px){.tiers{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.tiers{grid-template-columns:1fr}}
+@media (max-width:820px){.tiers{grid-template-columns:1fr;max-width:460px}}
 
 /* FAQ */
 .faq{max-width:780px;margin:40px auto 0;display:grid;gap:12px}
@@ -396,8 +409,33 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:26px;line-height:1;color:var(--primary-l);transition:transform .25s}
 details[open] summary::after{transform:rotate(45deg)}
 details p{color:var(--dim);font-weight:600;margin-top:10px}
+details a{color:var(--cyan)}
 
-/* Ei / Schluss */
+/* Warteliste + Messe */
+.wl{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:stretch}
+.wl-main{background:linear-gradient(135deg,rgba(139,92,246,.22),var(--surface) 60%);border:1.5px solid rgba(167,139,250,.5);border-radius:var(--r-xl);padding:34px 34px 28px;box-shadow:0 10px 0 #0b0c1c}
+.wl-form{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.wl-form input[type=email],.wl-form select{font:inherit;font-weight:800;font-size:16px;color:var(--text);background:var(--bg);border:1.5px solid var(--stroke);border-radius:var(--r-md);padding:14px 16px;outline:none;transition:border-color .2s,box-shadow .2s}
+.wl-form input[type=email]{flex:1 1 220px;min-width:0}
+.wl-form select{flex:0 0 auto;cursor:pointer}
+.wl-form input:focus,.wl-form select:focus{border-color:var(--primary-l);box-shadow:0 0 0 4px rgba(139,92,246,.25)}
+.wl-form input::placeholder{color:var(--mute)}
+.wl-form .chunky{flex:0 0 auto}
+.wl-form .chunky[disabled]{opacity:.6;pointer-events:none}
+.sr,.hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wl-msg{min-height:24px;margin-top:12px;font-weight:800}
+.wl-msg.ok{color:var(--single)}.wl-msg.err{color:var(--lot)}
+.wl-msg a{color:var(--cyan)}
+.wl-fine{color:var(--mute);font-size:14px;font-weight:600;margin-top:6px}
+.wl-fine a{color:var(--dim)}
+.messe{display:flex;flex-direction:column;justify-content:center;gap:14px;background:linear-gradient(160deg,rgba(251,191,36,.16),var(--surface) 65%);border:1.5px solid rgba(251,191,36,.45);border-radius:var(--r-xl);padding:28px;box-shadow:0 10px 0 #0b0c1c}
+.messe .hl{width:110px}
+.messe h3{font-size:24px;font-weight:900;margin:6px 0 8px;line-height:1.15}
+.messe p{color:var(--dim);font-weight:600}
+@media (max-width:860px){.wl{grid-template-columns:1fr}.wl-main{padding:26px 22px 22px}.messe{flex-direction:row;align-items:center}.messe .hl{width:90px;flex:none}}
+@media (max-width:460px){.messe{flex-direction:column;align-items:flex-start}.wl-form .chunky{flex:1 1 100%}}
+
+/* ---------- Ei / Schluss ---------- */
 .final{text-align:center;padding:100px 0 110px}
 .egg-stage{width:220px;height:220px;margin:10px auto 0;position:relative;cursor:pointer}
 .egg-stage svg{position:absolute;inset:0;width:100%;height:100%}
@@ -472,7 +510,7 @@ footer .disc{max-width:860px;line-height:1.6}
       <a href="#stufen">Stufen</a>
       <a href="#faq">FAQ</a>
     </div>
-    <button class="chunky small" data-store="any" type="button">Bald verfügbar</button>
+    <a class="chunky small" href="#warteliste">Beta-Warteliste</a>
   </div>
 </nav>
 
@@ -483,7 +521,7 @@ footer .disc{max-width:860px;line-height:1.6}
     <div>
       <span class="tag"><i></i>Für Yu-Gi-Oh! &amp; Pokémon TCG</span>
       <h1>Sortier deinen Hort.<br><span class="holo-text">Blitzschnell.</span></h1>
-      <p class="lead">Halt das Handy über die Karte – SortUp liest den Set-Code, kennt den Preis und zeigt dir sofort den Stapel: <b>Bulk, Lot oder Einzeln</b>. Kein Antippen, kein Konto, alles auf deinem Handy.</p>
+      <p class="lead">Halt das Handy über die Karte – SortUp liest den Set-Code, kennt den Preis und zeigt dir sofort den Stapel: <b>Bulk, Lot oder Einzeln</b>. Kein Antippen, kein Konto – und deine Sammlung bleibt auf deinem Handy.</p>
       <div class="cta-row">
         <button class="chunky dark store" data-store="ios" type="button">
           <span class="soon">BALD</span>
@@ -499,7 +537,7 @@ footer .disc{max-width:860px;line-height:1.6}
       <div class="hero-stats">
         <div class="stat"><b>3</b> Stapel</div>
         <div class="stat"><b>0</b> Konten nötig</div>
-        <div class="stat"><b>100&nbsp;%</b> lokal</div>
+        <div class="stat"><b>YGO</b> + Pokémon</div>
         <div class="stat"><b>CHF</b> zuerst</div>
       </div>
     </div>
@@ -523,10 +561,10 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">So geht's</div>
     <h2 class="reveal">Drei Schritte. Null Tipperei.</h2>
-    <p class="sub reveal">Der Scanner läuft im Dauerbetrieb. Du legst Karten drunter, SortUp erledigt den Rest – sprachunabhängig, <span class="mono">HRT-DE001</span> ist gleich <span class="mono">HRT-EN001</span>.</p>
+    <p class="sub reveal">Der Scanner läuft im Dauerbetrieb. Du legst Karten drunter, SortUp erledigt den Rest – sprachunabhängig: <span class="mono">HRT-DE001</span> ist gleich <span class="mono">HRT-EN001</span>, bei Pokémon zählt die Nummer unten links wie <span class="mono">LUM 087/165</span> – auch japanisch.</p>
     <div class="steps" style="text-align:left">
       <div class="step reveal"><div class="num">1</div><h3>Sitzung starten</h3><p>Kiste, Ankauf oder Pack-Opening – jede Runde bekommt ihre eigene Sitzung mit Zähler, Wert und Verlauf.</p></div>
-      <div class="step reveal"><div class="num">2</div><h3>Karte drunter halten</h3><p>Die Kamera liest den Set-Code, die App holt den Preis aus der Kartendatenbank auf deinem Handy. Kein Antippen.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Karte drunter halten</h3><p>Die Kamera liest den Set-Code oder die Kartennummer, die App holt den Preis aus der Kartendatenbank auf deinem Handy. Kein Antippen.</p></div>
       <div class="step reveal"><div class="num">3</div><h3>Auf den Stapel</h3><p>Der Bildschirm leuchtet rot, gelb oder grün – gross genug, dass du ihn aus einem Meter siehst. Nächste Karte.</p></div>
     </div>
   </div>
@@ -539,11 +577,11 @@ footer .disc{max-width:860px;line-height:1.6}
     <h2 class="reveal">Rot, Gelb, Grün. Fertig.</h2>
     <p class="sub reveal">SortUp ist zum Aussortieren gebaut, nicht zum Feilschen um Rappen. Lieber konservativ – damit ein guter Pull nie ungesehen im Bulk landet.</p>
     <div class="piles" style="text-align:left">
-      <div class="pile reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">BULK</div><span class="rng mono">&lt; CHF 0.30</span><p>Masse für die Kiste. Wird als Lot verkauft oder wandert ins Tauschfach.</p></div>
-      <div class="pile y reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">LOT</div><span class="rng mono">CHF 0.30 – 0.99</span><p>Kleines Geld, das sich lohnt. Perfekt für Playsets und gemischte Angebote.</p></div>
+      <div class="pile reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">BULK</div><span class="rng mono">&lt; CHF 0.30</span><p>Masse für die Kiste. Geht im grossen Bündel weg oder wandert ins Tauschfach.</p></div>
+      <div class="pile y reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">LOT</div><span class="rng mono">CHF 0.30 – 0.99</span><p>Kleingeld, das sich lohnt. Perfekt für Playsets und gemischte Angebote.</p></div>
       <div class="pile g reveal"><div class="stack"><i></i><i></i><i></i></div><div class="lbl">EINZELN</div><span class="rng mono">ab CHF 1.00</span><p>Die guten Karten. Einzeln listen, in den Binder – oder Hortli feiert mit Konfetti.</p></div>
     </div>
-    <p class="note reveal">Grenzen frei einstellbar · CHF, EUR oder USD · mehrere Raritäten unter einem Code? Kurz antippen, welche du hast.</p>
+    <p class="note reveal">Grenzen frei einstellbar · CHF, EUR oder USD · mehrere Raritäten unter einem Code? Der Rarity-Tap fragt kurz nach.</p>
   </div>
 </section>
 
@@ -586,7 +624,7 @@ footer .disc{max-width:860px;line-height:1.6}
           <div class="xr"><i class="d" style="background:var(--bulk)"></i><span>Bulk</span><b>+1 XP</b></div>
           <div class="xr"><i class="d" style="background:var(--lot)"></i><span>Lot</span><b>+3 XP</b></div>
           <div class="xr"><i class="d" style="background:var(--single)"></i><span>Einzeln</span><b>+10 XP</b></div>
-          <div class="xr"><i class="d" style="background:var(--holo)"></i><span>Über Ultra Rare</span><b>+15 XP</b></div>
+          <div class="xr bonus"><span class="bi">✨</span><span>Bonus, wenn die Karte seltener als Ultra Rare ist</span><b>+15 XP</b></div>
         </div>
         <div class="ladder reveal" id="ladder"></div>
       </div>
@@ -633,12 +671,12 @@ footer .disc{max-width:860px;line-height:1.6}
     <div class="eyebrow reveal">Alles drin</div>
     <h2 class="reveal">Gebaut für den Sortiertisch</h2>
     <div class="feats" style="text-align:left">
-      <div class="feat reveal"><div class="ic">🔒</div><h3>Deine Sammlung bleibt bei dir</h3><p>Kein Server, kein Konto, kein Tracking. Kartendaten liegen auf deinem Handy, Scannen klappt auch ohne WLAN.</p></div>
+      <div class="feat reveal"><div class="ic">🔒</div><h3>Deine Sammlung bleibt bei dir</h3><p>Kein Konto nötig. Deine Sammlung liegt auf keinem Server: Scans, Sitzungen und Werte bleiben auf deinem Handy. Scannen klappt auch ohne WLAN.</p></div>
       <div class="feat reveal"><div class="ic">🎁</div><h3>Pack-Openings auswerten</h3><p>Bezahlt vs. Marktwert, Gewinn in Prozent, Ø pro Pack, Top-Pulls und dein Verlauf pro Produkt.</p></div>
       <div class="feat reveal"><div class="ic">🤝</div><h3>Ankaufs-Modus</h3><p>x&nbsp;% vom Wert der guten Karten, y&nbsp;% vom Lot, Bulk pauschal – das Angebot steht, sobald die Kiste durch ist.</p></div>
-      <div class="feat reveal"><div class="ic">💎</div><h3>Rarity-Tap</h3><p>Gibt's die Karte in mehreren Raritäten mit grossem Preisunterschied, fragt SortUp kurz nach – teuerste zuerst.</p></div>
+      <div class="feat reveal"><div class="ic">💎</div><h3>Rarity-Tap</h3><p>Gibt's die Karte in mehreren Raritäten mit grossem Preisunterschied, fragt SortUp kurz nach – teuerste zuerst. Ein Tipp, und der richtige Preis zählt.</p></div>
       <div class="feat reveal"><div class="ic">🔎</div><h3>Suche über alles</h3><p>Name oder Set-Code eintippen und sehen, in welcher Sitzung die Karte liegt.</p></div>
-      <div class="feat reveal"><div class="ic">📊</div><h3>CSV-Export</h3><p>Excel-tauglich, mit Code, Rarität, Preis und Stapel. Oder als kurze Zusammenfassung teilen.</p></div>
+      <div class="feat reveal"><div class="ic">📊</div><h3>CSV-Export</h3><p>Für Excel und Google Sheets, mit Code, Rarität, Preis und Stapel. Oder als kurze Zusammenfassung teilen.</p></div>
     </div>
   </div>
 </section>
@@ -648,12 +686,22 @@ footer .disc{max-width:860px;line-height:1.6}
   <div class="wrap center">
     <div class="eyebrow reveal">Stufen</div>
     <h2 class="reveal">Gratis starten, bei Bedarf aufleveln</h2>
-    <p class="sub reveal">Preise geben wir zum Launch bekannt.</p>
+    <p class="sub reveal">Pro und Business gibt's wöchentlich, monatlich oder jährlich – kündbar im App Store bzw. bei Google Play. Preise geben wir zum Launch bekannt.</p>
     <div class="tiers" style="text-align:left">
-      <div class="tier-c t1 reveal"><span class="rar">Common</span><h3>Gratis</h3><div class="pr">für immer</div><ul><li>50 Scans pro Monat</li><li>4 Sitzungen</li><li>Alle Sortier-Grundfunktionen</li><li>Rarität korrigieren</li></ul></div>
-      <div class="tier-c t2 reveal"><span class="rar">Rare</span><h3>Sortier-Pass</h3><div class="pr">30 Tage · einmalig</div><ul><li>Alles aus Pro für 30 Tage</li><li>Ideal für die eine grosse Kiste</li><li>Kumulierbar</li></ul></div>
-      <div class="tier-c t3 reveal"><span class="pop">BELIEBT</span><span class="rar">Super Rare</span><h3>Pro</h3><div class="pr">monatlich oder jährlich</div><ul><li>Unbegrenzt scannen</li><li>Unbegrenzt Sitzungen &amp; Verlauf</li><li>Pack-Auswertung</li><li>CSV-Export</li></ul></div>
-      <div class="tier-c t4 reveal"><span class="rar">Ultra Rare</span><h3>Business</h3><div class="pr">monatlich</div><ul><li>Alles aus Pro</li><li>Ankaufs-Modus mit Angebot</li><li>Für Shops &amp; Händler</li></ul></div>
+      <div class="tier-c t1 reveal"><span class="rar">Common</span><h3>Gratis</h3><div class="pr">für immer</div><ul>
+        <li>100 Scans pro Woche (Mo–So)</li>
+        <li>4 Sitzungen – also z.&nbsp;B. 4 Kisten, Ankäufe oder Pack-Openings gleichzeitig</li>
+        <li>Alle Sortier-Grundfunktionen</li>
+        <li>Rarity-Tap</li></ul></div>
+      <div class="tier-c t3 reveal"><span class="pop">EMPFOHLEN</span><span class="rar">Super Rare</span><h3>Pro</h3><div class="pr">Woche, Monat oder Jahr</div><ul>
+        <li>Unbegrenzt scannen</li>
+        <li>Unbegrenzt Sitzungen &amp; Verlauf</li>
+        <li>Pack-Auswertung</li>
+        <li>Export für Excel &amp; Google Sheets</li></ul></div>
+      <div class="tier-c t4 reveal"><span class="rar">Ultra Rare</span><h3>Business</h3><div class="pr">Woche, Monat oder Jahr</div><ul>
+        <li>Alles aus Pro</li>
+        <li>Ankaufs-Modus: Angebot in Sekunden</li>
+        <li>Für Shops &amp; Händler</li></ul></div>
     </div>
   </div>
 </section>
@@ -664,11 +712,41 @@ footer .disc{max-width:860px;line-height:1.6}
     <div class="eyebrow reveal">FAQ</div>
     <h2 class="reveal">Fragen an Hortli</h2>
     <div class="faq" style="text-align:left">
-      <details class="reveal"><summary>Welche Karten erkennt SortUp?</summary><p>Yu-Gi-Oh! TCG über den Set-Code – Deutsch, Englisch und weitere Sprachen landen beim selben Eintrag. Pokémon TCG (Beta) über die Nummer unten links, auch japanische Karten.</p></details>
+      <details class="reveal"><summary>Welche Karten erkennt SortUp?</summary><p>Yu-Gi-Oh! TCG über den Set-Code (<span class="mono">HRT-DE001</span>) – Deutsch, Englisch und weitere Sprachen landen beim selben Eintrag. Pokémon TCG über die Nummer unten links (<span class="mono">LUM DE 087/165</span>), auch japanische Karten.</p></details>
       <details class="reveal"><summary>Brauche ich Internet?</summary><p>Nur, um die Kartendaten und Preise zu laden oder zu aktualisieren. Das Scannen selbst läuft komplett auf deinem Handy, auch im Keller oder an der Messe ohne WLAN.</p></details>
       <details class="reveal"><summary>Wie genau sind die Preise?</summary><p>SortUp ist zum Aussortieren gedacht und bewertet eher vorsichtig. Für Bulk, Lot oder Einzeln reicht das locker – den genauen Verkaufspreis einer grünen Karte schaust du am besten nochmal nach. Fehlt ein Preis, markiert die App die Karte grau.</p></details>
-      <details class="reveal"><summary>Was passiert mit meinen Daten?</summary><p>Nichts. Es gibt kein Konto und keinen Server. Sitzungen und Einstellungen liegen auf deinem Gerät und in deiner eigenen Handy-Datensicherung.</p></details>
-      <details class="reveal"><summary>Wann kann ich SortUp laden?</summary><p>Wir sind gerade in der Testphase. Sobald SortUp in den Stores ist, findest du die Links genau hier.</p></details>
+      <details class="reveal"><summary>Was passiert mit meinen Daten?</summary><p>Deine Sammlung liegt auf keinem Server. Scans, Sitzungen und Einstellungen bleiben auf deinem Gerät und in deiner eigenen Handy-Datensicherung. Die App lädt Kartendaten, Preise und Wechselkurse herunter, und Feedback geht nur an uns, wenn du es selbst abschickst. Diese Webseite setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Schriften von Drittanbietern. Alles Weitere steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></details>
+      <details class="reveal"><summary>Wann kann ich SortUp laden?</summary><p>Wir sind gerade in der Testphase. Trag dich auf die <a href="#warteliste">Beta-Warteliste</a> ein, dann melden wir uns, sobald du mittesten kannst. Die Store-Links findest du dann genau hier.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WARTELISTE & MESSE ============ -->
+<section id="warteliste" style="padding-top:60px">
+  <div class="wrap">
+    <div class="wl reveal">
+      <div class="wl-main">
+        <div class="eyebrow">Beta-Warteliste</div>
+        <h2 style="font-size:clamp(30px,3.6vw,44px)">Als Erste:r mittesten</h2>
+        <p class="sub">Trag deine E-Mail ein. Wir schreiben dir, sobald du SortUp im App Store oder bei Google Play testen kannst – sonst nichts.</p>
+        <form id="wlForm" class="wl-form" novalidate>
+          <label class="sr" for="wlMail">E-Mail-Adresse</label>
+          <input id="wlMail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="du@beispiel.ch" required maxlength="200">
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <select id="wlOs" name="os" aria-label="Dein Handy"><option value="">Handy?</option><option>iPhone</option><option>Android</option></select>
+          <button class="chunky" type="submit" id="wlBtn">Eintragen</button>
+        </form>
+        <p class="wl-msg" id="wlMsg" role="status" aria-live="polite"></p>
+        <p class="wl-fine">Wir nutzen deine Adresse nur für Infos zur Beta und zum Launch. Abmelden jederzeit per Antwort auf unsere Mail. Mehr in der <a href="datenschutz.html#warteliste">Datenschutzerklärung</a>.</p>
+      </div>
+      <div class="messe">
+        <span data-hortli="excited"></span>
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">Live erleben · Januar 2027</div>
+          <h3>Triff Hortli an der Messe</h3>
+          <p>Wir sind an der <b>TCC Switzerland</b> und der <b>CollectXCon</b>. Bring eine Kiste mit und sortier live mit – den QR-Code findest du am Stand.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -708,8 +786,8 @@ footer .disc{max-width:860px;line-height:1.6}
       <a class="brand" href="#top"><span data-hortli="happy" data-nocard></span><span>Sort<b>Up</b></span></a>
       <div class="flinks"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="mailto:support@sortup.ch">Kontakt</a></div>
     </div>
-    <p class="disc">SortUp ist ein Angebot von Cyrus14 TCG, Schweiz. Yu-Gi-Oh! ist eine Marke von Konami. Pokémon ist eine Marke von Nintendo, Creatures und GAME FREAK. SortUp steht in keiner Verbindung zu diesen Unternehmen und wird von ihnen weder unterstützt noch geprüft. Kartennamen und Set-Codes auf dieser Seite sind Beispiele. Preisangaben ohne Gewähr.</p>
-    <p>© 2026 SortUp</p>
+    <p class="disc">SortUp ist ein Angebot von Sören Rechberger, Winterthur. Yu-Gi-Oh! ist eine Marke von Konami. Pokémon ist eine Marke von Nintendo, Creatures und GAME FREAK. SortUp steht in keiner Verbindung zu diesen Unternehmen und wird von ihnen weder unterstützt noch geprüft. Kartennamen und Set-Codes auf dieser Seite sind Beispiele. Preisangaben ohne Gewähr. Diese Webseite setzt keine Cookies und nutzt keine Analyse-Tools.</p>
+    <p>© 2026 Sören Rechberger</p>
   </div>
 </footer>
 
@@ -825,7 +903,7 @@ const SCREENS = {
   scanner: () => `${sbar}<div class="scr scanner">
     <div class="cam"><div class="rcard"></div></div>
     <div class="edge"></div>
-    <div class="sc-top"><span class="pill glass">‹</span><span class="pill glass grow">Kiste 3 <small>· YGO</small></span><span class="pill glass" style="color:var(--xp)">⚡ <span data-cpm>38</span>/min</span></div>
+    <div class="sc-top"><span class="pill glass">‹</span><span class="pill glass grow">Kiste 3 <small>· <span data-game>YGO</span></small></span><span class="pill glass" style="color:var(--xp)">⚡ <span data-cpm>38</span>/min</span></div>
     <div class="counts"><div class="r" data-c="r">212</div><div class="y" data-c="y">47</div><div class="g" data-c="g">9</div></div>
     <div class="combo" data-combo>Combo ×3</div>
     <div class="xppop" data-xp>+10 XP</div>
@@ -838,7 +916,7 @@ const SCREENS = {
       <span class="rar" data-rar>Ultra Rare</span>
     </div></div>`,
   home: () => `${sbar}<div class="scr">
-    <div class="ttl"><div><small>Freitag</small><h4>Hoi Sören!</h4></div><div class="chips"><span class="chip f">🔥 3</span><span class="chip x">⚡ Lv 7</span></div></div>
+    <div class="ttl"><div><small>Freitag</small><h4>Hoi Alex!</h4></div><div class="chips"><span class="chip f">🔥 3</span><span class="chip x">⚡ Lv 7</span></div></div>
     <div class="hortli-row"><span data-hortli="happy"></span><div class="sbub">Noch 82 Karten bis zum Wochenziel – weiter so!</div></div>
     <div class="card"><h5>Diese Woche</h5><div class="goal">
       <svg class="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="#2F3260" stroke-width="6"/><circle cx="22" cy="22" r="18" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="26.5" transform="rotate(-90 22 22)"/><defs><linearGradient id="rg"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs><text x="22" y="25.5" text-anchor="middle" font-size="10" font-weight="900" fill="#F4F2FF" font-family="Nunito">77%</text></svg>
@@ -890,11 +968,12 @@ document.querySelectorAll('[data-hortli]').forEach(mountHortli);
    ========================================================= */
 const CARDS = [
   { t: 'r', code: 'NCH-DE034', name: 'Nebelkrieger', price: '0.08', rar: 'Common' },
-  { t: 'y', code: 'DRG-DE012', name: 'Glutschwingen-Wyvern', price: '0.55', rar: 'Rare' },
+  { t: 'y', code: 'LUM DE 087/165', name: 'Glimmerfuchs', price: '0.45', rar: 'Uncommon', g: 'PKM' },
   { t: 'r', code: 'NCH-DE051', name: 'Steinwurm', price: '0.12', rar: 'Common' },
   { t: 'g', code: 'HRT-DE001', name: 'Sternenhort-Drache', price: '12.40', rar: 'Secret Rare', holo: true },
-  { t: 'r', code: 'DRG-DE077', name: 'Rostiger Schild', price: '0.05', rar: 'Common' },
+  { t: 'r', code: 'LUM DE 012/165', name: 'Moosling', price: '0.05', rar: 'Common', g: 'PKM' },
   { t: 'y', code: 'NCH-DE009', name: 'Mondlicht-Späherin', price: '0.70', rar: 'Super Rare' },
+  { t: 'g', code: 'LUM 201/165', name: 'Glimmerfuchs (JP)', price: '8.90', rar: 'Illustration Rare', g: 'PKM' },
   { t: 'g', code: 'HRT-DE042', name: 'Kristall-Golem', price: '3.20', rar: 'Ultra Rare' },
   { t: 'u', code: 'KRN-DE118', name: 'Funkenfee', price: '—', rar: 'Preis fehlt' }
 ];
@@ -916,6 +995,7 @@ function scannerDemo(root, offset = 0, isHero = false) {
     scr.classList.add('hit');
     $('.rcard').style.background = t.cam;
     $('[data-read]').textContent = c.code;
+    $('[data-game]').textContent = c.g || 'YGO';
     $('[data-tier]').textContent = t.label;
     $('[data-code]').textContent = c.code;
     $('[data-name]').textContent = c.name;
@@ -981,11 +1061,48 @@ function toast(msg) {
   document.getElementById('toastText').textContent = msg;
   t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2600);
 }
-document.querySelectorAll('[data-store]').forEach(b => b.addEventListener('click', e => {
+document.querySelectorAll('[data-store]').forEach(b => b.addEventListener('click', () => {
   const s = b.dataset.store;
-  toast(s === 'ios' ? 'Bald im App Store – Hortli brütet noch! 🥚' : s === 'android' ? 'Bald bei Google Play – Hortli brütet noch! 🥚' : 'Noch nicht ganz geschlüpft – bald in den Stores! 🥚');
-  const r = b.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 50);
+  toast(s === 'ios' ? 'Bald im App Store – trag dich für die Beta ein! 🥚' : 'Bald bei Google Play – trag dich für die Beta ein! 🥚');
+  const r = b.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 40);
+  const os = document.getElementById('wlOs'); if (os) os.value = s === 'ios' ? 'iPhone' : 'Android';
+  setTimeout(() => { document.getElementById('warteliste').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); document.getElementById('wlMail').focus({ preventScroll: true }); }, 500);
 }));
+
+/* =========================================================
+   Beta-Warteliste: Firebase-Function «waitlist» (Zürich), speichert nichts,
+   leitet die Anmeldung als Mail an support@sortup.ch weiter.
+   Fällt bei Fehlern auf die eigene Mail-App zurück.
+   ========================================================= */
+const WAITLIST_URL = 'https://europe-west6-sortup.cloudfunctions.net/waitlist';
+const wlForm = document.getElementById('wlForm'), wlMsg = document.getElementById('wlMsg'), wlBtn = document.getElementById('wlBtn');
+function wlFallback(mail, os) {
+  const body = encodeURIComponent(`Bitte nehmt mich auf die Beta-Warteliste.\nE-Mail: ${mail}${os ? '\nHandy: ' + os : ''}`);
+  return `mailto:support@sortup.ch?subject=${encodeURIComponent('Beta-Warteliste')}&body=${body}`;
+}
+wlForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const mail = wlForm.email.value.trim(), os = wlForm.os.value;
+  wlMsg.className = 'wl-msg';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)) { wlMsg.classList.add('err'); wlMsg.textContent = 'Hmm, das sieht nicht nach einer E-Mail-Adresse aus.'; wlForm.email.focus(); return; }
+  wlBtn.disabled = true; wlBtn.textContent = 'Moment …';
+  let ok = false;
+  try {
+    const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 10000);
+    const res = await fetch(WAITLIST_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: mail, os, website: wlForm.website.value }), signal: ctl.signal });
+    clearTimeout(to); ok = res.ok;
+  } catch (_) { ok = false; }
+  wlBtn.disabled = false; wlBtn.textContent = 'Eintragen';
+  if (ok) {
+    wlMsg.classList.add('ok'); wlMsg.textContent = 'Du bist drauf! Wir melden uns zum Beta-Start. 🐉';
+    wlForm.reset();
+    const r = wlBtn.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top, 90);
+    toast('Willkommen auf der Warteliste! 🎉');
+  } else {
+    wlMsg.classList.add('err');
+    wlMsg.innerHTML = 'Das hat gerade nicht geklappt. <a href="' + wlFallback(mail, os) + '">Schick uns die Anmeldung per Mail</a> – wir tragen dich ein.';
+  }
+});
 
 /* =========================================================
    Spielmodus-Playground (Formeln aus lib/core/progress.dart)
