@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dein SortUp-Code</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Dein persönlicher Code für SortUp. Mit einem Tipp kopieren und im Store einlösen.">
+<meta name="theme-color" content="#0F1020">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SortUp">
+<meta property="og:title" content="Ein Geschenk aus dem Hort!">
+<meta property="og:description" content="Dein persönlicher Code für SortUp. Mit einem Tipp kopieren und im Store einlösen.">
+<meta property="og:image" content="https://sortup.ch/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Nunito;src:url(/fonts/Nunito-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(/fonts/Nunito-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(/fonts/Nunito-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Nunito;src:url(/fonts/Nunito-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:SpaceMono;src:url(/fonts/SpaceMono-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --bg:#0F1020;--bg-deep:#090A16;--surface:#1A1B33;--surface2:#24264A;--surface3:#2F3260;--stroke:#363A6B;
+  --text:#F4F2FF;--dim:#CCCAE8;--mute:#A3A1CC;
+  --primary:#8B5CF6;--primary-l:#A78BFA;--primary-d:#6D28D9;--primary-s:#4C1D95;
+  --gold:#FBBF24;--gold-d:#C88A04;--flame:#FF9F1C;--flame-d:#D9700A;--xp:#38BDF8;--xp-d:#0284C7;--pink:#F472B6;--cyan:#22D3EE;
+  --bulk:#FF5A5F;--bulk-d:#C7343A;--lot:#FFC93C;--lot-d:#CC9400;--single:#2EE59D;--single-d:#13A86E;--unknown:#94A3B8;
+  --holo:linear-gradient(115deg,var(--cyan),var(--primary-l),var(--pink),var(--gold),var(--cyan));
+  --r-sm:10px;--r-md:16px;--r-lg:22px;--r-xl:28px;
+  --pop:cubic-bezier(.34,1.56,.64,1);--smooth:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+a{color:inherit}
+.mono{font-family:SpaceMono,ui-monospace,monospace;font-weight:700;letter-spacing:.03em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.holo-text{background:var(--holo);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoMove 6s linear infinite}
+@keyframes holoMove{to{background-position:300% 0}}
+
+/* ---------- Nachthimmel ---------- */
+.sky{position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 600px at 80% -10%,rgba(139,92,246,.28),transparent 60%),
+  radial-gradient(700px 500px at -10% 30%,rgba(34,211,238,.10),transparent 60%),
+  radial-gradient(800px 600px at 50% 110%,rgba(244,114,182,.10),transparent 60%),
+  linear-gradient(#1B1640,var(--bg) 700px)}
+.sky::before{content:"";position:absolute;inset:0;background-image:
+  radial-gradient(1.2px 1.2px at 20px 30px,#fff8,transparent),radial-gradient(1px 1px at 120px 80px,#fff6,transparent),
+  radial-gradient(1.4px 1.4px at 200px 150px,#fff7,transparent),radial-gradient(1px 1px at 300px 40px,#fff5,transparent),
+  radial-gradient(1.2px 1.2px at 360px 220px,#fff6,transparent);background-size:400px 260px;opacity:.6}
+
+/* ---------- Chunky-Knöpfe ---------- */
+.chunky{--c:var(--primary);--s:var(--primary-s);--lip:6px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:var(--r-md);background:var(--c);color:#fff;font-weight:900;font-size:17px;letter-spacing:.02em;
+  box-shadow:0 var(--lip) 0 var(--s),0 calc(var(--lip) + 10px) 24px -8px rgba(0,0,0,.5);transform:translateY(0);
+  transition:transform .12s,box-shadow .12s,filter .2s;user-select:none;text-decoration:none}
+.chunky:hover{filter:brightness(1.08)}
+.chunky:active,.chunky.down{transform:translateY(var(--lip));box-shadow:0 0 0 var(--s),0 4px 10px -6px rgba(0,0,0,.5)}
+.chunky.dark{--c:var(--surface2);--s:#0b0c1c;border:1.5px solid var(--stroke)}
+.chunky.gold{--c:var(--gold);--s:var(--gold-d);color:#2a1a00}
+.chunky.small{padding:10px 18px;font-size:15px;--lip:4px;border-radius:12px}
+.st{padding:12px 22px 12px 18px;text-align:left;gap:12px}
+.store svg{width:28px;height:28px;flex:none}
+.store small{display:block;font-size:11px;font-weight:700;opacity:.7;letter-spacing:.08em;text-transform:uppercase;line-height:1.1}
+.store b{display:block;font-size:19px;line-height:1.15}
+.store .soon{position:absolute;top:-10px;right:-8px;background:var(--pink);color:#3b0627;font-size:10px;font-weight:900;padding:3px 8px;border-radius:99px;letter-spacing:.08em;transform:rotate(6deg);box-shadow:0 3px 0 #9d2a66}
+
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:rgba(139,92,246,.16);border:1px solid rgba(167,139,250,.35);color:var(--primary-l);font-weight:800;font-size:13px;letter-spacing:.04em}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--single);box-shadow:0 0 10px var(--single);font-style:normal}
+
+/* ---------- Navigation ---------- */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(15,16,32,.72);border-bottom:1px solid rgba(54,58,107,.5)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:-.01em}
+.brand .hl{width:42px;height:42px}
+.brand span b{color:var(--primary-l)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-weight:800;color:var(--dim);font-size:15px}
+nav .links a{text-decoration:none;transition:color .2s}
+nav .links a:hover{color:var(--text)}
+.langsel{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;background:var(--surface2);border:1px solid var(--stroke);color:var(--text);font-weight:900;font-size:14px;cursor:pointer;flex:none}
+.langsel svg{width:16px;height:16px;fill:none;stroke:var(--dim);stroke-width:2}
+.langsel select{appearance:none;-webkit-appearance:none;background:transparent;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;outline-offset:3px}
+.langsel option{color:#111}
+footer{border-top:1px solid var(--stroke);padding:40px 0 50px;color:var(--mute);font-size:14px;font-weight:600}
+footer .wrap{display:grid;gap:18px}
+footer .brand{color:var(--text)}
+footer .top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .flinks{display:flex;gap:20px;font-weight:800;color:var(--dim)}
+footer .flinks a{text-decoration:none}
+footer .flinks a:hover{color:var(--text)}
+footer .disc{max-width:860px;line-height:1.6}
+
+/* Toast + Konfetti */
+.toast{position:fixed;left:50%;top:84px;translate:-50% -20px;z-index:100;display:flex;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:99px;background:#fff;color:#1E1B4B;font-weight:900;box-shadow:0 14px 40px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:all .35s var(--pop);max-width:calc(100vw - 32px)}
+.toast.show{opacity:1;translate:-50% 0}
+.toast .hl{width:44px;height:44px;flex:none}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
+/* Hortli */
+.hl{display:block;aspect-ratio:1;overflow:visible}
+.hl .h-bob{animation:hbob 2.4s ease-in-out infinite}
+.hl .h-tail{transform-origin:138px 160px;animation:htail 2.6s ease-in-out infinite}
+.hl .h-wl{transform-origin:62px 110px;animation:hwl 1.7s ease-in-out infinite}
+.hl .h-wr{transform-origin:138px 110px;animation:hwr 1.7s ease-in-out infinite}
+.hl .h-eye{transform-box:fill-box;transform-origin:center;animation:hblink 3.9s infinite}
+.hl .h-shadow{transform-origin:100px 189px}
+.hl.m-excited .h-bob{animation-duration:1.1s}
+.hl.m-excited .h-wl{animation:hwlx .35s ease-in-out infinite}
+.hl.m-excited .h-wr{animation:hwrx .35s ease-in-out infinite}
+.hl.m-excited .h-tail{animation-duration:.6s}
+.hl .spk{transform-box:fill-box;transform-origin:center;animation:spk 1.2s ease-in-out infinite}
+.hl.jump .h-all{animation:hjump .7s var(--smooth)}
+.hl.jump .h-shadow{animation:hshadow .7s var(--smooth)}
+@keyframes hbob{50%{transform:translateY(2.2px)}}
+@keyframes htail{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes hwl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(4deg)}}
+@keyframes hwr{0%,100%{transform:rotate(6deg)}50%{transform:rotate(-4deg)}}
+@keyframes hwlx{50%{transform:rotate(-24deg)}}
+@keyframes hwrx{50%{transform:rotate(24deg)}}
+@keyframes hblink{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes spk{0%,100%{transform:scale(0)}50%{transform:scale(1)}}
+@keyframes hjump{0%{transform:translateY(0) scale(1.07,.88)}15%{transform:translateY(-4px) scale(.96,1.06)}50%{transform:translateY(-22px)}85%{transform:translateY(0) scale(1.06,.9)}100%{transform:none}}
+@keyframes hshadow{50%{transform:scale(.65);opacity:.5}}
+.h-all{transform-origin:100px 190px}
+
+/* ---------- Einlöse-Seite ---------- */
+main{min-height:calc(100vh - 68px);display:flex;flex-direction:column;align-items:center;padding:28px 18px 60px;overflow-x:clip}
+html,body{overflow-x:clip}
+.stage{position:relative;width:100%;max-width:600px;margin-top:150px}
+.hero-h{position:absolute;left:50%;top:-178px;translate:-50% 0;width:210px;z-index:3;cursor:pointer;filter:drop-shadow(0 18px 30px rgba(139,92,246,.45))}
+.halo{position:absolute;left:50%;top:-170px;width:340px;height:340px;translate:-50% 0;border-radius:50%;z-index:0;pointer-events:none;
+  background:radial-gradient(circle,rgba(251,191,36,.28),rgba(139,92,246,.22) 38%,transparent 68%);animation:halo 4s ease-in-out infinite}
+@keyframes halo{50%{scale:1.08;opacity:.8}}
+.rays{position:absolute;left:50%;top:-150px;width:420px;height:420px;translate:-50% 0;z-index:0;pointer-events:none;opacity:.22;
+  background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.55) 0 6deg,transparent 6deg 24deg);border-radius:50%;
+  -webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.greet{position:absolute;left:calc(50% + 80px);top:-170px;z-index:4;background:#fff;color:#1E1B4B;font-weight:900;font-size:16px;padding:10px 15px;border-radius:18px 18px 18px 6px;
+  box-shadow:0 10px 28px rgba(0,0,0,.4);max-width:230px;line-height:1.25;transform-origin:0 100%;animation:pop .6s .35s var(--pop) both}
+@keyframes pop{from{transform:scale(.3) rotate(-8deg);opacity:0}}
+.card{position:relative;z-index:2;background:linear-gradient(165deg,rgba(139,92,246,.22),var(--surface) 42%);border:1.5px solid rgba(167,139,250,.5);
+  border-radius:32px;padding:62px 30px 28px;box-shadow:0 12px 0 #0b0c1c,0 40px 90px -30px rgba(139,92,246,.6);text-align:center}
+.eyebrow{font-weight:900;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);display:inline-flex;gap:8px;align-items:center}
+.eyebrow .su{width:20px;height:20px}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.04;font-weight:900;letter-spacing:-.02em;margin:10px 0 12px}
+.lead{color:var(--dim);font-size:17.5px;font-weight:700;max-width:460px;margin:0 auto}
+.codebox{margin:26px 0 8px;display:flex;gap:12px;align-items:stretch}
+.code{position:relative;flex:1;min-width:0;border-radius:20px;padding:4px;background:var(--holo);background-size:300% 300%;animation:holoMove 6s linear infinite}
+.code-in{height:100%;border-radius:16px;background:var(--bg-deep);display:flex;flex-direction:column;justify-content:center;padding:10px 16px}
+.code-in small{font-weight:900;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.code-in output{font-family:SpaceMono,ui-monospace,monospace;font-weight:700;font-size:clamp(22px,5.4vw,32px);letter-spacing:.08em;color:#fff;word-break:break-all;line-height:1.2;user-select:all;-webkit-user-select:all}
+.copy{--c:var(--gold);--s:var(--gold-d);color:#2a1a00;font-size:20px;padding:0 30px;min-height:78px;border-radius:20px;--lip:7px}
+.copy svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.copy.done{--c:var(--single);--s:var(--single-d);color:#03321f}
+.copyhint{min-height:22px;font-weight:800;font-size:14px;color:var(--mute)}
+.copyhint.ok{color:var(--single)}
+.steps{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.steps span{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 7px;border-radius:99px;background:var(--surface2);border:1px solid var(--stroke);font-weight:800;font-size:14px;color:var(--dim)}
+.steps b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--primary);color:#fff;font-size:13px;box-shadow:0 2px 0 var(--primary-s)}
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;text-align:left}
+.st{position:relative;background:var(--surface2);border:1.5px solid var(--stroke);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.st.mine{border-color:var(--primary-l);box-shadow:0 0 40px -14px var(--primary)}
+.st .head{display:flex;align-items:center;gap:10px;font-weight:900;font-size:17px}
+.st .head svg{width:28px;height:28px;flex:none}
+.st .chunky{width:100%;font-size:16px;padding:13px 14px;--lip:5px}
+.st .sub{font-size:14px;font-weight:800;color:var(--primary-l);text-decoration:none;text-align:center}
+.st .sub:hover{color:#fff}
+.st.off .chunky{--c:var(--surface3);--s:#14152b;color:var(--mute);cursor:not-allowed;filter:none}
+.st.off .chunky:active{transform:none;box-shadow:0 var(--lip) 0 var(--s)}
+.st.off .sub{color:var(--mute);pointer-events:none}
+.soon{position:absolute;top:-10px;right:12px;background:var(--pink);color:#3b0627;font-size:10.5px;font-weight:900;padding:3px 9px;border-radius:99px;letter-spacing:.08em;transform:rotate(5deg);box-shadow:0 3px 0 #9d2a66}
+.how{font-size:13px;font-weight:700;color:var(--mute);line-height:1.4}
+.how b{color:var(--dim)}
+.nocode{display:none}
+.is-empty .hascode{display:none}
+.is-empty .nocode{display:block}
+.entry{display:flex;gap:10px;margin:22px 0 6px}
+.entry input{flex:1;min-width:0;font:inherit;font-family:SpaceMono,ui-monospace,monospace;font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:var(--bg);border:1.5px solid var(--stroke);border-radius:16px;padding:14px 16px;outline:none}
+.entry input:focus{border-color:var(--primary-l);box-shadow:0 0 0 4px rgba(139,92,246,.25)}
+.back{display:inline-block;margin-top:26px;font-weight:800;color:var(--dim);text-decoration:none}
+.back:hover{color:#fff}
+.fine{margin-top:18px;font-size:12.5px;color:var(--mute);font-weight:600;line-height:1.5}
+.su{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.28em}
+.su svg{display:block;width:100%;height:100%}
+footer{padding:28px 0 40px}
+footer .wrap{max-width:760px}
+@media (max-width:620px){
+  .stage{margin-top:138px}
+  .hero-h{width:170px;top:-150px}
+  .greet{left:auto;right:-4px;top:-160px;font-size:14px;max-width:170px}
+  .card{padding:46px 18px 22px;border-radius:26px}
+  .codebox{flex-direction:column}
+  .copy{min-height:64px;width:100%}
+  .stores{grid-template-columns:1fr}
+  .entry{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SortUp"><span data-hortli="happy" data-nocard></span><span>Sort<b>Up</b></span></a>
+    <label class="langsel" style="margin-left:auto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><select id="langSel" aria-label="Sprache / Language / Langue / Lingua"><option value="de">DE</option><option value="en">EN</option><option value="fr">FR</option><option value="it">IT</option></select></label>
+  </div>
+</nav>
+
+<main id="page">
+  <div class="stage">
+    <div class="rays" aria-hidden="true"></div>
+    <div class="halo" aria-hidden="true"></div>
+    <div class="hero-h" id="hero" data-hortli="excited" data-crown title="Hortli"></div>
+    <div class="greet" id="greet" aria-live="polite"></div>
+
+    <section class="card" aria-labelledby="title">
+      <!-- Mit Code -->
+      <div class="hascode">
+        <div class="eyebrow"><i class="su" data-su="booster"></i><span data-t="eyebrow"></span></div>
+        <h1 id="title"><span data-t="title1"></span><br><span class="holo-text" data-t="title2"></span></h1>
+        <p class="lead" data-t="lead"></p>
+
+        <div class="codebox">
+          <div class="code"><div class="code-in"><small data-t="yourcode"></small><output id="code" aria-live="polite"></output></div></div>
+          <button class="chunky copy" id="copyBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+            <span id="copyLabel" data-t="copy"></span>
+          </button>
+        </div>
+        <div class="copyhint" id="copyHint" role="status"></div>
+
+        <div class="steps" aria-hidden="true">
+          <span><b>1</b><i data-t="s1"></i></span>
+          <span><b>2</b><i data-t="s2"></i></span>
+          <span><b>3</b><i data-t="s3"></i></span>
+        </div>
+
+        <div class="stores" id="stores">
+          <div class="st" id="storeAndroid" data-os="android">
+            <div class="head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .6.7 1 1.2.7l14.6-8.8c.5-.3.5-1.1 0-1.4L6.2 2.5C5.7 2.2 5 2.6 5 3.2z" fill="url(#gp)"/><defs><linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".45" stop-color="#2EE59D"/><stop offset=".75" stop-color="#FFC93C"/><stop offset="1" stop-color="#FF5A5F"/></linearGradient></defs></svg>
+              Google Play
+            </div>
+            <a class="chunky" id="playRedeem" href="#" rel="noopener" data-t="redeemPlay"></a>
+            <a class="sub" id="playStore" href="#" rel="noopener" data-t="getPlay"></a>
+            <div class="how" data-t="howPlay"></div>
+          </div>
+          <div class="st" id="storeIos" data-os="ios">
+            <span class="soon" data-t="soon" hidden></span>
+            <div class="head">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+              App Store
+            </div>
+            <a class="chunky" id="iosRedeem" href="#" rel="noopener" data-t="redeemIos"></a>
+            <a class="sub" id="iosStore" href="#" rel="noopener" data-t="getIos"></a>
+            <div class="how" data-t="howIos"></div>
+          </div>
+        </div>
+        <p class="fine" data-t="fine"></p>
+      </div>
+
+      <!-- Ohne Code -->
+      <div class="nocode">
+        <div class="eyebrow"><i class="su" data-su="lupe"></i><span data-t="ncEyebrow"></span></div>
+        <h1><span data-t="ncTitle"></span></h1>
+        <p class="lead" data-t="ncLead"></p>
+        <form class="entry" id="entry">
+          <input id="entryIn" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" aria-label="Code">
+          <button class="chunky" type="submit" data-t="ncGo"></button>
+        </form>
+        <div class="copyhint" id="entryHint" role="status"></div>
+      </div>
+      <a class="back" href="/" data-t="back"></a>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/"><span data-hortli="happy" data-nocard></span><span>Sort<b>Up</b></span></a>
+      <div class="flinks"><a href="/impressum.html" data-t="imp"></a><a href="/datenschutz.html" data-t="priv"></a><a href="/agb.html" data-t="terms"></a><a href="mailto:support@sortup.ch" data-t="contact"></a></div>
+    </div>
+    <p class="disc" data-t="disc"></p>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   Einstellungen. Sobald SortUp im App Store ist: IOS_LIVE = true.
+   ========================================================= */
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=ch.sortup.scanner';
+const PLAY_REDEEM = c => 'https://play.google.com/redeem?code=' + encodeURIComponent(c);
+const IOS_LIVE = false;
+const IOS_APP_ID = '6840055747';
+const IOS_URL = 'https://apps.apple.com/app/id' + IOS_APP_ID;
+const IOS_REDEEM = c => 'https://apps.apple.com/redeem?ctx=offercodes&id=' + IOS_APP_ID + '&code=' + encodeURIComponent(c);
+
+/* =========================================================
+   Texte DE / EN / FR / IT
+   ========================================================= */
+const T = {
+  eyebrow: ['Dein Code ist da', 'Your code is here', 'Ton code est là', 'Il tuo codice è qui'],
+  title1: ['Ein Geschenk', 'A gift', 'Un cadeau', 'Un regalo'],
+  title2: ['aus dem Hort!', 'from the hoard!', 'du trésor !', 'dal tesoro!'],
+  lead: ['Hier ist dein persönlicher Code für SortUp. Ein Tipp zum Kopieren, dann ab in den Store und einlösen.',
+    'Here is your personal code for SortUp. One tap to copy, then off to the store to redeem it.',
+    'Voici ton code personnel pour SortUp. Un geste pour le copier, puis direction le store pour l’utiliser.',
+    'Ecco il tuo codice personale per SortUp. Un tocco per copiarlo, poi vai nello store e riscattalo.'],
+  yourcode: ['Dein Code', 'Your code', 'Ton code', 'Il tuo codice'],
+  copy: ['Kopieren', 'Copy', 'Copier', 'Copia'],
+  copied: ['Kopiert!', 'Copied!', 'Copié !', 'Copiato!'],
+  copiedHint: ['Im Zwischenspeicher. Jetzt nur noch einfügen.', 'On your clipboard. Just paste it in.', 'Dans le presse-papiers. Il ne reste qu’à coller.', 'Negli appunti. Ora basta incollarlo.'],
+  copyFail: ['Kopieren ging nicht. Der Code ist markiert, kopier ihn von Hand.', 'Couldn’t copy. The code is selected, copy it by hand.', 'La copie n’a pas marché. Le code est sélectionné, copie-le à la main.', 'Copia non riuscita. Il codice è selezionato, copialo a mano.'],
+  s1: ['Code kopieren', 'Copy the code', 'Copier le code', 'Copia il codice'],
+  s2: ['SortUp laden', 'Get SortUp', 'Installer SortUp', 'Scarica SortUp'],
+  s3: ['Im Store einlösen', 'Redeem in the store', 'Utiliser dans le store', 'Riscatta nello store'],
+  redeemPlay: ['Bei Google Play einlösen', 'Redeem on Google Play', 'Utiliser sur Google Play', 'Riscatta su Google Play'],
+  getPlay: ['SortUp bei Google Play ansehen', 'View SortUp on Google Play', 'Voir SortUp sur Google Play', 'Vedi SortUp su Google Play'],
+  howPlay: ['Der Link setzt den Code direkt ein. Oder von Hand: <b>Play Store › Profilbild › Zahlungen & Abos › Code einlösen</b>.',
+    'The link fills in the code for you. Or by hand: <b>Play Store › profile picture › Payments & subscriptions › Redeem code</b>.',
+    'Le lien insère le code pour toi. Ou à la main : <b>Play Store › photo de profil › Paiements et abonnements › Utiliser un code</b>.',
+    'Il link inserisce il codice per te. Oppure a mano: <b>Play Store › immagine del profilo › Pagamenti e abbonamenti › Utilizza codice</b>.'],
+  redeemIos: ['Im App Store einlösen', 'Redeem in the App Store', 'Utiliser dans l’App Store', 'Riscatta nell’App Store'],
+  getIos: ['SortUp im App Store ansehen', 'View SortUp in the App Store', 'Voir SortUp dans l’App Store', 'Vedi SortUp nell’App Store'],
+  howIos: ['Der Link öffnet den App Store mit deinem Code, du bestätigst nur noch.', 'The link opens the App Store with your code, you just confirm.', 'Le lien ouvre l’App Store avec ton code, tu n’as plus qu’à confirmer.', 'Il link apre l’App Store con il tuo codice, devi solo confermare.'],
+  iosSoon: ['SortUp kommt bald in den App Store. Behalte den Code, der Link hier funktioniert dann.', 'SortUp is coming to the App Store soon. Keep the code, this link will work then.', 'SortUp arrive bientôt dans l’App Store. Garde le code, ce lien fonctionnera alors.', 'SortUp arriva presto nell’App Store. Tieni il codice, questo link funzionerà allora.'],
+  soon: ['BALD', 'SOON', 'BIENTÔT', 'PRESTO'],
+  fine: ['Eingelöst wird bei Apple bzw. Google, es gelten deren Bedingungen. Jeder Code gilt nur für die Plattform, für die er ausgegeben wurde, und bis zu seinem Ablaufdatum.',
+    'Codes are redeemed with Apple or Google and their terms apply. Each code only works on the platform it was issued for, and until it expires.',
+    'Les codes s’utilisent chez Apple ou Google, leurs conditions s’appliquent. Chaque code ne vaut que pour la plateforme prévue et jusqu’à sa date d’expiration.',
+    'I codici si riscattano presso Apple o Google e valgono le loro condizioni. Ogni codice vale solo per la piattaforma per cui è stato emesso e fino alla scadenza.'],
+  ncEyebrow: ['Fast geschafft', 'Almost there', 'Presque', 'Quasi fatto'],
+  ncTitle: ['Hier fehlt noch dein Code', 'Your code is missing', 'Il manque ton code', 'Manca il tuo codice'],
+  ncLead: ['Scanne den QR-Code nochmals oder tipp den Code hier ein.', 'Scan the QR code again or type the code here.', 'Scanne à nouveau le code QR ou saisis le code ici.', 'Scansiona di nuovo il codice QR o digita il codice qui.'],
+  ncGo: ['Anzeigen', 'Show', 'Afficher', 'Mostra'],
+  ncBad: ['Das sieht nicht nach einem Code aus. Erlaubt sind Buchstaben, Zahlen und Bindestriche.', 'That doesn’t look like a code. Letters, numbers and hyphens only.', 'Ça ne ressemble pas à un code. Lettres, chiffres et tirets uniquement.', 'Non sembra un codice. Solo lettere, numeri e trattini.'],
+  back: ['Mehr über SortUp →', 'More about SortUp →', 'En savoir plus sur SortUp →', 'Scopri di più su SortUp →'],
+  imp: ['Impressum', 'Legal notice', 'Mentions légales', 'Note legali'],
+  priv: ['Datenschutz', 'Privacy', 'Confidentialité', 'Privacy'],
+  terms: ['AGB', 'Terms', 'CG', 'CG'],
+  contact: ['Kontakt', 'Contact', 'Contact', 'Contatto'],
+  disc: ['SortUp ist ein Angebot von Sören Rechberger, Winterthur. Yu-Gi-Oh! ist eine Marke von Konami, Pokémon von Nintendo, Creatures und GAME FREAK. SortUp steht in keiner Verbindung zu diesen Unternehmen. Diese Seite setzt keine Cookies, nutzt keine Analyse-Tools und schickt deinen Code nirgendwohin.',
+    'SortUp is offered by Sören Rechberger, Winterthur. Yu-Gi-Oh! is a trademark of Konami, Pokémon of Nintendo, Creatures and GAME FREAK. SortUp is not affiliated with these companies. This page sets no cookies, uses no analytics and doesn’t send your code anywhere.',
+    'SortUp est proposé par Sören Rechberger, Winterthour. Yu-Gi-Oh! est une marque de Konami, Pokémon de Nintendo, Creatures et GAME FREAK. SortUp n’a aucun lien avec ces entreprises. Cette page ne pose aucun cookie, n’utilise aucun outil d’analyse et n’envoie ton code nulle part.',
+    'SortUp è un’offerta di Sören Rechberger, Winterthur. Yu-Gi-Oh! è un marchio di Konami, Pokémon di Nintendo, Creatures e GAME FREAK. SortUp non è affiliato a queste aziende. Questa pagina non usa cookie, né strumenti di analisi e non invia il tuo codice da nessuna parte.'],
+  pageTitle: ['Dein SortUp-Code', 'Your SortUp code', 'Ton code SortUp', 'Il tuo codice SortUp'],
+};
+const GREET = [
+  ['Hoi! Schön, dass du da bist!', 'Ein Geschenk für deinen Hort!', 'Juhu, Besuch im Hort!'],
+  ['Hey! So glad you’re here!', 'A gift for your hoard!', 'Yay, a visitor in the hoard!'],
+  ['Salut ! Trop content de te voir !', 'Un cadeau pour ton trésor !', 'Youpi, de la visite au trésor !'],
+  ['Ciao! Che bello vederti!', 'Un regalo per il tuo tesoro!', 'Evviva, visite nel tesoro!'],
+];
+const LANGS = ['de', 'en', 'fr', 'it'];
+const params = new URLSearchParams(location.search);
+let LANG = (() => {
+  const p = (params.get('lang') || '').toLowerCase(); if (LANGS.includes(p)) return p;
+  try { const s = localStorage.getItem('sortup.lang'); if (LANGS.includes(s)) return s; } catch (_) {}
+  const n = (navigator.language || 'de').slice(0, 2).toLowerCase();
+  return LANGS.includes(n) ? n : 'en';
+})();
+const t = k => (T[k] || [k])[LANGS.indexOf(LANG)] ?? T[k][0];
+
+const SU = {"booster": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-booster\"><defs><linearGradient id=\"bo-c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient><linearGradient id=\"bo-p\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#B79CFF\"/><stop offset=\"1\" stop-color=\"#6D28D9\"/></linearGradient></defs>\n<rect x=\"17\" y=\"5\" width=\"15\" height=\"19\" rx=\"2.5\" fill=\"url(#bo-c)\" transform=\"rotate(10 24 14)\"/>\n<path fill=\"#fff\" d=\"M25.5 9.4 Q26.508 11.991999999999999 29.1 13 Q26.508 14.008000000000001 25.5 16.6 Q24.492 14.008000000000001 21.9 13 Q24.492 11.991999999999999 25.5 9.4Z\"/>\n<path d=\"M12 17l3-2 3 2 3-2 3 2 3-2 3 2 3-2 3 2v22a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z\" fill=\"url(#bo-p)\"/>\n<rect x=\"12\" y=\"25\" width=\"24\" height=\"5\" fill=\"#FBBF24\"/>\n<circle cx=\"24\" cy=\"35\" r=\"2.2\" fill=\"#DDD6FE\" opacity=\".8\"/>\n<ellipse cx=\"16.5\" cy=\"21\" rx=\"1.6\" ry=\"3.2\" fill=\"#fff\" opacity=\".55\"/>\n<path fill=\"#FBBF24\" d=\"M39 5.6 Q39.952 8.048 42.4 9 Q39.952 9.952 39 12.4 Q38.048 9.952 35.6 9 Q38.048 8.048 39 5.6Z\"/><path fill=\"#B79CFF\" d=\"M9 7.8 Q9.616 9.384 11.2 10 Q9.616 10.616 9 12.2 Q8.384 10.616 6.8 10 Q8.384 9.384 9 7.8Z\"/>\n</svg>", "lupe": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-lupe\"><defs><linearGradient id=\"lu-g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#DDD6FE\"/><stop offset=\"1\" stop-color=\"#B79CFF\"/></linearGradient></defs>\n<rect x=\"6\" y=\"7\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#6D28D9\" opacity=\".55\" transform=\"rotate(-8 16 21)\"/>\n<line x1=\"29\" y1=\"29\" x2=\"40\" y2=\"40\" stroke=\"#3B1A78\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<line x1=\"29\" y1=\"29\" x2=\"40\" y2=\"40\" stroke=\"#8B5CF6\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n<circle cx=\"22\" cy=\"22\" r=\"11\" fill=\"#D97706\"/>\n<circle cx=\"22\" cy=\"21.5\" r=\"11\" fill=\"#FBBF24\"/>\n<circle cx=\"22\" cy=\"21.5\" r=\"7.5\" fill=\"url(#lu-g)\"/>\n<path d=\"M17.5 19a5 5 0 0 1 4-4\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>\n</svg>", "funkeln": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" role=\"img\" aria-hidden=\"true\" class=\"su-icon su-icon-funkeln\"><defs><linearGradient id=\"fu-g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FDE68A\"/><stop offset=\"1\" stop-color=\"#FBBF24\"/></linearGradient></defs>\n<path fill=\"url(#fu-g)\" d=\"M21 10 Q25.2 20.8 36 25 Q25.2 29.2 21 40 Q16.8 29.2 6 25 Q16.8 20.8 21 10Z\"/>\n<path fill=\"#B79CFF\" d=\"M37 4.5 Q38.82 9.18 43.5 11 Q38.82 12.82 37 17.5 Q35.18 12.82 30.5 11 Q35.18 9.18 37 4.5Z\"/>\n<path fill=\"#8B5CF6\" d=\"M37 33 Q38.12 35.88 41 37 Q38.12 38.12 37 41 Q35.88 38.12 33 37 Q35.88 35.88 37 33Z\"/>\n<ellipse cx=\"17.5\" cy=\"20\" rx=\"2.2\" ry=\"1.2\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(-40 17.5 20)\"/>\n</svg>"};
+let SUID = 0;
+function suSvg(name) {
+  const raw = SU[name]; if (!raw) return '';
+  const n = ++SUID; // eindeutige Verlaufs-IDs, damit mehrfach eingebettete Icons sich nicht stören
+  return raw.replace(/id="([^"]+)"/g, (_, id) => `id="${id}-${n}"`).replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${id}-${n})`);
+}
+function su(name) { return `<i class="su" aria-hidden="true">${suSvg(name)}</i>`; }
+function mountSu(root = document) { root.querySelectorAll('i.su[data-su]').forEach(el => { el.innerHTML = suSvg(el.dataset.su); el.removeAttribute('data-su'); el.setAttribute('aria-hidden', 'true'); }); }
+let HID = 0;
+function starPath(cx, cy, r) {
+  let p = '';
+  for (let i = 0; i < 8; i++) {
+    const a = i * Math.PI / 4 - Math.PI / 2, rr = i % 2 ? r * 0.38 : r;
+    p += (i ? 'L' : 'M') + (cx + Math.cos(a) * rr).toFixed(2) + ' ' + (cy + Math.sin(a) * rr).toFixed(2);
+  }
+  return p + 'Z';
+}
+function hortliSVG(mood = 'idle', { card = true, crown = false, colors } = {}) {
+  const id = 'h' + (HID++);
+  const cc = colors || ['#22D3EE', '#A78BFA', '#F472B6', '#FBBF24'];
+  const big = mood === 'wow' || mood === 'excited';
+  let eyes = '';
+  if (mood === 'happy') {
+    eyes = [74, 126].map(x => `<path d="M${x - 12} 82Q${x} 66 ${x + 12} 82" stroke="#1E1B4B" stroke-width="5" fill="none" stroke-linecap="round"/>`).join('');
+  } else {
+    const rx = big ? 14 : 13, ry = big ? 18 : 16;
+    eyes = [74, 126].map((x, i) => `<g class="h-eye" style="animation-delay:${i * 0.02}s"><ellipse cx="${x}" cy="78" rx="${rx}" ry="${ry}" fill="#1E1B4B"/>` +
+      (mood === 'excited' ? `<path d="${starPath(x + 4, 72, 6.5)}" fill="#fff"/>` : `<circle cx="${x + 4}" cy="72" r="${big ? 5.5 : 5}" fill="#fff"/>`) +
+      `<circle cx="${x - 4}" cy="85" r="2.5" fill="#fff" opacity=".8"/></g>`).join('');
+  }
+  const mouth = {
+    happy: `<path d="M88 108Q100 126 112 108Z" fill="#4C1D95"/><ellipse cx="100" cy="115.5" rx="6" ry="3.5" fill="#F472B6"/>`,
+    wow: `<ellipse cx="100" cy="113" rx="5" ry="6.5" fill="#4C1D95"/>`,
+    idle: `<path d="M90 110Q95 116 100 110Q105 116 110 110" stroke="#4C1D95" stroke-width="3" fill="none" stroke-linecap="round"/>`
+  };
+  mouth.excited = mouth.happy;
+  const top = crown
+    ? `<path d="M80 36L82 14L91 26L100 8L109 26L118 14L120 36Z" fill="url(#${id}g)" stroke="#E9A90C" stroke-width="1.5" stroke-linejoin="round"/><circle cx="100" cy="28" r="3.2" fill="#F472B6"/><circle cx="88" cy="30" r="2.2" fill="#22D3EE"/><circle cx="112" cy="30" r="2.2" fill="#22D3EE"/>`
+    : `<path d="M92 34L100 20L108 34Z" fill="#F472B6"/>`;
+  const sparkles = mood === 'excited'
+    ? [[30, 40], [172, 34], [22, 130], [182, 150], [150, 12]].map(([x, y], i) => `<path class="spk" style="animation-delay:${-i * 0.23}s" d="${starPath(x, y, 7)}" fill="#fff"/>`).join('')
+    : '';
+  const cardSvg = card ? `<g transform="rotate(-8 100 150)"><rect x="84" y="128" width="32" height="44" rx="4" fill="url(#${id}c)" stroke="#fff" stroke-width="2.5"/><rect x="89" y="133" width="22" height="16" rx="2" fill="#fff" opacity=".55"/><rect x="89" y="153" width="22" height="3" rx="1.5" fill="#fff" opacity=".7"/><rect x="89" y="159" width="14" height="3" rx="1.5" fill="#fff" opacity=".7"/></g>` : '';
+  return `<svg class="hl m-${mood}" viewBox="0 0 200 200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+<linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="${id}c" x1="0" y1="0" x2=".6" y2=".6" spreadMethod="reflect">${cc.map((c, i) => `<stop offset="${i / (cc.length - 1)}" stop-color="${c}"/>`).join('')}<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1.2 1.2" dur="4s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<ellipse class="h-shadow" cx="100" cy="189" rx="46" ry="6.5" fill="#000" opacity=".28"/>
+<g class="h-all"><g class="h-bob">
+<g class="h-tail"><path d="M138 160C170 165 182 140 172 120" stroke="#7C3AED" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M172 120L162 106L184 108Z" fill="#FBBF24" stroke="#FBBF24" stroke-width="4" stroke-linejoin="round"/></g>
+<path class="h-wl" d="M60 118C34 104 22 84 26 66C36 76 44 78 52 76C50 88 56 100 70 108Z" fill="url(#${id}w)"/>
+<path class="h-wr" d="M140 118C166 104 178 84 174 66C164 76 156 78 148 76C150 88 144 100 130 108Z" fill="url(#${id}w)"/>
+<ellipse cx="100" cy="146" rx="46" ry="40" fill="url(#${id}b)"/>
+<ellipse cx="100" cy="152" rx="30" ry="29" fill="url(#${id}g)"/>
+<path d="M76 142Q100 148 124 142M74 156Q100 162 126 156M78 170Q100 175 122 170" stroke="#E9A90C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="78" cy="183" rx="15" ry="8" fill="#7C3AED"/><ellipse cx="122" cy="183" rx="15" ry="8" fill="#7C3AED"/>
+<g fill="#FFF3C4"><circle cx="70" cy="184" r="2.6"/><circle cx="78" cy="186" r="2.6"/><circle cx="86" cy="184" r="2.6"/><circle cx="114" cy="184" r="2.6"/><circle cx="122" cy="186" r="2.6"/><circle cx="130" cy="184" r="2.6"/></g>
+${cardSvg}
+<ellipse cx="80" cy="150" rx="9" ry="11" fill="#8B5CF6" transform="rotate(25 80 150)"/><ellipse cx="120" cy="150" rx="9" ry="11" fill="#8B5CF6" transform="rotate(-25 120 150)"/>
+<path d="M70 46C64 30 66 18 74 10C76 24 82 34 88 40Z" fill="#FBBF24"/><path d="M130 46C136 30 134 18 126 10C124 24 118 34 112 40Z" fill="#FBBF24"/>
+${top}
+<path d="M46 70L28 58L44 86Z" fill="#7C3AED"/><path d="M154 70L172 58L156 86Z" fill="#7C3AED"/>
+<ellipse cx="100" cy="80" rx="58" ry="50" fill="url(#${id}b)"/>
+<ellipse cx="78" cy="50" rx="18" ry="8" fill="#fff" opacity=".22" transform="rotate(-20 78 50)"/>
+<ellipse cx="100" cy="104" rx="30" ry="20" fill="#C4B5FD"/>
+<ellipse cx="91" cy="99" rx="2.8" ry="2.2" fill="#5B21B6"/><ellipse cx="109" cy="99" rx="2.8" ry="2.2" fill="#5B21B6"/>
+${mouth[mood] || mouth.idle}
+${eyes}
+<ellipse cx="58" cy="98" rx="9" ry="5" fill="#F472B6" opacity=".55"/><ellipse cx="142" cy="98" rx="9" ry="5" fill="#F472B6" opacity=".55"/>
+</g></g>
+${sparkles}
+</svg>`;
+}
+function mountHortli(el) {
+  el.innerHTML = hortliSVG(el.dataset.hortli || 'idle', { card: !('nocard' in el.dataset), crown: 'crown' in el.dataset });
+  if ('jump' in el.dataset) el.addEventListener('click', () => jump(el));
+}
+function setMood(el, mood) { el.dataset.hortli = mood; mountHortli(el); }
+function jump(el) {
+  const s = el.querySelector('.hl'); if (!s) return;
+  s.classList.remove('jump'); void s.getBoundingClientRect(); s.classList.add('jump');
+}
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv = document.getElementById('confetti'), cx = cv.getContext('2d');
+let parts = [], raf = 0;
+function fit() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; }
+addEventListener('resize', fit); fit();
+const CC = ['#22D3EE', '#A78BFA', '#F472B6', '#FBBF24', '#2EE59D', '#8B5CF6'];
+function confetti(x, y, n = 80) {
+  if (reduce) return;
+  for (let k = 0; k < n; k++) {
+    const a = Math.random() * Math.PI * 2, v = 4 + Math.random() * 8;
+    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 6, r: Math.random() * 6.28, vr: (Math.random() - .5) * .4, w: 6 + Math.random() * 6, h: 4 + Math.random() * 6, c: CC[k % CC.length], life: 1 });
+  }
+  if (!raf) raf = requestAnimationFrame(tick);
+}
+function tick() {
+  const d = devicePixelRatio; cx.clearRect(0, 0, cv.width, cv.height);
+  parts = parts.filter(p => p.life > 0);
+  for (const p of parts) {
+    p.vy += .32; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life -= .011;
+    cx.save(); cx.globalAlpha = Math.max(p.life, 0); cx.translate(p.x * d, p.y * d); cx.rotate(p.r); cx.fillStyle = p.c;
+    cx.fillRect(-p.w * d / 2, -p.h * d / 2, p.w * d, p.h * d); cx.restore();
+  }
+  raf = parts.length ? requestAnimationFrame(tick) : 0;
+  if (!raf) cx.clearRect(0, 0, cv.width, cv.height);
+}
+
+/* =========================================================
+   Code aus der Adresse: ?code=ABC123 (optional &store=android|ios, &lang=de|en|fr|it)
+   ========================================================= */
+const CODE_RE = /^[A-Za-z0-9-]{4,40}$/;
+function cleanCode(v) { return (v || '').trim().replace(/\s+/g, ''); }
+let CODE = cleanCode(params.get('code'));
+if (!CODE_RE.test(CODE)) CODE = '';
+const STORE = (params.get('store') || '').toLowerCase();
+const UA = navigator.userAgent || '';
+const IS_IOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const IS_ANDROID = /Android/.test(UA);
+
+function applyLang() {
+  document.documentElement.lang = LANG === 'de' ? 'de-CH' : LANG;
+  document.title = t('pageTitle');
+  document.querySelectorAll('[data-t]').forEach(el => {
+    const k = el.dataset.t; const v = t(k);
+    if (k === 'howPlay') el.innerHTML = v; else el.textContent = v;
+  });
+  document.getElementById('langSel').value = LANG;
+  document.getElementById('entryIn').placeholder = 'ABCD-1234';
+  setupStores();
+  greet();
+}
+let gi = 0;
+function greet() {
+  const g = document.getElementById('greet');
+  g.textContent = GREET[LANGS.indexOf(LANG)][gi % 3];
+  g.style.animation = 'none'; void g.offsetWidth; g.style.animation = '';
+}
+
+function setupStores() {
+  const a = document.getElementById('storeAndroid'), i = document.getElementById('storeIos');
+  a.hidden = STORE === 'ios'; i.hidden = STORE === 'android';
+  if (!STORE) { // passende Plattform zuerst
+    if (IS_IOS) { i.classList.add('mine'); a.parentNode.insertBefore(i, a); }
+    else if (IS_ANDROID) a.classList.add('mine');
+  } else { (STORE === 'ios' ? i : a).classList.add('mine'); document.getElementById('stores').style.gridTemplateColumns = '1fr'; }
+  document.getElementById('playRedeem').href = CODE ? PLAY_REDEEM(CODE) : PLAY_URL;
+  document.getElementById('playStore').href = PLAY_URL;
+  const iR = document.getElementById('iosRedeem'), iS = document.getElementById('iosStore');
+  if (IOS_LIVE) {
+    i.classList.remove('off'); i.querySelector('.soon').hidden = true;
+    iR.href = CODE ? IOS_REDEEM(CODE) : IOS_URL; iS.href = IOS_URL; iR.removeAttribute('aria-disabled');
+  } else {
+    i.classList.add('off'); i.querySelector('.soon').hidden = false;
+    [iR, iS].forEach(x => { x.removeAttribute('href'); x.setAttribute('aria-disabled', 'true'); });
+    i.querySelector('.how').textContent = t('iosSoon');
+  }
+}
+
+/* Kopieren */
+async function copyCode() {
+  const btn = document.getElementById('copyBtn'), hint = document.getElementById('copyHint'), out = document.getElementById('code');
+  let ok = false;
+  try { await navigator.clipboard.writeText(CODE); ok = true; } catch (_) {
+    try {
+      const ta = document.createElement('textarea'); ta.value = CODE; ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0'; document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, CODE.length); ok = document.execCommand('copy'); ta.remove();
+    } catch (_) { ok = false; }
+  }
+  if (ok) {
+    btn.classList.add('done'); document.getElementById('copyLabel').textContent = t('copied');
+    hint.className = 'copyhint ok'; hint.textContent = t('copiedHint');
+    const h = document.getElementById('hero'); setMood(h, 'excited'); h.dataset.crown = ''; mountHortli(h); jump(h);
+    gi++; greet();
+    const r = btn.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 2, 110);
+    clearTimeout(copyCode.t); copyCode.t = setTimeout(() => { btn.classList.remove('done'); document.getElementById('copyLabel').textContent = t('copy'); }, 2600);
+  } else {
+    const sel = getSelection(), rg = document.createRange(); rg.selectNodeContents(out); sel.removeAllRanges(); sel.addRange(rg);
+    hint.className = 'copyhint'; hint.textContent = t('copyFail');
+  }
+}
+
+/* Start */
+document.querySelectorAll('[data-hortli]').forEach(mountHortli);
+mountSu();
+if (CODE) document.getElementById('code').textContent = CODE;
+else document.getElementById('page').classList.add('is-empty');
+applyLang();
+document.getElementById('copyBtn').addEventListener('click', copyCode);
+document.getElementById('langSel').addEventListener('change', e => {
+  LANG = e.target.value; try { localStorage.setItem('sortup.lang', LANG); } catch (_) {}
+  applyLang();
+});
+document.getElementById('hero').addEventListener('click', () => {
+  const h = document.getElementById('hero'); jump(h); gi++; greet();
+  const r = h.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 3, 50);
+});
+document.getElementById('entry').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = cleanCode(document.getElementById('entryIn').value);
+  if (!CODE_RE.test(v)) { document.getElementById('entryHint').textContent = t('ncBad'); return; }
+  const p = new URLSearchParams(location.search); p.set('code', v);
+  location.search = p.toString();
+});
+// Begrüssung: kleiner Jubel beim Ankommen
+setTimeout(() => {
+  const h = document.getElementById('hero'); jump(h);
+  if (CODE) { const r = h.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + r.height / 3, 140); }
+}, 450);
+</script>
+</body>
+</html>
