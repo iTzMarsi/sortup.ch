@@ -5,6 +5,27 @@ ausgeliefert über GitHub Pages mit eigener Domain (`CNAME`).
 
 Quelle ist der Ordner `website/` im privaten App-Repo; Änderungen dort machen und hierher übernehmen.
 
+## Rechtstexte (AGB, Datenschutz, Impressum) in DE/EN/FR/IT
+
+Quelle sind die Markdown-Dateien in `legal/<sprache>/` (`agb.md`, `datenschutz.md`, `impressum.md`).
+Massgebend ist Deutsch; EN/FR/IT sind Übersetzungen mit entsprechendem Hinweis. Nach jeder Änderung:
+
+```
+pip install markdown
+python3 tools/build_legal.py
+```
+
+Das Skript schreibt `agb.html` usw. (Deutsch), `en/`, `fr/`, `it/` und die Kurz-URLs `/agb/`, `/datenschutz/`,
+`/impressum/` (leiten in die Sprache aus `?lang=`, der gespeicherten Wahl oder dem Browser, sonst Deutsch).
+Alle Sprachen müssen dieselben Überschriften in derselben Reihenfolge haben: Die Anker kommen aus der deutschen
+Fassung (`{#id}` legt einen festen Anker fest), damit der Sprach-Umschalter den Abschnitt behält.
+
+## Sprach-Umschalter
+
+Gleicher Umschalter auf Startseite, Rechtstexten und Einlöse-Seite: Logik in `lang-switch.js`, Aussehen in
+`tools/lang-switch.css` (das Build-Skript kopiert es zwischen die `lsw`-Marker in `index.html` und
+`redeem/index.html`). Die Wahl wird als `sortup.lang` gespeichert; die Startseite versteht auch `?lang=de|en|fr|it`.
+
 ## Einlöse-Seite für Promo-Codes (`/redeem/`)
 
 Für QR-Codes, die Promo-Codes verteilen. Die Seite liest den Code aus der Adresse, zeigt ihn gross mit

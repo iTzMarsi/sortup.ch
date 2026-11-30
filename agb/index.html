@@ -2,11 +2,22 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>AGB – SortUp</title>
+<title>Nutzungsbedingungen – SortUp</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://sortup.ch/agb.html">
-<meta http-equiv="refresh" content="0; url=/agb.html">
-<script>location.replace('/agb.html' + location.hash);</script>
+<script>
+(function () {
+  var L = ['en', 'fr', 'it'], l = '';
+  try { l = (new URLSearchParams(location.search).get('lang') || '').toLowerCase(); } catch (_) {}
+  if (l !== 'de' && L.indexOf(l) < 0) { try { l = localStorage.getItem('sortup.lang') || ''; } catch (_) {} }
+  if (l !== 'de' && L.indexOf(l) < 0) {
+    var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'de';
+    l = n.slice(0, 2).toLowerCase();
+  }
+  location.replace((L.indexOf(l) >= 0 ? '/' + l : '') + '/agb.html' + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/agb.html"></noscript>
 </head>
-<body><p><a href="/agb.html">AGB</a></p></body>
+<body><p><a href="/agb.html">Nutzungsbedingungen</a> · <a href="/en/agb.html">EN</a> · <a href="/fr/agb.html">FR</a> · <a href="/it/agb.html">IT</a></p></body>
 </html>

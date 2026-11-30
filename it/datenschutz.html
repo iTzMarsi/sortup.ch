@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy – SortUp</title>
+<meta name="description" content="Informativa sulla privacy dell’app SortUp e del sito sortup.ch.">
+<link rel="canonical" href="https://sortup.ch/it/datenschutz.html">
+<link rel="alternate" hreflang="de-CH" href="https://sortup.ch/datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://sortup.ch/en/datenschutz.html">
+<link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/datenschutz.html">
+<link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/datenschutz.html">
+<link rel="alternate" hreflang="x-default" href="https://sortup.ch/datenschutz.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Nunito;src:url(../fonts/Nunito-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(../fonts/Nunito-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(../fonts/Nunito-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+*{box-sizing:border-box}
+body{font-family:Nunito,system-ui,sans-serif;background:#0F1020;color:#F4F2FF;line-height:1.6;margin:0}
+main{max-width:760px;margin:0 auto;padding:20px 22px 80px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;position:sticky;top:0;z-index:5;padding:12px 0;background:rgba(15,16,32,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.top>a{color:#F4F2FF;text-decoration:none;font-weight:900;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+.top>a:hover{color:#A78BFA}
+h1{font-weight:900;font-size:clamp(1.55em,7.5vw,2.2em);line-height:1.1;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;margin:.2em 0 .5em} h2{font-weight:900;color:#A78BFA;margin-top:1.8em;scroll-margin-top:76px}
+h3{font-weight:900;margin-top:1.4em;scroll-margin-top:76px}
+a{color:#22D3EE;overflow-wrap:anywhere} b,strong{font-weight:700}
+.tbl{overflow-x:auto} table{border-collapse:collapse;width:100%} td,th{border:1px solid #363A6B;padding:8px;text-align:left;vertical-align:top}
+th{background:#1A1B33} li{margin:.25em 0}
+nav.toc{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0} nav.toc ol{margin:.3em 0;padding-left:1.4em}
+.tr-note{background:#1A1B33;border-left:4px solid #FBBF24;padding:10px 14px;border-radius:8px;color:#CCCAE8;font-size:.95em}
+.foot{margin-top:3em;border-top:1px solid #363A6B;padding-top:1em;color:#A9A6C9;font-size:.95em}
+.lsw{position:relative;flex:none;font-family:inherit}
+.lsw-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 12px 0 11px;border-radius:999px;background:#24264A;border:1px solid #363A6B;color:#F4F2FF;font:inherit;font-weight:900;font-size:14px;letter-spacing:.04em;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:border-color .15s ease,background-color .15s ease,transform .1s ease}
+.lsw-btn:hover{border-color:#8B5CF6;background:#2B2E58}
+.lsw-btn:active{transform:scale(.97)}
+.lsw-btn:focus-visible{outline:2px solid #A78BFA;outline-offset:3px}
+.lsw-btn svg{width:17px;height:17px;fill:none;stroke:#CCCAE8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lsw-btn .lsw-chev{width:14px;height:14px;stroke-width:2.6;transition:transform .2s cubic-bezier(.23,1,.32,1)}
+.lsw.open .lsw-btn{border-color:#8B5CF6}
+.lsw.open .lsw-chev{transform:rotate(180deg)}
+.lsw-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:196px;margin:0;padding:6px;list-style:none;background:#1A1B33;border:1px solid #363A6B;border-radius:16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.65),0 0 0 1px rgba(139,92,246,.1);opacity:0;visibility:hidden;transform:translateY(-4px) scale(.97);transform-origin:top right;transition:opacity .16s ease,transform .18s cubic-bezier(.23,1,.32,1),visibility 0s linear .18s}
+.lsw.open .lsw-menu{opacity:1;visibility:visible;transform:none;transition:opacity .16s ease,transform .18s cubic-bezier(.23,1,.32,1),visibility 0s}
+.lsw-menu a{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:11px;color:#F4F2FF;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;outline:none}
+.lsw-menu a:hover,.lsw-menu a:focus-visible{background:#24264A}
+.lsw-menu a:focus-visible{box-shadow:inset 0 0 0 2px #A78BFA}
+.lsw-code{display:inline-grid;place-items:center;width:32px;height:24px;border-radius:7px;background:#24264A;color:#CCCAE8;font-size:12px;font-weight:900;letter-spacing:.06em;flex:none}
+.lsw-menu a:hover .lsw-code,.lsw-menu a:focus-visible .lsw-code{background:#2F3260}
+.lsw-menu a[aria-current="true"]{color:#C4B5FD}
+.lsw-menu a[aria-current="true"] .lsw-code{background:#8B5CF6;color:#fff}
+.lsw-check{width:16px;height:16px;margin-left:auto;fill:none;stroke:#A78BFA;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;visibility:hidden}
+.lsw-menu a[aria-current="true"] .lsw-check{visibility:visible}
+@media (prefers-reduced-motion:reduce){.lsw-btn,.lsw-menu,.lsw.open .lsw-menu,.lsw-chev{transition:none}}
+</style>
+<script src="../lang-switch.js" defer></script>
+</head>
+<body><main>
+<div class="top"><a href="../index.html?lang=it">← SortUp</a><div class="lsw"><button class="lsw-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Scegli la lingua: Italiano"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lsw-cur">IT</span><svg class="lsw-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="lsw-menu" aria-label="Scegli la lingua"><li><a href="../datenschutz.html" data-lang="de" hreflang="de" lang="de" data-keep-hash aria-current="false"><span class="lsw-code">DE</span>Deutsch<svg class="lsw-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="../en/datenschutz.html" data-lang="en" hreflang="en" lang="en" data-keep-hash aria-current="false"><span class="lsw-code">EN</span>English<svg class="lsw-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="../fr/datenschutz.html" data-lang="fr" hreflang="fr" lang="fr" data-keep-hash aria-current="false"><span class="lsw-code">FR</span>Français<svg class="lsw-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="datenschutz.html" data-lang="it" hreflang="it" lang="it" data-keep-hash aria-current="true"><span class="lsw-code">IT</span>Italiano<svg class="lsw-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li></ul></div></div>
+<h1>Informativa sulla privacy</h1>
+<p>Vale per l’app SortUp e per il sito sortup.ch. Stato: 30 novembre 2026.</p>
+<p class="tr-note">Questa è una traduzione a titolo informativo. Fa fede unicamente la <a href="../datenschutz.html" hreflang="de">versione tedesca</a>.</p>
+<nav class="toc" aria-label="Indice"><b>Indice</b><ol><li><a href="#wer-ist-verantwortlich">Chi è responsabile?</a></li><li><a href="#das-wichtigste-in-kuerze">L’essenziale in breve</a></li><li><a href="#welche-daten-wir-bearbeiten-und-wofuer">Quali dati trattiamo e perché</a></li><li><a href="#bekanntgabe-ins-ausland">Comunicazione all’estero</a></li><li><a href="#wie-lange-daten-gespeichert-werden">Per quanto tempo vengono conservati i dati</a></li><li><a href="#datensicherheit">Sicurezza dei dati</a></li><li><a href="#keine-automatisierten-einzelentscheidungen">Nessuna decisione individuale automatizzata</a></li><li><a href="#deine-rechte">I tuoi diritti</a></li><li><a href="#alter">Età</a></li><li><a href="#aenderungen">Modifiche</a></li></ol></nav>
+<h2 id="wer-ist-verantwortlich">1. Chi è responsabile?</h2>
+<p>Responsabile del trattamento dei tuoi dati personali è:</p>
+<p>Sören Rechberger, ditta individuale<br>
+Büelhofstrasse 44<br>
+8405 Winterthur<br>
+Svizzera<br>
+E-mail: <a href="mailto:support@sortup.ch">support@sortup.ch</a></p>
+<p>Trattiamo i dati personali secondo la legge federale svizzera sulla protezione dei dati (LPD).</p>
+<h2 id="das-wichtigste-in-kuerze">2. L’essenziale in breve</h2>
+<ul>
+<li>SortUp non richiede un account utente e non contiene tracciamento pubblicitario né strumenti di analisi propri.</li>
+<li>Attualmente SortUp non mostra pubblicità. Prima di introdurre la pubblicità adegueremo la presente informativa sulla privacy.</li>
+<li>Durante la scansione l’app elabora l’immagine della fotocamera solo temporaneamente sul tuo dispositivo. Non vengono creati, salvati o caricati file foto o video.</li>
+<li>L’app salva la tua collezione, le tue sessioni e le tue impostazioni sul tuo dispositivo. Possono finire nel backup del dispositivo del tuo account Google o Apple, ma ciò non protegge in ogni caso dalla perdita (vedi cifra 3). Non gestiamo un server nostro su cui si trovi la tua collezione.</li>
+<li>I dati vengono trasmessi a terzi soprattutto nei seguenti casi: durante il download di dati delle carte, dei prezzi e dei tassi di cambio, per i dati tecnici di diagnostica del riconoscimento del testo (Google ML Kit), per gli acquisti tramite Google o Apple, durante la visita del sito web e quando ci invii un feedback, ti iscrivi alla lista d’attesa o ci scrivi. I dettagli si trovano alla cifra 3.</li>
+</ul>
+<h2 id="welche-daten-wir-bearbeiten-und-wofuer">3. Quali dati trattiamo e perché</h2>
+<h3 id="kamera-und-scans">Fotocamera e scansioni</h3>
+<p>Alla prima scansione l’app chiede l’autorizzazione per la fotocamera. Durante la scansione elabora i singoli fotogrammi della fotocamera temporaneamente nella memoria di lavoro del tuo dispositivo. Non vengono creati, salvati o caricati file foto o video. L’app salva i risultati (carte riconosciute, prezzi stimati, pile, sessioni, impostazioni) localmente sul tuo dispositivo. Salva localmente anche quando hai accettato le condizioni d’uso e l’informativa sulla privacy. Elimini questi dati nell’app o disinstallando l’app. Cosa finisce nei backup è descritto più sotto in <a href="#backups-und-teilen">«Backup, file di backup e condivisione»</a>.</p>
+<h3 id="zaehler-gratis-scans">Contatore delle scansioni gratuite</h3>
+<p>Nella versione gratuita l’app conta quante scansioni hai effettuato nel periodo di 7 giorni in corso. Vengono salvati solo il periodo e il numero di scansioni, nessun identificativo, nessuna carta e nessun’altra informazione su di te. Dopo 7 giorni il contatore viene azzerato. L’app salva questo valore nella memoria protetta del sistema operativo sul tuo dispositivo, su iOS nel portachiavi e su Android nel Block Store dei servizi Google Play. Può rimanere anche dopo l’eliminazione dell’app. Serve solo a rispettare il contingente gratuito e non ci viene trasmesso.</p>
+<h3 id="abruf-von-karten-preis-und-kursdaten">Recupero dei dati delle carte, dei prezzi e dei tassi di cambio</h3>
+<p>L’app scarica questi dati direttamente dai fornitori indicati di seguito. Per motivi tecnici i fornitori ricevono necessariamente il tuo indirizzo IP, l’ora, il file richiesto ed eventualmente il tipo di dispositivo e il sistema operativo. Non inviamo dati di scansione o della collezione. Alcuni fornitori distribuiscono i loro dati tramite reti di distribuzione dei contenuti (CDN) come Cloudflare; la tua richiesta può quindi passare da server in diversi Paesi. I fornitori trattano queste informazioni sotto la propria responsabilità secondo le proprie disposizioni sulla protezione dei dati.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Fornitore</th>
+<th>Scopo</th>
+<th>Gestore / sede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ygoprodeck.com/privacy-policy/">YGOPRODeck</a></td>
+<td>Dati delle carte Yu-Gi-Oh!, prezzi statunitensi (TCGplayer)</td>
+<td>Paese sconosciuto, vedi cifra 4</td>
+</tr>
+<tr>
+<td>Cardmarket</td>
+<td>Price Guide pubblico (Yu-Gi-Oh! e Pokémon)</td>
+<td>Sammelkartenmarkt GmbH &amp; Co. KG, Berlino, Germania</td>
+</tr>
+<tr>
+<td><a href="https://www.tcgdex.net/privacy-policy">TCGdex</a></td>
+<td>Dati delle carte Pokémon</td>
+<td>Florian Bouillon, trattamento nell’UE (secondo le proprie indicazioni)</td>
+</tr>
+<tr>
+<td><a href="https://frankfurter.dev/">Frankfurter</a></td>
+<td>Tassi di cambio della Banca centrale europea</td>
+<td>Progetto open source, distribuito tramite Cloudflare. Secondo le proprie indicazioni non raccoglie dati personali.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="texterkennung-mit-google-ml-kit">Riconoscimento del testo con Google ML Kit</h3>
+<p>Per il riconoscimento del testo l’app usa ML Kit di Google. Il riconoscimento avviene sul dispositivo; le immagini della fotocamera e il testo riconosciuto non vengono inviati a Google. ML Kit invia però a Google dati tecnici di diagnostica e di utilizzo: produttore del dispositivo, modello, versione e build del sistema operativo, nome e versione dell’app, valori di prestazione come la durata dell’elaborazione, la configurazione tecnica (p. es. formato e risoluzione dell’immagine), eventi e codici di errore, nonché un identificativo per installazione. Questo identificativo non è pensato per identificare in modo univoco te o il tuo dispositivo. Google trasmette i dati in forma cifrata, li usa per la diagnostica e l’analisi di ML Kit e, secondo le proprie indicazioni, non li trasmette a terzi. Questa trasmissione non può essere disattivata in ML Kit.</p>
+<h3 id="kaeufe-und-abos">Acquisti e abbonamenti</h3>
+<p>Gli acquisti avvengono tramite Google Play o l’App Store. Google e Apple trattano i tuoi dati dell’account e di pagamento sotto la propria responsabilità. L’app interroga lo stato del tuo abbonamento direttamente presso lo store e lo salva localmente (valido fino a 7 giorni senza Internet). Tramite le console per sviluppatori riceviamo informazioni sugli acquisti, come numero d’ordine, prodotto, data e ora, Paese, importo e stato, ma nessun dato di pagamento. Ci servono queste informazioni per la contabilità.</p>
+<h3 id="feedback">Feedback</h3>
+<p>Dopo un giro di scansione di almeno 5 carte puoi darci un feedback facoltativo. L’app invia solo la tua valutazione in stelle (1–5) e il tuo testo (al massimo 300 caratteri) a una funzione cloud presso Google Cloud a Zurigo (Svizzera). Versione dell’app, dispositivo, sistema operativo e livello di abbonamento non vengono inviati. La funzione inoltra il feedback tramite il nostro servizio e-mail Hostpoint a support@sortup.ch e non lo salva. Per motivi tecnici Google Cloud vede il tuo indirizzo IP e cancella i registri di accesso dopo al massimo 30 giorni. Il funzionamento e la manutenzione delle funzioni cloud sono affidati a un fornitore di servizi IT in Svizzera da noi incaricato in qualità di responsabile del trattamento. Può trattare i dati solo su nostro incarico.</p>
+<p>Se l’invio diretto non funziona, ad esempio senza connessione Internet, si apre la tua app di posta con un messaggio preparato. Questo contiene inoltre la versione dell’app, il sistema operativo (iOS o Android) e il livello di abbonamento. Prima di inviarlo vedi cosa contiene. Poiché il messaggio parte dalla tua casella di posta, in tal caso riceviamo anche il tuo indirizzo e-mail. Usiamo il feedback per migliorare l’app ed eventualmente per risponderti.</p>
+<h3 id="kontakt-per-e-mail">Contatto via e-mail</h3>
+<p>Se ci scrivi, trattiamo il tuo indirizzo e-mail e il contenuto del tuo messaggio per rispondere alla tua richiesta. Il nostro servizio e-mail è Hostpoint SA in Svizzera.</p>
+<h3 id="backups-und-teilen">Backup, file di backup e condivisione</h3>
+<p>A seconda delle impostazioni del tuo dispositivo, la tua collezione (le sessioni con le carte scansionate) e le tue impostazioni finiscono nel backup del dispositivo del tuo account Google o Apple. I dati delle carte e dei prezzi scaricati ne sono esclusi, perché l’app può ricaricarli in qualsiasi momento. Non abbiamo accesso a questi backup. Un backup del dispositivo però non sempre riporta indietro le tue sessioni:</p>
+<ul>
+<li><strong>iPhone:</strong> se elimini l’app e la reinstalli dall’App Store, le tue sessioni sono perse, anche con un backup iCloud. Il backup interviene solo se ripristini un intero iPhone, ad esempio passando a un nuovo dispositivo.</li>
+<li><strong>Android:</strong> se reinstalli SortUp dal Play Store, le tue sessioni tornano solo se il backup di Google è attivo. Viene eseguito circa una volta al giorno, quindi le modifiche delle ultime ore possono mancare. Se installi l’app da un file scaricato (APK), le sessioni sono perse.</li>
+<li><strong>Entrambi:</strong> se ripristini il telefono o passi a uno nuovo senza backup, le tue sessioni sono perse.</li>
+</ul>
+<p>Solo un file di backup ti protegge da tutti questi casi. Con Pro puoi crearlo in Impostazioni › Backup. Non rispondiamo delle sessioni perse nel quadro delle condizioni d’uso (cifre 11 e 12 delle <a href="agb.html#deine-verantwortung">CG</a>). Il file di backup viene creato solo se lo avvii tu e si trova dove lo salvi. Noi non lo riceviamo. Puoi ripristinare un file di backup anche senza abbonamento. Anche l’esportazione come testo o CSV e il protocollo di scansione li condividi solo se lo avvii tu. Per l’app di destinazione scelta valgono le sue disposizioni sulla protezione dei dati.</p>
+<h3 id="webseite">Sito web sortup.ch</h3>
+<p>Il sito web è ospitato su GitHub Pages (GitHub, Inc., USA, un’azienda di Microsoft). Hostpoint SA (Svizzera) fornisce solo il dominio e l’e-mail. A ogni visita GitHub salva il tuo indirizzo IP per motivi di sicurezza, anche se non hai un account GitHub. Per quanto tempo lo stabilisce GitHub, vedi il <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Non abbiamo accesso a questi registri. Il sito non usa cookie, né strumenti di analisi, né carica nulla da terzi.</p>
+<h3 id="warteliste">Lista d’attesa</h3>
+<p>Su sortup.ch puoi iscriverti alla lista d’attesa della beta. Il modulo invia il tuo indirizzo e-mail e, facoltativamente, il tipo di telefono (iPhone o Android) a una funzione cloud presso Google Cloud a Zurigo. Questa inoltra le informazioni tramite il nostro servizio e-mail Hostpoint a support@sortup.ch e non salva nulla. Per i registri di accesso e il funzionamento vale quanto indicato per il feedback. Un campo nascosto serve solo alla protezione dai bot di spam e per te resta vuoto. Se l’invio non riesce, la pagina ti propone di inviare le stesse informazioni via e-mail. Usiamo le tue informazioni solo per informarti sulla beta e sul lancio di SortUp. Puoi cancellarti in qualsiasi momento via e-mail a <a href="mailto:support@sortup.ch">support@sortup.ch</a>.</p>
+<h2 id="bekanntgabe-ins-ausland">4. Comunicazione all’estero</h2>
+<p>Alcuni dei destinatari indicati si trovano fuori dalla Svizzera:</p>
+<ul>
+<li><strong>Svizzera:</strong> le funzioni cloud per il feedback e la lista d’attesa funzionano nella regione Google Cloud di Zurigo. E-mail e dominio si trovano presso Hostpoint in Svizzera.</li>
+<li><strong>UE/SEE (Germania per Cardmarket, UE per TCGdex):</strong> secondo l’allegato 1 dell’ordinanza sulla protezione dei dati (OPDa), questi Stati garantiscono una protezione adeguata dei dati.</li>
+<li><strong>USA:</strong> Google (ML Kit, Google Cloud) e GitHub (sito web) hanno sede negli USA. Le aziende statunitensi certificate secondo lo Swiss-U.S. Data Privacy Framework sono considerate adeguatamente protette. GitHub fa riferimento a questo quadro nel suo Privacy Statement.</li>
+<li><strong>Altri Stati o Stati sconosciuti:</strong> YGOPRODeck non indica chiaramente il gestore e l’ubicazione dei server. Inoltre le fonti di dati possono distribuire i loro dati in tutto il mondo tramite reti di distribuzione dei contenuti (p. es. Cloudflare). La tua richiesta può quindi essere trattata anche in Stati senza una protezione adeguata dei dati. Fondiamo questa comunicazione sull’art. 17 cpv. 1 lett. b n. 1 LPD: è direttamente connessa con l’esecuzione del contratto d’uso con te, perché senza queste richieste l’app non può caricare dati delle carte, dei prezzi e dei tassi di cambio.</li>
+</ul>
+<h2 id="wie-lange-daten-gespeichert-werden">5. Per quanto tempo vengono conservati i dati</h2>
+<ul>
+<li>Dati nell’app: finché non li elimini o disinstalli l’app. Le copie nel backup del dispositivo le elimini nelle impostazioni di backup del dispositivo.</li>
+<li>Contatore delle scansioni gratuite: viene azzerato ogni 7 giorni e può rimanere nella memoria del sistema operativo anche dopo l’eliminazione dell’app.</li>
+<li>File di backup: restano presso di te finché non li elimini tu.</li>
+<li>E-mail e feedback: fino alla conclusione della tua richiesta, poi al massimo 24 mesi.</li>
+<li>Lista d’attesa (comprese le e-mail inoltrate): finché non ti cancelli o finché non sciogliamo la lista d’attesa dopo il lancio.</li>
+<li>Registri delle funzioni cloud (con indirizzo IP): al massimo 30 giorni.</li>
+<li>Registri del server del sito web: li stabilisce GitHub.</li>
+<li>Informazioni sugli acquisti: 10 anni, a causa dell’obbligo legale di conservazione dei documenti contabili (art. 958f CO).</li>
+<li>Per gli altri fornitori terzi valgono i loro termini.</li>
+</ul>
+<h2 id="datensicherheit">6. Sicurezza dei dati</h2>
+<p>App, sito web e funzioni cloud trasmettono dati solo in forma cifrata (HTTPS). I dati locali si trovano nella memoria protetta dell’app sul tuo dispositivo. Poiché non ci sono account, trattiamo il minor numero possibile di dati personali.</p>
+<h2 id="keine-automatisierten-einzelentscheidungen">7. Nessuna decisione individuale automatizzata</h2>
+<p>SortUp non prende decisioni individuali automatizzate ai sensi dell’art. 21 LPD. La stima del prezzo è uno strumento e non una decisione che ti riguarda.</p>
+<h2 id="deine-rechte">8. I tuoi diritti</h2>
+<p>Hai i diritti previsti dalla legge svizzera sulla protezione dei dati. Tra questi rientrano in particolare l’accesso ai tuoi dati (art. 25 LPD) e, nella misura prevista dalla legge, la loro consegna o trasmissione (art. 28 LPD), la rettifica e la cancellazione. Puoi inoltre opporti espressamente a un trattamento (art. 30 cpv. 2 lett. b LPD). Per farlo scrivi a <a href="mailto:support@sortup.ch">support@sortup.ch</a>. Possiamo chiedere una prova d’identità. Non conosciamo i dati sul tuo dispositivo, nei tuoi backup e nei tuoi file di backup. Li elimini tu stesso. Per i dati presso Google, Apple, GitHub e le fonti di dati rivolgiti direttamente a questi fornitori.</p>
+<p>Puoi inoltre rivolgerti con una segnalazione all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT, Feldeggweg 1, 3003 Berna, <a href="https://www.edoeb.admin.ch">www.edoeb.admin.ch</a>).</p>
+<h2 id="alter">9. Età</h2>
+<p>SortUp si rivolge a persone dai 16 anni in su e non è destinato ai bambini.</p>
+<h2 id="aenderungen">10. Modifiche</h2>
+<p>Adeguiamo la presente informativa sulla privacy quando l’app o il diritto cambiano, e in ogni caso prima di introdurre la pubblicità o nuovi servizi di terzi. Vale la versione pubblicata su sortup.ch.</p>
+<p class="foot"><a href="../index.html?lang=it">Home</a> · <a href="agb.html">CG</a> · <a href="datenschutz.html">Privacy</a> · <a href="impressum.html">Note legali</a> · <a href="mailto:support@sortup.ch">support@sortup.ch</a></p>
+</main></body></html>

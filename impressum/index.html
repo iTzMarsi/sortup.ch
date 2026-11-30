@@ -5,8 +5,19 @@
 <title>Impressum – SortUp</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://sortup.ch/impressum.html">
-<meta http-equiv="refresh" content="0; url=/impressum.html">
-<script>location.replace('/impressum.html' + location.hash);</script>
+<script>
+(function () {
+  var L = ['en', 'fr', 'it'], l = '';
+  try { l = (new URLSearchParams(location.search).get('lang') || '').toLowerCase(); } catch (_) {}
+  if (l !== 'de' && L.indexOf(l) < 0) { try { l = localStorage.getItem('sortup.lang') || ''; } catch (_) {} }
+  if (l !== 'de' && L.indexOf(l) < 0) {
+    var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'de';
+    l = n.slice(0, 2).toLowerCase();
+  }
+  location.replace((L.indexOf(l) >= 0 ? '/' + l : '') + '/impressum.html' + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/impressum.html"></noscript>
 </head>
-<body><p><a href="/impressum.html">Impressum</a></p></body>
+<body><p><a href="/impressum.html">Impressum</a> · <a href="/en/impressum.html">EN</a> · <a href="/fr/impressum.html">FR</a> · <a href="/it/impressum.html">IT</a></p></body>
 </html>
