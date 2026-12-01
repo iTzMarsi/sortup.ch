@@ -5,7 +5,7 @@ icon: tempo
 mood: excited
 mood2: wink
 card: Card underneath, read the pile. Continuous scanning, tools, speed and tricks.
-desc: How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, vibration and scan area.
+desc: How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, feedback by frame, sound or vibration, and scan area.
 lead: The scanner is the heart of SortUp. You hold your phone over the card, I read the code and show you the pile. No tapping, no shutter button.
 ---
 
@@ -42,8 +42,10 @@ SortUp reads the **set code**. The language doesn’t matter: `LOB-DE001`, `LOB-
 
 For Pokémon, SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or `SV2a 201/165` on Japanese cards. On older cards without a readable set code, the app recognises the card by name, HP and attack. For that, the **whole card must be inside the frame**.
 
+If several cards match, SortUp keeps reading briefly (number, attack). If they all belong on the same pile, the card counts without asking. Otherwise a **choice** appears at the bottom with number, set, year and a hint such as «Full Art» or «Reverse». The card's footer stays visible: if the scanner still reads the number, it answers the choice itself. **Check later** marks the card as «check» instead of quietly counting the cheapest.
+
 :::say info
-For old Pokémon cards, the settings offer **Scan Pokémon in 4K**. It reads small numbers more sharply but uses more battery. If your phone gets hot, switch it off again.
+For old Pokémon cards, the settings offer **Scan Pokémon in 4K**. It reads small numbers more sharply but uses more battery, and on some phones the preview stutters. If your phone gets hot or stutters, switch it off again.
 :::
 
 ## The toolbar
@@ -63,15 +65,19 @@ If there are several identical cards on the pile, SortUp counts each one as soon
 
 A wrong scan? Tap **Undo**. You can also change quantities afterwards in the session.
 
-## Sorting without looking
+## Feedback when a card counts
 
-Turn on the buzz under **Settings › Scanning › Vibration per pile**. The phone then vibrates
+You don't have to look at the phone to know a card was counted:
 
-- 1× for [[r]],
-- 2× for [[y]],
-- 3× for [[g]].
+- **Counted:** the border flashes wide in the pile colour ([[r]], [[y]] or [[g]]) and the counter at the bottom jumps («+1 · 108»). The result stays until the next card comes.
+- **Choice needed:** the border pulses blue.
+- **Not recognised:** the card frame turns grey and dashed. Put the card down straight or move a little closer, otherwise type the code.
+- **Check:** yellow means look closely or check later.
 
-That way you sort blind and only look at the cards.
+Under **Settings › Scanning** you can also switch on (both off by default):
+
+- **Sound while scanning:** short beep when counted, double beep for a choice, low tone when not recognised. With headphones it also works at a fair.
+- **Vibration per pile:** 1× for [[r]], 2× for [[y]], 3× for [[g]]. Note: the vibration moves the phone exactly while the next card is being read.
 
 ## Scan area and orientation
 

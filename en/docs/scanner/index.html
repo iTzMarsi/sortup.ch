@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scanning – Guide – SortUp</title>
-<meta name="description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, vibration and scan area.">
+<meta name="description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, feedback by frame, sound or vibration, and scan area.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0F1020">
 <meta name="color-scheme" content="dark">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SortUp">
 <meta property="og:title" content="Scanning – SortUp">
-<meta property="og:description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, vibration and scan area.">
+<meta property="og:description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, feedback by frame, sound or vibration, and scan area.">
 <meta property="og:url" content="https://sortup.ch/en/docs/scanner/">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="de_CH">
@@ -29,7 +29,7 @@
 <meta property="og:image:alt" content="SortUp: Hortli, the little hoard dragon, next to the scanner showing «Single»">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Scanning – SortUp">
-<meta name="twitter:description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, vibration and scan area.">
+<meta name="twitter:description" content="How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, feedback by frame, sound or vibration, and scan area.">
 <meta name="twitter:image" content="https://sortup.ch/og-image.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -37,7 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Scanning","item":"https://sortup.ch/en/docs/scanner/"}]},{"@type":"TechArticle","headline":"Scanning","description":"How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, vibration and scan area.","inLanguage":"en","url":"https://sortup.ch/en/docs/scanner/","dateModified":"2026-12-01","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Scanning","item":"https://sortup.ch/en/docs/scanner/"}]},{"@type":"TechArticle","headline":"Scanning","description":"How to scan with SortUp: continuous scanning without tapping, set codes and Pokémon numbers, light, zoom, focus, manual entry, undo, feedback by frame, sound or vibration, and scan area.","inLanguage":"en","url":"https://sortup.ch/en/docs/scanner/","dateModified":"2026-12-01","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -76,7 +76,8 @@
 <p>SortUp reads the <strong>set code</strong>. The language doesn’t matter: <code>LOB-DE001</code>, <code>LOB-EN001</code> and <code>LOB-G001</code> all hit the same entry. Old codes without a language code such as <code>LOB001</code> work too.</p>
 <h3 id="pokemon-beta"><a class="anc" href="#pokemon-beta" aria-hidden="true">#</a>Pokémon (beta)</h3>
 <p>For Pokémon, SortUp reads the <strong>number at the bottom left</strong>, for example <code>SVI EN 081/198</code>, or <code>SV2a 201/165</code> on Japanese cards. On older cards without a readable set code, the app recognises the card by name, HP and attack. For that, the <strong>whole card must be inside the frame</strong>.</p>
-<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Good to know</b><p>For old Pokémon cards, the <a class="xref" href="/en/docs/data/#all-settings-at-a-glance">settings</a> offer <strong>Scan Pokémon in 4K</strong>. It reads small numbers more sharply but uses more battery. If your phone gets hot, switch it off again.</p></div></aside>
+<p>If several cards match, SortUp keeps reading briefly (number, attack). If they all belong on the same pile, the card counts without asking. Otherwise a <strong>choice</strong> appears at the bottom with number, set, year and a hint such as «Full Art» or «Reverse». The card's footer stays visible: if the scanner still reads the number, it answers the choice itself. <strong>Check later</strong> marks the card as «check» instead of quietly counting the cheapest.</p>
+<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Good to know</b><p>For old Pokémon cards, the <a class="xref" href="/en/docs/data/#all-settings-at-a-glance">settings</a> offer <strong>Scan Pokémon in 4K</strong>. It reads small numbers more sharply but uses more battery, and on some phones the preview stutters. If your phone gets hot or stutters, switch it off again.</p></div></aside>
 <h2 id="the-toolbar"><a class="anc" href="#the-toolbar" aria-hidden="true">#</a>The toolbar</h2>
 <div class="tbl"><table>
 <thead>
@@ -115,14 +116,19 @@
 <h2 id="the-same-card-several-times"><a class="anc" href="#the-same-card-several-times" aria-hidden="true">#</a>The same card several times</h2>
 <p>If there are several identical cards on the pile, SortUp counts each one as soon as you <strong>briefly take the card away</strong> and put down the next. Alternatively, tap the result: <strong>tap = same card again (+1)</strong>.</p>
 <p>A wrong scan? Tap <strong>Undo</strong>. You can also change quantities afterwards in the <a class="xref" href="/en/docs/sessions/">session</a>.</p>
-<h2 id="sorting-without-looking"><a class="anc" href="#sorting-without-looking" aria-hidden="true">#</a>Sorting without looking</h2>
-<p>Turn on the buzz under <strong>Settings › Scanning › Vibration per pile</strong>. The phone then vibrates</p>
+<h2 id="feedback-when-a-card-counts"><a class="anc" href="#feedback-when-a-card-counts" aria-hidden="true">#</a>Feedback when a card counts</h2>
+<p>You don't have to look at the phone to know a card was counted:</p>
 <ul>
-<li>1× for <a class="pile r" href="/en/docs/piles/#the-three-piles">Bulk</a>,</li>
-<li>2× for <a class="pile y" href="/en/docs/piles/#the-three-piles">Lot</a>,</li>
-<li>3× for <a class="pile g" href="/en/docs/piles/#the-three-piles">Single</a>.</li>
+<li><strong>Counted:</strong> the border flashes wide in the pile colour (<a class="pile r" href="/en/docs/piles/#the-three-piles">Bulk</a>, <a class="pile y" href="/en/docs/piles/#the-three-piles">Lot</a> or <a class="pile g" href="/en/docs/piles/#the-three-piles">Single</a>) and the counter at the bottom jumps («+1 · 108»). The result stays until the next card comes.</li>
+<li><strong>Choice needed:</strong> the border pulses blue.</li>
+<li><strong>Not recognised:</strong> the card frame turns grey and dashed. Put the card down straight or move a little closer, otherwise type the code.</li>
+<li><strong>Check:</strong> yellow means look closely or check later.</li>
 </ul>
-<p>That way you sort blind and only look at the cards.</p>
+<p>Under <strong>Settings › Scanning</strong> you can also switch on (both off by default):</p>
+<ul>
+<li><strong>Sound while scanning:</strong> short beep when counted, double beep for a choice, low tone when not recognised. With headphones it also works at a fair.</li>
+<li><strong>Vibration per pile:</strong> 1× for <a class="pile r" href="/en/docs/piles/#the-three-piles">Bulk</a>, 2× for <a class="pile y" href="/en/docs/piles/#the-three-piles">Lot</a>, 3× for <a class="pile g" href="/en/docs/piles/#the-three-piles">Single</a>. Note: the vibration moves the phone exactly while the next card is being read.</li>
+</ul>
 <h2 id="scan-area-and-orientation"><a class="anc" href="#scan-area-and-orientation" aria-hidden="true">#</a>Scan area and orientation</h2>
 <p>Under <strong>Settings › Scanning</strong> you adapt the scanner to your table:</p>
 <ul>
@@ -139,7 +145,7 @@
 </ul>
 <aside class="say warn"><span data-hortli="sad" data-nocard></span><div class="bub"><b class="t">If your phone gets warm</b><p>Continuous scanning is demanding for the camera. If the phone gets hot, the scanner saves energy and gets a little slower. Close it for 2 to 3 minutes, then it’s back at full speed.</p></div></aside></div><nav class="pager" aria-label="Browse chapters"><a href="/en/docs/start/"><small>← Previous</small><b>Getting started</b></a><a class="next" href="/en/docs/piles/"><small>Next →</small><b>Piles &amp; prices</b></a></nav>
 </article></main>
-<aside class="toc" aria-label="On this page"><h6>On this page</h6><ol><li><a href="#the-scanner-at-a-glance" data-mood="wink">The scanner at a glance</a></li><li><a href="#how-to-hold-your-phone" data-mood="happy">How to hold your phone</a></li><li><a href="#what-sortup-reads" data-mood="thinking">What SortUp reads</a></li><li><a href="#the-toolbar" data-mood="excited">The toolbar</a></li><li><a href="#the-same-card-several-times" data-mood="wow">The same card several times</a></li><li><a href="#sorting-without-looking" data-mood="sleepy">Sorting without looking</a></li><li><a href="#scan-area-and-orientation" data-mood="thinking">Scan area and orientation</a></li><li><a href="#speed-options" data-mood="excited">Speed options</a></li></ol><div class="mini"><span data-hortli="wink" data-nocard class="poke-me"></span></div></aside>
+<aside class="toc" aria-label="On this page"><h6>On this page</h6><ol><li><a href="#the-scanner-at-a-glance" data-mood="wink">The scanner at a glance</a></li><li><a href="#how-to-hold-your-phone" data-mood="happy">How to hold your phone</a></li><li><a href="#what-sortup-reads" data-mood="thinking">What SortUp reads</a></li><li><a href="#the-toolbar" data-mood="excited">The toolbar</a></li><li><a href="#the-same-card-several-times" data-mood="wow">The same card several times</a></li><li><a href="#feedback-when-a-card-counts" data-mood="sleepy">Feedback when a card counts</a></li><li><a href="#scan-area-and-orientation" data-mood="thinking">Scan area and orientation</a></li><li><a href="#speed-options" data-mood="excited">Speed options</a></li></ol><div class="mini"><span data-hortli="wink" data-nocard class="poke-me"></span></div></aside>
 </div>
 <footer class="dfoot"><div class="in"><a href="/en/">SortUp</a><a href="/en/docs/">Guide</a><a href="/en/impressum.html">Legal notice</a><a href="/en/datenschutz.html">Privacy</a><a href="/en/agb.html">Terms</a><a href="mailto:support@sortup.ch">support@sortup.ch</a><span class="disc">SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon of Nintendo, Creatures and GAME FREAK; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.</span></div></footer>
 <script>window.DOCS_UI = {"pokes": ["Hi! I’m Hortli.", "Dragons sort their hoard by value. So do I.", "Another box? I’m ready!", "Psst: the / key opens search.", "Green means: into the binder!", "I guard card hoards, not your data."], "nohit": "I can’t find anything for that. Try another word, e.g. «rarity» or «export».", "point": "Point"};</script>

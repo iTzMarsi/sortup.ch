@@ -51,6 +51,7 @@ Nomi delle carte, codici del set e rarità restano come stampati sulla carta. No
 | Scansione | Avvia direttamente nello scanner | spento |
 | Scansione | Orientamento, mantieni la rotazione, ruota tutta l’app | normale |
 | Scansione | Vibrazione per pila | spento |
+| Scansione | Suono durante la scansione | spento |
 | Scansione | Scansiona l’immagine intera, area di scansione | spento / normale |
 | Scansione | Velocità: conferma rapida, riconteggio rapido | spento |
 | Modalità acquisto | Verde %, giallo %, bulk per carta | 40 % / 25 % / CHF 0.01 |

@@ -5,7 +5,7 @@ icon: tempo
 mood: excited
 mood2: wink
 card: Carta sotto, leggi la pila. Scansione continua, strumenti, velocità e trucchi.
-desc: Come scansionare con SortUp: scansione continua senza toccare, codice del set e numero Pokémon, luce, zoom, messa a fuoco, inserimento manuale, annulla, vibrazione e area di scansione.
+desc: Come scansionare con SortUp: scansione continua senza toccare, codice del set e numero Pokémon, luce, zoom, messa a fuoco, inserimento manuale, annulla, riscontro con cornice, suono o vibrazione e area di scansione.
 lead: Lo scanner è il cuore di SortUp. Tieni il telefono sopra la carta, io leggo il codice e ti mostro la pila. Niente tocchi, niente pulsante di scatto.
 ---
 
@@ -42,8 +42,10 @@ SortUp legge il **codice del set**. La lingua non conta: `LOB-DE001`, `LOB-EN001
 
 Per Pokémon, SortUp legge il **numero in basso a sinistra**, ad esempio `SVI IT 081/198`, o `SV2a 201/165` sulle carte giapponesi. Sulle carte più vecchie senza codice del set leggibile, l’app riconosce la carta da nome, PS e attacco. Per questo **tutta la carta deve stare nella cornice**.
 
+Se più carte corrispondono, SortUp continua a leggere un attimo (numero, attacco). Se vanno tutte sulla stessa pila, la carta viene contata senza chiedere. Altrimenti in basso compare una **scelta** con numero, set, anno e un indizio come «Full Art» o «Reverse». Il fondo della carta resta visibile: se lo scanner legge ancora il numero, risponde da solo alla scelta. **Verifica dopo** segna la carta «da verificare» invece di contare in silenzio la più economica.
+
 :::say info
-Per le vecchie carte Pokémon, nelle impostazioni c’è **Scansiona Pokémon in 4K**. Legge i numeri piccoli in modo più nitido, ma consuma più batteria. Se il telefono si scalda, disattivalo.
+Per le vecchie carte Pokémon, nelle impostazioni c’è **Scansiona Pokémon in 4K**. Legge i numeri piccoli in modo più nitido, ma consuma più batteria e su alcuni telefoni l’anteprima scatta. Se si scalda o scatta, disattivalo.
 :::
 
 ## La barra degli strumenti
@@ -63,15 +65,19 @@ Se sulla pila ci sono più carte uguali, SortUp conta ognuna appena **togli brev
 
 Una scansione sbagliata? Tocca **Annulla**. Nella sessione puoi anche correggere le quantità dopo.
 
-## Smistare senza guardare
+## Riscontro quando una carta viene contata
 
-Attiva la vibrazione in **Impostazioni › Scansione › Vibrazione per pila**. Il telefono vibra
+Non serve guardare il telefono per sapere che una carta è stata contata:
 
-- 1× per [[r]],
-- 2× per [[y]],
-- 3× per [[g]].
+- **Contata:** il bordo si illumina largo nel colore della pila ([[r]], [[y]] o [[g]]) e il contatore in basso salta («+1 · 108»). Il risultato resta finché arriva la carta successiva.
+- **Serve una scelta:** il bordo pulsa in blu.
+- **Non riconosciuta:** la cornice della carta diventa grigia e tratteggiata. Metti la carta dritta o avvicinati un po’, altrimenti digita il codice.
+- **Da verificare:** il giallo vuol dire: guarda bene o verifica dopo.
 
-Così smisti alla cieca e guardi solo le carte.
+In **Impostazioni › Scansione** puoi anche attivare (entrambi spenti di default):
+
+- **Suono durante la scansione:** bip breve se contata, doppio bip per una scelta, tono basso se non riconosciuta. Con le cuffie funziona anche in fiera.
+- **Vibrazione per pila:** 1× per [[r]], 2× per [[y]], 3× per [[g]]. Attenzione: la vibrazione muove il telefono proprio mentre legge la carta successiva.
 
 ## Area di scansione e orientamento
 

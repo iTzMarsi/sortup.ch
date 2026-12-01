@@ -53,7 +53,7 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
         <div class="srow cur"><span>Währung</span><span class="segm"><i class="on">CHF</i><i>EUR</i><i>USD</i></span></div>
         <div class="srow rar"><span>Rarität abfragen</span>${tog(true)}</div></div>
       <div class="grp"><h5>Scannen</h5>
-        <div class="srow vib"><span>Vibration pro Stapel</span>${tog(true)}</div>
+        <div class="srow vib"><span>Vibration pro Stapel</span>${tog(false)}</div>
         <div class="srow direct"><span>Direkt im Scanner starten</span>${tog(false)}</div>
         <div class="srow area"><span>Scan-Bereich</span><span class="segm"><i>Schmal</i><i class="on">Normal</i><i>Hoch</i></span></div></div>
       <div class="grp"><h5>Spiele</h5>

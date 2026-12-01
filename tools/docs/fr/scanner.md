@@ -5,7 +5,7 @@ icon: tempo
 mood: excited
 mood2: wink
 card: La carte dessous, la pile s’affiche. Scan continu, outils, vitesse et astuces.
-desc: Comment scanner avec SortUp : scan continu sans toucher l’écran, code de set et numéro Pokémon, lampe, zoom, mise au point, saisie manuelle, annulation, vibration et zone de scan.
+desc: Comment scanner avec SortUp : scan continu sans toucher l’écran, code de set et numéro Pokémon, lampe, zoom, mise au point, saisie manuelle, annulation, retour par cadre, son ou vibration, et zone de scan.
 lead: Le scanner est le cœur de SortUp. Tu tiens ton téléphone au-dessus de la carte, je lis le code et je te montre la pile. Rien à toucher, pas de déclencheur.
 ---
 
@@ -42,8 +42,10 @@ SortUp lit le **code de set**. La langue ne compte pas : `LOB-DE001`, `LOB-EN001
 
 Pour Pokémon, SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV2a 201/165` sur les cartes japonaises. Sur les cartes plus anciennes sans code de set lisible, l’app reconnaît la carte grâce au nom, aux PV et à l’attaque. Pour cela, **toute la carte doit être dans le cadre**.
 
+Si plusieurs cartes correspondent, SortUp continue de lire un instant (numéro, attaque). Si toutes vont sur la même pile, la carte est comptée sans question. Sinon, un **choix** apparaît en bas avec numéro, set, année et un indice comme «Full Art» ou «Reverse». Le bas de la carte reste visible : si le scanner lit encore le numéro, il répond lui-même au choix. **Vérifier plus tard** marque la carte «à vérifier» au lieu de compter discrètement la moins chère.
+
 :::say info
-Pour les vieilles cartes Pokémon, les réglages proposent **Scanner les Pokémon en 4K**. Les petits numéros sont lus plus nettement, mais la batterie s’use plus vite. Si ton téléphone chauffe, désactive-le.
+Pour les vieilles cartes Pokémon, les réglages proposent **Scanner les Pokémon en 4K**. Les petits numéros sont lus plus nettement, mais la batterie s’use plus vite et sur certains téléphones l’aperçu saccade. S’il chauffe ou saccade, désactive-le.
 :::
 
 ## La barre d’outils
@@ -63,15 +65,19 @@ S’il y a plusieurs cartes identiques sur la pile, SortUp compte chacune dès q
 
 Un mauvais scan ? Touche **Annuler**. Dans la session, tu peux aussi corriger les quantités après coup.
 
-## Trier sans regarder
+## Retour quand une carte est comptée
 
-Active la vibration sous **Réglages › Scanner › Vibration par pile**. Le téléphone vibre alors
+Pas besoin de regarder le téléphone pour savoir qu’une carte est comptée :
 
-- 1× pour [[r]],
-- 2× pour [[y]],
-- 3× pour [[g]].
+- **Comptée :** le bord s’illumine largement dans la couleur de la pile ([[r]], [[y]] ou [[g]]) et le compteur en bas saute («+1 · 108»). Le résultat reste affiché jusqu’à la carte suivante.
+- **Choix nécessaire :** le bord pulse en bleu.
+- **Non reconnue :** le cadre de la carte devient gris et pointillé. Pose la carte droite ou rapproche-toi un peu, sinon saisis le code.
+- **À vérifier :** le jaune veut dire : regarde de près ou vérifie plus tard.
 
-Tu tries ainsi à l’aveugle, en ne regardant que les cartes.
+Sous **Réglages › Scanner**, tu peux aussi activer (les deux désactivés par défaut) :
+
+- **Son pendant le scan :** bip court si comptée, double bip pour un choix, son grave si non reconnue. Avec des écouteurs, ça marche aussi en salon.
+- **Vibration par pile :** 1× pour [[r]], 2× pour [[y]], 3× pour [[g]]. Attention : la vibration fait bouger le téléphone pile pendant la lecture de la carte suivante.
 
 ## Zone de scan et orientation
 

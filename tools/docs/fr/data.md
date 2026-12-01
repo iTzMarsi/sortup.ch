@@ -51,6 +51,7 @@ Les noms de cartes, codes de set et raretés restent tels qu’imprimés sur la 
 | Scanner | Démarrer directement dans le scanner | désactivé |
 | Scanner | Orientation, garder la rotation, tourner toute l’app | normal |
 | Scanner | Vibration par pile | désactivé |
+| Scanner | Son pendant le scan | désactivé |
 | Scanner | Scanner toute l’image, zone de scan | désactivé / normale |
 | Scanner | Vitesse : confirmation rapide, recomptage rapide | désactivé |
 | Mode rachat | Vert %, jaune %, bulk par carte | 40 % / 25 % / CHF 0.01 |

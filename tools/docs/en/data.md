@@ -51,6 +51,7 @@ Card names, set codes and rarities stay as printed on the card. They’re never 
 | Scanning | Start directly in the scanner | off |
 | Scanning | Orientation, keep rotation, rotate the whole app | normal |
 | Scanning | Vibration per pile | off |
+| Scanning | Sound while scanning | off |
 | Scanning | Scan the whole image, scan area | off / normal |
 | Scanning | Speed: quick confirmation, quick recount | off |
 | Buy mode | Green %, yellow %, bulk per card | 40 % / 25 % / CHF 0.01 |

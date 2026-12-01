@@ -52,6 +52,7 @@ Kartennamen, Set-Codes und Raritäten bleiben, wie sie auf der Karte stehen. Sie
 | Scannen | Direkt im Scanner starten | aus |
 | Scannen | Ausrichtung, Drehung beibehalten, ganze App drehen | normal |
 | Scannen | Vibration pro Stapel | aus |
+| Scannen | Ton beim Scannen | aus |
 | Scannen | Ganzes Bild scannen, Scan-Bereich | aus / normal |
 | Scannen | Tempo: Schnell-Bestätigung, schnelles Neuzählen | aus |
 | Ankaufs-Modus | Grün %, Gelb %, Bulk pro Karte | 40 % / 25 % / CHF 0.01 |

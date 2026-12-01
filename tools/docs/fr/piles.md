@@ -58,6 +58,8 @@ Certains codes de set existent en plusieurs raretés aux prix très différents,
 - c:.sheet .skip | **Continuer sans choisir :** la moins chère compte. Tu peux corriger plus tard dans la session.
 :::
 
+Pour les **Pokémon**, continuer sans choisir ne compte plus discrètement la moins chère : la carte est marquée **à vérifier** pour que tu la regardes dans la session. Plus d’infos sous [Scanner](../scanner/#pokemon-beta).
+
 Sans rarity tap, c’est toujours la rareté **la moins chère** qui compte. Ainsi, les cartes rares ne finissent jamais en [[g]] par erreur. Si tu veux aller plus vite et vérifier les cartes rares à la fin, désactive **Demander la rareté** et corrige dans la session : touche l’entrée, choisis la vraie rareté.
 
 ## « Regarde de plus près »

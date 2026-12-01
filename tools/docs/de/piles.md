@@ -59,6 +59,8 @@ Manche Set-Codes gibt es in mehreren Raritäten mit sehr unterschiedlichem Preis
 - c:.sheet .skip | **Ohne Auswahl weiter:** Dann zählt die günstigste. Du kannst das in der Sitzung später korrigieren.
 :::
 
+Bei **Pokémon** zählt ohne Auswahl nicht still die günstigste: Die Karte wird als **prüfen** markiert, damit du sie in der Sitzung nachschauen kannst. Mehr dazu unter [Scannen](../scanner/#pokemon-beta).
+
 Ohne Rarity-Tap zählt immer die **günstigste** Rarität. So landen seltene Karten nie aus Versehen auf [[g]]. Willst du schneller sein und prüfst die seltenen Karten lieber am Schluss, schalte **Rarität abfragen** aus und korrigiere in der Sitzung: Eintrag antippen, echte Rarität wählen.
 
 ## «Genau hinschauen»

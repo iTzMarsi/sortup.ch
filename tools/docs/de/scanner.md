@@ -5,7 +5,7 @@ icon: tempo
 mood: excited
 mood2: wink
 card: Karte drunter, Stapel ablesen. Dauerscan, Werkzeuge, Tempo und Tricks.
-desc: So scannst du mit SortUp: Dauerscan ohne Antippen, Set-Code und Pokémon-Nummer, Licht, Zoom, Fokus, manuelle Eingabe, Rückgängig, Vibration und Scan-Bereich.
+desc: So scannst du mit SortUp: Dauerscan ohne Antippen, Set-Code und Pokémon-Nummer, Licht, Zoom, Fokus, manuelle Eingabe, Rückgängig, Rückmeldung per Rahmen, Ton oder Vibration und Scan-Bereich.
 lead: Der Scanner ist das Herz von SortUp. Du hältst das Handy über die Karte, ich lese den Code und zeige dir den Stapel. Kein Antippen, kein Auslöser.
 moods: wink, happy, thinking, excited, wow, sleepy, thinking, excited
 ---
@@ -43,8 +43,10 @@ SortUp liest den **Set-Code**. Die Sprache spielt keine Rolle: `LOB-DE001`, `LOB
 
 Bei Pokémon liest SortUp die **Nummer unten links**, zum Beispiel `SVI EN 081/198`, bei japanischen Karten `SV2a 201/165`. Bei älteren Karten ohne lesbaren Set-Code erkennt die App die Karte über Name, KP und Attacke. Dafür muss die **ganze Karte in den Rahmen**.
 
+Gibt es mehrere passende Karten, liest SortUp noch kurz weiter (Nummer, Attacke). Gehören alle auf denselben Stapel, zählt die Karte ohne Nachfrage. Sonst erscheint unten eine **Auswahl** mit Nummer, Set, Jahr und Hinweis wie «Full Art» oder «Reverse». Die Fusszeile bleibt dabei sichtbar: Erkennt der Scanner die Nummer doch noch, beantwortet er die Auswahl selbst. Mit **Später prüfen** wird die Karte als «prüfen» markiert statt still die günstigste zu zählen.
+
 :::say info
-Für alte Pokémon-Karten gibt es in den Einstellungen **Pokémon in 4K scannen**. Das liest kleine Nummern schärfer, braucht aber mehr Akku. Wird das Handy heiss, schalte es wieder aus.
+Für alte Pokémon-Karten gibt es in den Einstellungen **Pokémon in 4K scannen**. Das liest kleine Nummern schärfer, braucht aber mehr Akku, und auf manchen Handys ruckelt dann die Vorschau. Wird das Handy heiss oder ruckelt es, schalte es wieder aus.
 :::
 
 ## Die Werkzeugleiste
@@ -64,15 +66,19 @@ Liegen mehrere gleiche Karten auf dem Stapel, zählt SortUp jede einzeln, sobald
 
 Ein falscher Scan? Tipp auf **Rückgängig**. In der Sitzung kannst du Mengen auch nachträglich ändern.
 
-## Sortieren ohne hinzuschauen
+## Rückmeldung beim Zählen
 
-Schalte unter **Einstellungen › Scannen › Vibration pro Stapel** das Brummen ein. Dann vibriert das Handy
+Du musst nicht aufs Handy schauen, um zu merken, dass gezählt wurde:
 
-- 1× für [[r]],
-- 2× für [[y]],
-- 3× für [[g]].
+- **Gezählt:** Der Rand leuchtet kurz breit in der Stapelfarbe auf ([[r]], [[y]] oder [[g]]), unten springt der Zähler («+1 · 108»). Das Ergebnis bleibt stehen, bis die nächste Karte kommt.
+- **Auswahl nötig:** Der Rand pulsiert blau.
+- **Nicht erkannt:** Der Kartenrahmen wird grau gestrichelt. Leg die Karte gerade hin oder geh etwas näher, sonst tipp den Code ein.
+- **Prüfen:** Gelb heisst: genau hinschauen oder später prüfen.
 
-So sortierst du blind und schaust nur noch auf die Karten.
+Unter **Einstellungen › Scannen** kannst du zusätzlich einschalten (beides Standard: aus):
+
+- **Ton beim Scannen:** kurzer Ton bei gezählt, Doppelton bei Auswahl, tiefer Ton bei nicht erkannt. Mit Kopfhörern auch an der Messe brauchbar.
+- **Vibration pro Stapel:** 1× für [[r]], 2× für [[y]], 3× für [[g]]. Achtung: Die Vibration bewegt das Handy genau dann, wenn die nächste Karte gelesen wird.
 
 ## Scan-Bereich und Ausrichtung
 
