@@ -1,0 +1,58 @@
+{
+  "de": {
+    "docs": "Anleitung", "search": "Frag Hortli …  ( / )", "chapters": "Kapitel", "menu": "Kapitel", "home": "Zur Startseite",
+    "skip": "Zum Inhalt springen", "onpage": "Auf dieser Seite", "prev": "Zurück", "next": "Weiter", "pager": "Kapitel blättern",
+    "chapter": "Kapitel", "mock": "Mockup der App-Ansicht", "point": "Punkt",
+    "piles": {"r": "Bulk", "y": "Lot", "g": "Einzeln", "u": "Preis fehlt"},
+    "lvl": {"pro": "PRO", "biz": "BUSINESS", "free": "GRATIS"},
+    "say": {"tip": "Hortlis Tipp", "info": "Gut zu wissen", "warn": "Achtung", "pro": "Mit Pro & Business", "good": "Geschafft", "think": "Hmm …"},
+    "pokes": ["Hoi! Ich bin Hortli.", "Drachen sortieren ihren Hort nach Wert. Ich auch.", "Noch eine Kiste? Ich bin bereit!", "Psst: Taste / startet die Suche.", "Grün heisst: ab in den Binder!", "Ich hüte Karten-Horte, keine Daten."],
+    "nohit": "Dazu finde ich nichts. Versuch ein anderes Wort, z. B. «Rarität» oder «Export».",
+    "helpbox": "Nicht fündig geworden? Schreib uns an <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
+    "imprint": "Impressum", "privacy": "Datenschutz", "terms": "AGB",
+    "disclaimer": "SortUp ist ein unabhängiges Werkzeug. Yu-Gi-Oh! ist eine Marke von Konami, Pokémon von Nintendo, Creatures und GAME FREAK; keine Verbindung zu diesen Unternehmen. Bildschirme in dieser Anleitung sind Mockups mit erfundenen Kartennamen. Preisangaben ohne Gewähr.",
+    "lost_t": "Hier liegt keine Karte.", "lost_p": "Diese Seite gibt es nicht (mehr). Hortli hat überall gesucht, sogar unter dem Bulk-Stapel."
+  },
+  "en": {
+    "docs": "Guide", "search": "Ask Hortli …  ( / )", "chapters": "Chapters", "menu": "Chapters", "home": "Back to home",
+    "skip": "Skip to content", "onpage": "On this page", "prev": "Previous", "next": "Next", "pager": "Browse chapters",
+    "chapter": "Chapter", "mock": "Mockup of the app screen", "point": "Point",
+    "piles": {"r": "Bulk", "y": "Lot", "g": "Single", "u": "Price missing"},
+    "lvl": {"pro": "PRO", "biz": "BUSINESS", "free": "FREE"},
+    "say": {"tip": "Hortli’s tip", "info": "Good to know", "warn": "Heads up", "pro": "With Pro & Business", "good": "Done", "think": "Hmm …"},
+    "pokes": ["Hi! I’m Hortli.", "Dragons sort their hoard by value. So do I.", "Another box? I’m ready!", "Psst: the / key opens search.", "Green means: into the binder!", "I guard card hoards, not your data."],
+    "nohit": "I can’t find anything for that. Try another word, e.g. «rarity» or «export».",
+    "helpbox": "Didn’t find it? Write to us at <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
+    "imprint": "Legal notice", "privacy": "Privacy", "terms": "Terms",
+    "disclaimer": "SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon of Nintendo, Creatures and GAME FREAK; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.",
+    "lost_t": "No card here.", "lost_p": "This page doesn’t exist (any more). Hortli searched everywhere, even under the bulk pile."
+  },
+  "fr": {
+    "docs": "Guide", "search": "Demande à Hortli …  ( / )", "chapters": "Chapitres", "menu": "Chapitres", "home": "Retour à l’accueil",
+    "skip": "Aller au contenu", "onpage": "Sur cette page", "prev": "Précédent", "next": "Suivant", "pager": "Parcourir les chapitres",
+    "chapter": "Chapitre", "mock": "Maquette de l’écran de l’app", "point": "Point",
+    "piles": {"r": "Bulk", "y": "Lot", "g": "Unité", "u": "Prix manquant"},
+    "lvl": {"pro": "PRO", "biz": "BUSINESS", "free": "GRATUIT"},
+    "say": {"tip": "L’astuce d’Hortli", "info": "Bon à savoir", "warn": "Attention", "pro": "Avec Pro & Business", "good": "C’est fait", "think": "Hmm …"},
+    "pokes": ["Salut ! Moi, c’est Hortli.", "Les dragons trient leur trésor par valeur. Moi aussi.", "Encore une boîte ? Je suis prêt !", "Psst : la touche / ouvre la recherche.", "Vert veut dire : direction le classeur !", "Je garde des trésors de cartes, pas tes données."],
+    "nohit": "Je ne trouve rien. Essaie un autre mot, p. ex. « rareté » ou « export ».",
+    "helpbox": "Pas trouvé ? Écris-nous à <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
+    "imprint": "Mentions légales", "privacy": "Confidentialité", "terms": "CG",
+    "disclaimer": "SortUp est un outil indépendant. Yu-Gi-Oh! est une marque de Konami, Pokémon de Nintendo, Creatures et GAME FREAK ; aucun lien avec ces entreprises. Les écrans de ce guide sont des maquettes avec des noms de cartes inventés. Prix sans garantie.",
+    "lost_t": "Pas de carte ici.", "lost_p": "Cette page n’existe pas (ou plus). Hortli a cherché partout, même sous la pile Bulk."
+  },
+  "it": {
+    "docs": "Guida", "search": "Chiedi a Hortli …  ( / )", "chapters": "Capitoli", "menu": "Capitoli", "home": "Torna alla home",
+    "skip": "Vai al contenuto", "onpage": "In questa pagina", "prev": "Indietro", "next": "Avanti", "pager": "Sfoglia i capitoli",
+    "chapter": "Capitolo", "mock": "Mockup della schermata dell’app", "point": "Punto",
+    "piles": {"r": "Bulk", "y": "Lotto", "g": "Singola", "u": "Prezzo mancante"},
+    "lvl": {"pro": "PRO", "biz": "BUSINESS", "free": "GRATIS"},
+    "say": {"tip": "Il consiglio di Hortli", "info": "Buono a sapersi", "warn": "Attenzione", "pro": "Con Pro & Business", "good": "Fatto", "think": "Hmm …"},
+    "pokes": ["Ciao! Sono Hortli.", "I draghi ordinano il tesoro per valore. Anch’io.", "Un’altra scatola? Sono pronto!", "Psst: il tasto / apre la ricerca.", "Verde vuol dire: nel raccoglitore!", "Custodisco tesori di carte, non i tuoi dati."],
+    "nohit": "Non trovo niente. Prova un’altra parola, ad es. «rarità» o «export».",
+    "helpbox": "Non hai trovato? Scrivici a <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
+    "imprint": "Note legali", "privacy": "Privacy", "terms": "CG",
+    "disclaimer": "SortUp è uno strumento indipendente. Yu-Gi-Oh! è un marchio di Konami, Pokémon di Nintendo, Creatures e GAME FREAK; nessun legame con queste aziende. Le schermate di questa guida sono mockup con nomi di carte inventati. Prezzi senza garanzia.",
+    "lost_t": "Qui non c’è nessuna carta.", "lost_p": "Questa pagina non esiste (più). Hortli ha cercato ovunque, perfino sotto la pila Bulk."
+  }
+}
