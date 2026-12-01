@@ -259,7 +259,8 @@ def faq_pairs(page):
     sec = page[page.index('<section id="faq"'):]
     sec = sec[:sec.index("</section>")]
     strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
-    return [(strip(q), strip(a)) for q, a in re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", sec, re.S)]
+    more = lambda a: re.sub(r'\s*<a href="docs/[^"]*">[^<]*</a>\.\s*$', "", a)  # «Mehr dazu …» gehört nicht in die Antwort
+    return [(strip(q), strip(more(a))) for q, a in re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", sec, re.S)]
 
 
 def build_home():
