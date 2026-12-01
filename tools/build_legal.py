@@ -153,7 +153,7 @@ def page(lang, doc, title, body, ids, stand):
     def abs_url(l, d):
         return f"{SITE}/{d}.html" if l == "de" else f"{SITE}/{l}/{d}.html"
 
-    home = f"{pre}index.html" + ("" if lang == "de" else f"?lang={lang}")
+    home = "/" if lang == "de" else f"/{lang}/"  # Startseite gibt es pro Sprache (tools/build_site.py)
     toc = ""
     h2 = [(hid, txt) for (tag, hid), (_, _, txt) in zip(ids, HEAD_RE.findall(body)) if tag == "h2"]
     if len(h2) > 2:
@@ -176,7 +176,8 @@ def page(lang, doc, title, body, ids, stand):
 <meta name="description" content="{html.escape(ui["desc"][doc])}">
 <link rel="canonical" href="{abs_url(lang, doc)}">
 {alts}
-<link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 @font-face{{font-family:Nunito;src:url({pre}fonts/Nunito-Regular.woff2) format("woff2");font-weight:400;font-display:swap}}
 @font-face{{font-family:Nunito;src:url({pre}fonts/Nunito-Bold.woff2) format("woff2");font-weight:700;font-display:swap}}

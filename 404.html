@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de-CH" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 – SortUp</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/kit.css">
+<link rel="stylesheet" href="/assets/docs.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<main class="lost"><span data-hortli="sad" data-nocard data-jump></span><section lang="de" data-l="de"><h1>Hier liegt keine Karte.</h1><p>Diese Seite gibt es nicht (mehr). Hortli hat überall gesucht, sogar unter dem Bulk-Stapel.</p><div class="row"><a class="chunky" href="/">Zur Startseite</a><a class="chunky dark" href="/docs/">Anleitung</a></div></section><section lang="en" data-l="en" hidden><h1>No card here.</h1><p>This page doesn’t exist (any more). Hortli searched everywhere, even under the bulk pile.</p><div class="row"><a class="chunky" href="/en/">Back to home</a><a class="chunky dark" href="/en/docs/">Guide</a></div></section><section lang="fr" data-l="fr" hidden><h1>Pas de carte ici.</h1><p>Cette page n’existe pas (ou plus). Hortli a cherché partout, même sous la pile Bulk.</p><div class="row"><a class="chunky" href="/fr/">Retour à l’accueil</a><a class="chunky dark" href="/fr/docs/">Guide</a></div></section><section lang="it" data-l="it" hidden><h1>Qui non c’è nessuna carta.</h1><p>Questa pagina non esiste (più). Hortli ha cercato ovunque, perfino sotto la pila Bulk.</p><div class="row"><a class="chunky" href="/it/">Torna alla home</a><a class="chunky dark" href="/it/docs/">Guida</a></div></section></main>
+<script src="/assets/kit.js"></script>
+<script>
+(function () {
+  var m = location.pathname.match(/^\/(en|fr|it)\//), l = m ? m[1] : '';
+  if (!l) { try { l = localStorage.getItem('sortup.lang') || ''; } catch (_) {} }
+  if (!/^(en|fr|it)$/.test(l)) l = 'de';
+  document.querySelectorAll('[data-l]').forEach(function (s) { s.hidden = s.dataset.l !== l; });
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-hortli]').forEach(mountHortli);
+})();
+</script>
+</body>
+</html>

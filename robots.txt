@@ -1,0 +1,7 @@
+# sortup.ch – alles darf gecrawlt werden. Einlöse-Seite und Kurz-URLs setzen selbst noindex.
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /legal/
+
+Sitemap: https://sortup.ch/sitemap.xml
