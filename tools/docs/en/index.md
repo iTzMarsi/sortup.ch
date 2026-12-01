@@ -28,7 +28,7 @@ You have a box full of cards and no idea what’s in it? Here’s how it works:
 At the end you know how many cards are in which pile, what the box is worth and which cards you should sell individually.
 
 :::say tip
-Everything runs on your phone, even without internet. SortUp only needs a connection now and then for card data and prices.
+Everything runs on your phone, even without internet. SortUp only needs a connection now and then for card data and prices. You don’t have to think about it: when you open the app, it automatically checks for new prices and downloads them when needed.
 :::
 
 ## Which chapter is for you?

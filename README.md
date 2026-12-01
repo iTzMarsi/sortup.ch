@@ -30,6 +30,10 @@ Sprache eine eigene URL, die Suchmaschinen indexieren können, verknüpft über 
 
 Quelle: `tools/docs/<sprache>/<kapitel>.md`, Kapitel und Reihenfolge in `CHAPTERS` in `build_site.py`.
 Kopfzeilen: `title`, `nav`, `icon` (Name eines Hortli-Icons), `mood` (Hortli-Stimmung), `card`, `desc`, `lead`.
+In der deutschen Quelle zusätzlich `moods:` (eine Hortli-Stimmung pro `##`-Abschnitt, gilt für alle Sprachen): So
+wechselt der kleine Hortli rechts im Inhaltsverzeichnis beim Scrollen. Querverweise auf Fachbegriffe setzt das
+Skript selbst (Liste `XREF` in `build_site.py`, erster Treffer pro Seite); Stapel- und Stufen-Chips verlinken
+automatisch auf «Stapel & Preise» bzw. «Stufen & Abos».
 
 Bausteine im Markdown:
 

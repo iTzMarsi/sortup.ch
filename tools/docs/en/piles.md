@@ -85,7 +85,13 @@ SortUp calculates in **CHF** (default), **EUR** or **USD**. The rates come from 
 | Pokémon prices | downloaded | Cardmarket price list |
 | Exchange rates | small | European Central Bank |
 
-With **Update automatically**, the app checks for new prices when you open it. To do it by hand: **Settings › Card data › Update**.
+You set how often the app checks under **Settings › Card data › Update automatically**:
+
+- **On every start** (default): when you open it, SortUp checks for new prices, at most every 30 minutes, and only downloads if there are any.
+- **Daily** or **Weekly:** downloads again once the data is older than 24 hours or 7 days.
+- **Manual only:** only when you tap **Update** yourself.
+
+Without internet the last state simply applies, and the app catches up the next time you open it with a connection.
 
 ## Revalue
 

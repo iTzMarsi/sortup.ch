@@ -7,6 +7,7 @@ mood2: wow
 card: Hat sich das Display gelohnt? Gewinn, Ø pro Pack, Top-Pulls und Vorlagen.
 desc: Pack-Openings mit SortUp auswerten: bezahlten Preis erfassen, Karten scannen, Gewinn oder Verlust, Durchschnitt pro Pack, Top-Pulls, Vorlagen für Booster, Displays und Tins und die Pack-Auswertung über alle Openings.
 lead: Booster, Displays, Tins: Scann einfach alles, was rauskommt. Ich rechne aus, ob sich das Opening gelohnt hat und wie es im Vergleich zu deinen bisherigen abschneidet.
+moods: excited, wow, happy, thinking
 ---
 
 ## Ein Opening starten

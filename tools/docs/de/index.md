@@ -5,6 +5,7 @@ nav: Übersicht
 icon: notizbuch
 desc: Die komplette Anleitung zu SortUp: Karten scannen, Bulk, Lot und Einzeln verstehen, Sitzungen, Pack-Openings, Ankauf, Spielmodus, Abos und Datenschutz – Schritt für Schritt mit Hortli.
 lead: Ich bin Hortli, der kleine Hort-Drache. Hier zeige ich dir alles, was SortUp kann: vom ersten Scan über Pack-Openings bis zum Ankaufsangebot. Such dir ein Kapitel aus oder frag mich oben links.
+moods: excited, happy, thinking
 ---
 
 ## Schnell zum Ziel
@@ -28,7 +29,7 @@ Du hast eine Kiste voller Karten und keine Ahnung, was drinsteckt? Dann geht das
 Am Ende weisst du, wie viele Karten in welchem Stapel liegen, was die Kiste wert ist und welche Karten du einzeln verkaufen solltest.
 
 :::say tip
-Alles läuft auf deinem Handy, auch ohne Internet. Nur für die Kartendaten und Preise braucht SortUp ab und zu eine Verbindung.
+Alles läuft auf deinem Handy, auch ohne Internet. Nur für Kartendaten und Preise braucht SortUp ab und zu eine Verbindung. Darum musst du dich nicht kümmern: Beim Öffnen prüft die App automatisch, ob es neue Preise gibt, und lädt sie bei Bedarf.
 :::
 
 ## Für wen ist welches Kapitel?

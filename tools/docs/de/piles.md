@@ -7,6 +7,7 @@ mood2: happy
 card: Bulk, Lot, Einzeln – wie SortUp bewertet, Rarity-Tap, Währungen und Preis-Updates.
 desc: Wie SortUp Sammelkarten bewertet: Stapel Bulk, Lot und Einzeln, Stapel-Grenzen, Preisformel aus Cardmarket-Daten, Rarity-Tap, «Genau hinschauen», CHF/EUR/USD und Preis-Updates.
 lead: Drei Stapel, eine Regel: Es zählt nur der Marktpreis. Hier erkläre ich, woher die Preise kommen, wie du die Grenzen anpasst und was du bei seltenen Drucken beachten solltest.
+moods: happy, thinking, idle, wow, thinking, sad, happy, sleepy, excited
 ---
 
 ## Die drei Stapel
@@ -85,7 +86,13 @@ SortUp rechnet in **CHF** (Standard), **EUR** oder **USD**. Die Kurse kommen von
 | Pokémon-Preise | wird geladen | Cardmarket-Preisliste |
 | Wechselkurse | klein | Europäische Zentralbank |
 
-Mit **Automatisch aktualisieren** prüft die App beim Öffnen, ob es neue Preise gibt. Von Hand geht es über **Einstellungen › Kartendaten › Aktualisieren**.
+Wie oft die App nachschaut, stellst du unter **Einstellungen › Kartendaten › Automatisch aktualisieren** ein:
+
+- **Bei jedem Start** (Standard): Beim Öffnen prüft SortUp, höchstens alle 30 Minuten, ob es neue Preise gibt, und lädt nur dann.
+- **Täglich** oder **Wöchentlich:** neu laden, sobald die Daten älter als 24 Stunden bzw. 7 Tage sind.
+- **Nur manuell:** nur, wenn du selbst auf **Aktualisieren** tippst.
+
+Ohne Internet gilt einfach der letzte Stand, und beim nächsten Öffnen mit Verbindung holt die App nach.
 
 ## Neu bewerten
 

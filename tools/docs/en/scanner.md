@@ -14,11 +14,11 @@ lead: The scanner is the heart of SortUp. You hold your phone over the card, I r
 Open the scanner with the big **Scan** button on the home screen or the round button in the middle of the bottom bar.
 
 :::screen scanner "Scanner with the result «Single»"
-- c:.sc-top .pill.grow | **Active session** and game. Tap the game to switch between Yu-Gi-Oh! and Pokémon.
-- l:.sc-top .pill:last-child | **Speed** in cards per minute, measured live.
+- .sc-top .pill.grow | **Active session** and game. Tap the game to switch between Yu-Gi-Oh! and Pokémon.
+- .sc-top .pill:last-child | **Speed** in cards per minute, measured live.
 - .counts | **Counters** for the three piles in this session: [[r]], [[y]], [[g]].
 - .visier | **Target area.** This is where the code has to be. Drag it up or down with your finger to move it.
-- c:.tools | **Tools:** light, zoom, lock focus, type code, undo.
+- c:.tools | **Tools:** light, zoom, lock focus, rotate screen, type code, undo.
 - .loot .tier | **Result:** pile, code, name, price and rarity. The whole edge glows in the pile colour.
 :::
 
@@ -29,7 +29,7 @@ Open the scanner with the big **Scan** button on the home screen or the round bu
 - As soon as the code is recognised, the scanner shows the result and counts the card. Take the card away, put down the next one.
 
 :::say tip "My trick for big boxes"
-Put your phone on a tripod or a stack of books and just slide the cards underneath. With **lock focus** it’s even faster.
+Put your phone on a tripod, a stack of books or over the edge of the table and just slide the cards underneath. If the screen ends up upside down for you, tap **rotate screen** once. No holder needed. With **lock focus** it’s even faster.
 :::
 
 ## What SortUp reads
@@ -53,6 +53,7 @@ For old Pokémon cards, the settings offer **Scan Pokémon in 4K**. It reads sma
 | **Light** | Turns on the flashlight. Helps in dim light and with matte cards. |
 | **Zoom** | Enlarges the image. Handy when the phone is further away. |
 | **Lock focus** | Freezes the focus, ideal with a tripod. Tap to refocus. |
+| **Rotate screen** | Turns the display by 180°. For phones lying the other way round over the card. See [orientation](#scan-area-and-orientation). |
 | **Type** | Enter the code by hand, for example for scratched cards. |
 | **Undo** | Takes back the last scan. |
 
@@ -78,7 +79,7 @@ Under **Settings › Scanning** you adapt the scanner to your table:
 
 - **Scan area:** narrow, normal or high. «High» forgives sloppy placement but is a little slower. You can also move it quickly in the scanner itself, with your finger.
 - **Scan the whole image:** reads the whole card instead of just the target area. Slower, but useful for unusual cards.
-- **Scanner orientation:** if the phone lies flat with its top edge pointing towards you, turn the scanner **upside down** so you can read it from where you sit. With **Automatic** it rotates by itself as soon as the card text is upside down from the phone’s point of view.
+- **Scanner orientation:** if the phone lies flat with its top edge pointing towards you, turn the scanner **upside down** so you can read it from where you sit. The quickest way is the **rotate screen** button in the toolbar, permanently in the settings. With **Automatic** it rotates by itself as soon as the card text is upside down from the phone’s point of view.
 - **Start directly in the scanner:** the app opens the camera right away instead of the home screen. Ideal for large amounts.
 
 ## Speed options

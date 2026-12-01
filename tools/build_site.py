@@ -389,6 +389,92 @@ def render_blocks(body, lang, ui):
     return body, blocks
 
 
+# Querverweise: Begriff → (Kapitel, Nummer des h2-Abschnitts; None = Kapitelanfang). Der erste Treffer pro Seite
+# wird verlinkt, nie auf das eigene Kapitel, nie in Überschriften, Links, Code oder Screen-Legenden.
+XREF = {
+    "de": [("Rarity-Tap", "piles", 3), ("Stapel-Grenzen", "piles", 1), ("Genau hinschauen", "piles", 4), ("Neu bewerten", "piles", 8),
+           ("Kartendaten", "piles", 7), ("Cardmarket", "piles", 2), ("aktive Sitzung", "sessions", 0), ("Zielmenge", "sessions", 2),
+           ("CSV", "sessions", 5), ("Pack-Opening", "packs", None), ("Ankaufs-Modus", "buying", None), ("Spielmodus", "game", None),
+           ("Tool-Modus", "game", 5), ("Wochenziel", "game", 3), ("Streak-Schutz", "game", 3), ("Abzeichen", "game", 4),
+           ("Datensicherung", "data", 1), ("Set-Code", "scanner", 2), ("Vibration pro Stapel", "scanner", 5),
+           ("Bildschirm drehen", "scanner", 6), ("Käufe wiederherstellen", "plans", 4), ("Aktionscode", "plans", 3), ("Scanner", "scanner", None), ("Sitzung", "sessions", None), ("Einstellungen", "data", 3)],
+    "en": [("rarity tap", "piles", 3), ("pile thresholds", "piles", 1), ("take a closer look", "piles", 4), ("revalue", "piles", 8),
+           ("card data", "piles", 7), ("Cardmarket", "piles", 2), ("active session", "sessions", 0), ("target quantity", "sessions", 2),
+           ("CSV", "sessions", 5), ("pack opening", "packs", None), ("buy mode", "buying", None), ("game mode", "game", None),
+           ("tool mode", "game", 5), ("weekly goal", "game", 3), ("streak shield", "game", 3), ("badges", "game", 4),
+           ("backup", "data", 1), ("set code", "scanner", 2), ("vibration per pile", "scanner", 5),
+           ("rotate screen", "scanner", 6), ("restore purchases", "plans", 4), ("promo code", "plans", 3), ("scanner", "scanner", None), ("session", "sessions", None), ("settings", "data", 3)],
+    "fr": [("rarity tap", "piles", 3), ("seuils des piles", "piles", 1), ("regarde de plus près", "piles", 4), ("réévaluer", "piles", 8),
+           ("données de cartes", "piles", 7), ("Cardmarket", "piles", 2), ("session active", "sessions", 0), ("quantité visée", "sessions", 2),
+           ("CSV", "sessions", 5), ("ouverture de pack", "packs", None), ("mode rachat", "buying", None), ("mode jeu", "game", None),
+           ("mode outil", "game", 5), ("objectif hebdo", "game", 3), ("bouclier de série", "game", 3), ("badges", "game", 4),
+           ("sauvegarde", "data", 1), ("code de set", "scanner", 2), ("vibration par pile", "scanner", 5),
+           ("tourner l’écran", "scanner", 6), ("restaurer les achats", "plans", 4), ("code promo", "plans", 3), ("le scanner", "scanner", None), ("session", "sessions", None), ("réglages", "data", 3)],
+    "it": [("rarity tap", "piles", 3), ("soglie delle pile", "piles", 1), ("guarda meglio", "piles", 4), ("rivaluta", "piles", 8),
+           ("dati delle carte", "piles", 7), ("Cardmarket", "piles", 2), ("sessione attiva", "sessions", 0), ("quantità obiettivo", "sessions", 2),
+           ("CSV", "sessions", 5), ("apertura buste", "packs", None), ("modalità acquisto", "buying", None), ("modalità gioco", "game", None),
+           ("modalità strumento", "game", 5), ("obiettivo settimanale", "game", 3), ("scudo della serie", "game", 3), ("distintivi", "game", 4),
+           ("backup", "data", 1), ("codice del set", "scanner", 2), ("vibrazione per pila", "scanner", 5),
+           ("ruota lo schermo", "scanner", 6), ("ripristina acquisti", "plans", 4), ("codice promozionale", "plans", 3), ("scanner", "scanner", None), ("sessione", "sessions", None), ("impostazioni", "data", 3)],
+}
+SKIP_TAGS = {"a", "h1", "h2", "h3", "code", "figure", "th", "button"}
+
+
+def link_doc(h, lang, chap, tocs, ui):
+    """Stapel-/Stufen-Chips verlinken und Begriffe einmal pro Seite als Querverweis setzen."""
+    def target(c, idx):
+        if c not in tocs:
+            return None
+        if idx is None:
+            return docs_url(lang, c)
+        t = tocs[c]
+        return docs_url(lang, c) + "#" + t[idx][0] if idx < len(t) else None
+    parts = re.split(r"(<[^>]+>)", h)
+    stack, used, out = [], set(), []
+    terms = [(t, c, i) for t, c, i in XREF[lang] if c != chap]
+    pile_url = None if chap == "piles" else target("piles", 0)
+    lvl_url = None if chap == "plans" else target("plans", 0)
+    for part in parts:
+        if part.startswith("<"):
+            m = re.match(r"<(/?)([a-zA-Z0-9]+)", part)
+            if m and not part.endswith("/>"):
+                tag = m.group(2).lower()
+                if m.group(1) and tag == "span" and stack and stack[-1] == "a-chip":
+                    stack.pop()
+                    part = "</a>"
+                elif m.group(1):
+                    if tag in stack:
+                        while stack and stack.pop() != tag:
+                            pass
+                elif tag not in ("br", "img", "input", "hr", "meta", "link"):
+                    stack.append(tag)
+            # Chip-Spans ausserhalb von Screens/Links zu Links machen
+            inside = any(t in SKIP_TAGS for t in stack[:-1])
+            pm = re.match(r'<span class="(pile [rygu]|lvl (?:pro|biz|free))">$', part)
+            if pm and not inside:
+                url = pile_url if pm.group(1).startswith("pile") else lvl_url
+                if url:
+                    stack[-1] = "a-chip"
+                    part = f'<a class="{pm.group(1)}" href="{url}">'
+            out.append(part)
+            continue
+        if not any(t in SKIP_TAGS or t == "a-chip" for t in stack):
+            for t, c, i in terms:
+                if t in used:
+                    continue
+                url = target(c, i)
+                if not url:
+                    continue
+                rx = re.compile(r"(?<![\w-])(" + re.escape(t) + r")(?![\w-])", re.I)
+                mm = rx.search(part)
+                if mm:
+                    used.add(t)
+                    part = part[:mm.start()] + f'<a class="xref" href="{url}">{mm.group(1)}</a>' + part[mm.end():]
+                    break  # ein Link pro Textstück reicht
+        out.append(part)
+    return "".join(out)
+
+
 def render_doc(text, lang, ui):
     meta, body = front(text)
     body = inline_codes(body, ui)
@@ -418,7 +504,7 @@ def plain(h):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
 
 
-def docs_page(lang, chap, meta, body, toc, chapters, ui):
+def docs_page(lang, chap, meta, body, toc, chapters, ui, moods=()):
     url = docs_url(lang, chap)
     is_index = chap == "index"
     title = meta["title"] + ("" if is_index else f" – {ui['docs']}") + " – SortUp" if not is_index else meta.get("seo_title", meta["title"])
@@ -442,8 +528,8 @@ def docs_page(lang, chap, meta, body, toc, chapters, ui):
     toc_html = ""
     if len(toc) > 1:
         toc_html = (f'<aside class="toc" aria-label="{esc(ui["onpage"])}"><h6>{esc(ui["onpage"])}</h6><ol>'
-                    + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
-                    + f'</ol><div class="mini"><span data-hortli="{meta.get("mood2", "idle")}" data-nocard class="poke-me"></span></div></aside>')
+                    + "".join(f'<li><a href="#{i}" data-mood="{moods[k] if k < len(moods) else meta.get("mood2", "idle")}">{t}</a></li>' for k, (i, t) in enumerate(toc))
+                    + f'</ol><div class="mini"><span data-hortli="{moods[0] if moods else meta.get("mood2", "idle")}" data-nocard class="poke-me"></span></div></aside>')
     crumbs = [("SortUp", home_url(lang)), (ui["docs"], docs_url(lang))] + ([] if is_index else [(meta["nav"], url)])
     crumb_html = " › ".join(f'<a href="{u}">{esc(t)}</a>' for t, u in crumbs[:-1]) + f" › <span>{esc(crumbs[-1][0])}</span>"
     graph = [org(),
@@ -521,6 +607,12 @@ def docs_page(lang, chap, meta, body, toc, chapters, ui):
 
 def build_docs():
     ui_all = json.loads((DOCS_DIR / "ui.json").read_text(encoding="utf-8"))
+    # Hortli-Stimmung pro Abschnitt (rechts im Inhaltsverzeichnis): einmal in der deutschen Quelle festgelegt
+    # (`moods:` im Kopf, eine pro ##-Abschnitt), gilt für alle Sprachen, weil die Kapitel gleich aufgebaut sind.
+    moods = {}
+    for chap in ["index"] + CHAPTERS:
+        m, _ = front((DOCS_DIR / "de" / f"{chap}.md").read_text(encoding="utf-8"))
+        moods[chap] = [x.strip() for x in m.get("moods", "").split(",") if x.strip()]
     pages = []
     for lang in LANGS:
         ui = ui_all[lang]
@@ -533,11 +625,13 @@ def build_docs():
             meta, body, toc = render_doc(src.read_text(encoding="utf-8"), lang, ui)
             chapters.append((chap, meta))
             rendered[chap] = (meta, body, toc)
+        tocs = {c: t for c, (_, _, t) in rendered.items()}
+        rendered = {c: (m, link_doc(b, lang, c, tocs, ui), t) for c, (m, b, t) in rendered.items()}
         index = []
         for chap, (meta, body, toc) in rendered.items():
             out = ROOT / docs_url(lang, chap).strip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(docs_page(lang, chap, meta, body, toc, chapters, ui), encoding="utf-8")
+            out.write_text(docs_page(lang, chap, meta, body, toc, chapters, ui, moods.get(chap, ())), encoding="utf-8")
             pages.append(docs_url(lang, chap))
             # Suchindex: ein Eintrag pro Abschnitt
             parts = re.split(r'(<h2 id="[^"]+">.*?</h2>)', body)

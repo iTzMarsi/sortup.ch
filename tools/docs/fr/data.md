@@ -54,7 +54,7 @@ Les noms de cartes, codes de set et raretés restent tels qu’imprimés sur la 
 | Scanner | Scanner toute l’image, zone de scan | désactivé / normale |
 | Scanner | Vitesse : confirmation rapide, recomptage rapide | désactivé |
 | Mode rachat | Vert %, jaune %, bulk par carte | 40 % / 25 % / CHF 0.01 |
-| Données de cartes | Mettre à jour automatiquement | activé |
+| Données de cartes | Mettre à jour automatiquement | à chaque démarrage |
 | Sauvegarde | Créer, restaurer | – |
 
 ## Aide et feedback

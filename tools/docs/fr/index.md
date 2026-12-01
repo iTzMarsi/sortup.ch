@@ -28,7 +28,7 @@ Tu as une boîte pleine de cartes et aucune idée de ce qu’elle contient ? Voi
 À la fin, tu sais combien de cartes il y a dans chaque pile, ce que vaut la boîte et quelles cartes vendre à l’unité.
 
 :::say tip
-Tout tourne sur ton téléphone, même sans internet. SortUp n’a besoin d’une connexion que de temps en temps, pour les données de cartes et les prix.
+Tout tourne sur ton téléphone, même sans internet. SortUp n’a besoin d’une connexion que de temps en temps, pour les données de cartes et les prix. Tu n’as pas à t’en occuper : à l’ouverture, l’app vérifie automatiquement s’il y a de nouveaux prix et les télécharge si nécessaire.
 :::
 
 ## Quel chapitre pour toi ?

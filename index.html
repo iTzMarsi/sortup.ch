@@ -1120,6 +1120,7 @@ const ICON = {
   flash: '<svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
   zoom: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>',
   lock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>',
+  rotate: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 3.5v5h-5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20.5v-5h5"/></svg>',
   kb: '<svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>',
   undo: '<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>'
 };
@@ -1147,7 +1148,7 @@ const SCREENS = {
     <div class="combo" data-combo>Combo ×3</div>
     <div class="xppop" data-xp>+10 XP</div>
     <div class="visier"><i></i><i></i><i></i><i></i><div class="laser"></div><div class="readcode mono" data-read>HRT-DE001</div></div>
-    <div class="tools">${['flash', 'zoom', 'lock', 'kb', 'undo'].map(k => `<span class="glass">${ICON[k]}</span>`).join('')}</div>
+    <div class="tools">${['flash', 'zoom', 'lock', 'rotate', 'kb', 'undo'].map(k => `<span class="glass">${ICON[k]}</span>`).join('')}</div>
     <div class="loot" data-loot>
       <div class="mini" data-hortli="excited" data-nocard></div>
       <div class="tier" data-tier>EINZELN</div>

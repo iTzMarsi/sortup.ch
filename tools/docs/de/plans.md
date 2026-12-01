@@ -7,6 +7,7 @@ mood2: wink
 card: Gratis, Pro oder Business. Was drin ist, Aktionscodes und Käufe wiederherstellen.
 desc: SortUp Gratis, Pro und Business im Vergleich: 100 Gratis-Scans alle 7 Tage, Abos pro Woche, Monat oder Jahr, Aktionscodes einlösen, Käufe wiederherstellen und Abo kündigen.
 lead: Du startest gratis und kannst damit richtig sortieren. Wer mehr scannt, viele Sitzungen braucht oder Sammlungen ankauft, levelt auf Pro oder Business auf.
+moods: thinking, happy, excited, wow, happy, idle
 ---
 
 ## Die Stufen im Vergleich
@@ -49,7 +50,7 @@ Die Zahlung läuft über deinen **Apple-Account** bzw. dein **Google-Konto**. Ab
 
 ## Aktionscode einlösen
 
-Von uns oder an der Messe bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einem Gratis-Zeitraum, zum Beispiel einem Monat. Danach läuft es kostenpflichtig weiter, ausser du kündigst vorher.
+Von uns oder an der Messe bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einem Gratis-Zeitraum, zum Beispiel einer Woche. Danach läuft es kostenpflichtig weiter, ausser du kündigst vorher.
 
 - **In der App:** **Profil › Code einlösen**, dann den Code im Fenster von Apple bzw. Google bestätigen.
 - **Per QR-Code:** Der Code führt auf [sortup.ch/redeem](/redeem/). Dort kopierst du ihn mit einem Tipp und springst direkt zum Einlösen.

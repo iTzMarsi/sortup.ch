@@ -150,8 +150,6 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
     const pointer = fig.querySelector('.pointer');
     const items = [...fig.querySelectorAll('.legend li')];
     const ring = document.createElement('div'); ring.className = 'ring-hi'; screen.appendChild(ring);
-    const wire = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); wire.setAttribute('class', 'wire');
-    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); wire.appendChild(path); stage.appendChild(wire);
     const marks = items.map((li, i) => {
       const m = document.createElement('button'); m.type = 'button'; m.className = 'mk'; m.textContent = i + 1;
       m.setAttribute('aria-label', (UI.point || 'Punkt') + ' ' + (i + 1));
@@ -171,7 +169,8 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
         const g = geo(i); if (!g) { marks[i].style.display = 'none'; return; }
         const ax = li.dataset.at || 'r';
         marks[i].style.left = (ax === 'l' ? g.x : ax === 'c' ? g.x + g.w / 2 : g.x + g.w) + 'px';
-        marks[i].style.top = (g.y + Math.min(g.h / 2, 22)) + 'px';
+        // auf die obere Ecke bzw. Kante setzen, damit der Punkt möglichst wenig Text verdeckt
+        marks[i].style.top = Math.max(12, g.y) + 'px';
       });
       if (cur >= 0) activate(cur, true);
     }
@@ -188,10 +187,6 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
       const pw = pointer.offsetWidth, ty = g.y + Math.min(g.h / 2, 22);
       const top = Math.max(-10, Math.min(stage.offsetHeight - pw, ty - pw * .5));
       pointer.style.top = top + 'px';
-      const px = pointer.offsetLeft + pw * .99, py = top + pw * .5;
-      const mx = parseFloat(marks[i].style.left), my = parseFloat(marks[i].style.top);
-      const cx = (px + mx) / 2, cy = Math.min(py, my) - 30;
-      path.setAttribute('d', `M${px} ${py} Q${cx} ${cy} ${mx - 14} ${my}`);
       if (!quiet) {
         const h = pointer.querySelector('.hl');
         if (h && !reduce) { h.classList.remove('jump'); void h.getBoundingClientRect(); h.classList.add('jump'); }
@@ -255,18 +250,46 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
     });
   }
 
-  /* ---------- Inhaltsverzeichnis + Fortschritt ---------- */
+  /* ---------- Inhaltsverzeichnis + Fortschritt ----------
+     Aktiv ist der Abschnitt, der gerade am meisten Bildschirm einnimmt (nicht der zuletzt überschrittene).
+     Der kleine Hortli rechts wechselt seine Stimmung passend zum Abschnitt (data-mood). */
   function setupToc() {
     const links = [...document.querySelectorAll('.toc a')];
     const bar = document.querySelector('.progress');
-    const heads = links.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+    const heads = links.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+    const mini = document.querySelector('.toc .mini [data-hortli]');
+    const article = document.querySelector('article');
+    let cur = -1;
+    function setMood(m) {
+      if (!mini || !m || mini.dataset.hortli === m) return;
+      mini.dataset.hortli = m;
+      mini.innerHTML = '';
+      mountHortli(mini);
+      if (!reduce && typeof jump === 'function') jump(mini);
+    }
     function onScroll() {
       const h = document.documentElement;
       if (bar) bar.style.width = Math.min(100, h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + '%';
-      let k = 0; heads.forEach((el, i) => { if (el.getBoundingClientRect().top < 140) k = i; });
-      links.forEach((a, i) => a.classList.toggle('on', i === k));
+      if (!heads.length || heads.some(x => !x)) return;
+      const top = 64, bottom = innerHeight;
+      const end = article ? article.getBoundingClientRect().bottom : h.scrollHeight;
+      let best = 0, bestVis = -1;
+      heads.forEach((el, i) => {
+        const a = el.getBoundingClientRect().top;
+        const b = i + 1 < heads.length ? heads[i + 1].getBoundingClientRect().top : end;
+        const vis = Math.max(0, Math.min(b, bottom) - Math.max(a, top));
+        if (vis > bestVis + 1) { bestVis = vis; best = i; }
+      });
+      // Ganz oben: noch vor dem ersten Abschnitt → erster aktiv; ganz unten: letzter aktiv
+      if (h.scrollTop + h.clientHeight >= h.scrollHeight - 4) best = heads.length - 1;
+      if (best === cur) return;
+      cur = best;
+      links.forEach((a, i) => a.classList.toggle('on', i === best));
+      setMood(links[best].dataset.mood);
     }
-    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    addEventListener('scroll', onScroll, { passive: true });
+    addEventListener('resize', onScroll);
+    onScroll();
   }
 
   /* ---------- Start ---------- */

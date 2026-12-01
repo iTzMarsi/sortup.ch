@@ -6,6 +6,7 @@ mood: excited
 card: Installieren, Hortli kennenlernen, Kartendaten laden – in zwei Minuten startklar.
 desc: SortUp einrichten: Zustimmung, Hortli-Intro, Name, Ziel, Wochenziel, Spiele wählen und die Kartendatenbank einmal laden. In zwei Minuten startklar.
 lead: Beim ersten Start richte ich die App mit dir zusammen ein. Das dauert etwa zwei Minuten, und danach scannst du sogar ohne Internet.
+moods: happy, excited, thinking, wow, sleepy, happy
 ---
 
 ## SortUp installieren

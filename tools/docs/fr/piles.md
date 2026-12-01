@@ -85,7 +85,13 @@ SortUp calcule en **CHF** (par défaut), **EUR** ou **USD**. Les taux viennent d
 | Prix Pokémon | téléchargés | Liste de prix Cardmarket |
 | Taux de change | petit | Banque centrale européenne |
 
-Avec **Mettre à jour automatiquement**, l’app vérifie à l’ouverture s’il y a de nouveaux prix. À la main : **Réglages › Données de cartes › Mettre à jour**.
+La fréquence se règle sous **Réglages › Données de cartes › Mettre à jour automatiquement** :
+
+- **À chaque démarrage** (par défaut) : à l’ouverture, SortUp vérifie, au plus toutes les 30 minutes, s’il y a de nouveaux prix, et ne télécharge que dans ce cas.
+- **Chaque jour** ou **Chaque semaine :** nouveau téléchargement dès que les données ont plus de 24 heures ou 7 jours.
+- **Manuellement seulement :** seulement quand tu touches **Mettre à jour**.
+
+Sans internet, c’est simplement le dernier état qui s’applique, et l’app rattrape à la prochaine ouverture avec connexion.
 
 ## Réévaluer
 

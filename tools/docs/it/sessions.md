@@ -36,7 +36,7 @@ Una sessione è una cartella per un giro di scansioni: «Scatola 3», «Vecchio 
 La nuova sessione diventa subito attiva. Per tornare a una più vecchia, aprila e tocca **Continua a scansionare qui**.
 
 :::say info "Gratis: 2 sessioni"
-Con il piano gratuito hai **2 sessioni** contemporaneamente, ad esempio una scatola e un’apertura buste. Sessioni illimitate con cronologia sono incluse in Pro. Vedi [Piani e abbonamenti](../plans/).
+Con il piano gratuito hai **2 sessioni** contemporaneamente, ad esempio una scatola e un’apertura buste. Sessioni illimitate con cronologia sono incluse da Pro in su. Vedi [Piani e abbonamenti](../plans/).
 :::
 
 ## La sessione nel dettaglio

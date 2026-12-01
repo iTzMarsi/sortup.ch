@@ -54,7 +54,7 @@ Nomi delle carte, codici del set e rarità restano come stampati sulla carta. No
 | Scansione | Scansiona l’immagine intera, area di scansione | spento / normale |
 | Scansione | Velocità: conferma rapida, riconteggio rapido | spento |
 | Modalità acquisto | Verde %, giallo %, bulk per carta | 40 % / 25 % / CHF 0.01 |
-| Dati delle carte | Aggiorna automaticamente | attivo |
+| Dati delle carte | Aggiorna automaticamente | a ogni avvio |
 | Backup | Crea, ripristina | – |
 
 ## Aiuto e feedback

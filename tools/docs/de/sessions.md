@@ -7,6 +7,7 @@ mood2: wink
 card: Jede Kiste ihre eigene Sitzung. Verlauf, Zielmenge, Suche und CSV-Export.
 desc: Sitzungen in SortUp: Kisten, Pack-Openings und Ankäufe getrennt erfassen, Zielmenge mit Hochrechnung, Karten pro Minute, Einträge bearbeiten, verschieben, suchen und als CSV exportieren.
 lead: Jede Kiste, jedes Pack, jeder Ankauf bekommt eine eigene Sitzung mit Zähler, Wert und Verlauf. So bleibt alles sauber getrennt.
+moods: happy, excited, thinking, happy, thinking, excited
 ---
 
 ## Was ist eine Sitzung?
@@ -36,7 +37,7 @@ Eine Sitzung ist ein Ordner für eine Runde Scannen: «Kiste 3», «Binder alt»
 Die neue Sitzung wird sofort aktiv. Zu einer älteren wechselst du in der Sitzung mit **Hier weiterscannen**.
 
 :::say info "Gratis: 2 Sitzungen"
-Im Gratis-Plan hast du **2 Sitzungen** gleichzeitig, zum Beispiel eine Kiste und ein Pack-Opening. Unbegrenzt viele Sitzungen mit Verlauf gibt es mit Pro. Siehe [Stufen & Abos](../plans/).
+Im Gratis-Plan hast du **2 Sitzungen** gleichzeitig, zum Beispiel eine Kiste und ein Pack-Opening. Unbegrenzt viele Sitzungen mit Verlauf gibt es ab Pro. Siehe [Stufen & Abos](../plans/).
 :::
 
 ## Die Sitzung im Detail

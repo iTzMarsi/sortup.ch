@@ -36,7 +36,7 @@ Une session est un dossier pour une tournée de scan : « Boîte 3 », « Ancien
 La nouvelle session devient aussitôt active. Pour revenir à une session plus ancienne, ouvre-la et touche **Continuer à scanner ici**.
 
 :::say info "Gratuit : 2 sessions"
-Avec la formule gratuite, tu as **2 sessions** en même temps, par exemple une boîte et une ouverture de pack. Des sessions illimitées avec historique, c’est avec Pro. Voir [Formules & abonnements](../plans/).
+Avec la formule gratuite, tu as **2 sessions** en même temps, par exemple une boîte et une ouverture de pack. Des sessions illimitées avec historique, c’est dès Pro. Voir [Formules & abonnements](../plans/).
 :::
 
 ## La session en détail

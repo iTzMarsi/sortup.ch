@@ -7,6 +7,7 @@ mood2: happy
 card: Was auf deinem Handy bleibt, Datensicherung, Handywechsel, Sprache und alle Einstellungen.
 desc: Datenschutz und Einstellungen in SortUp: kein Konto, Kamera nur auf dem Gerät, Datensicherung als Datei für den Handywechsel, Sprache wählen und alle Einstellungen im Überblick.
 lead: Ein Drache gibt seinen Hort nicht her. Deine Daten auch nicht. Hier steht, was SortUp speichert, wie du deine Sitzungen sicherst und was du alles einstellen kannst.
+moods: happy, thinking, excited, wink, happy
 ---
 
 ## Was auf deinem Handy bleibt
@@ -54,7 +55,7 @@ Kartennamen, Set-Codes und Raritäten bleiben, wie sie auf der Karte stehen. Sie
 | Scannen | Ganzes Bild scannen, Scan-Bereich | aus / normal |
 | Scannen | Tempo: Schnell-Bestätigung, schnelles Neuzählen | aus |
 | Ankaufs-Modus | Grün %, Gelb %, Bulk pro Karte | 40 % / 25 % / CHF 0.01 |
-| Kartendaten | Automatisch aktualisieren | an |
+| Kartendaten | Automatisch aktualisieren | bei jedem Start |
 | Datensicherung | Sicherung erstellen, wiederherstellen | – |
 
 ## Hilfe und Feedback

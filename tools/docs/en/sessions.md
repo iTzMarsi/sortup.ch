@@ -36,7 +36,7 @@ A session is a folder for one round of scanning: «Box 3», «Old binder» or «
 The new session becomes active straight away. To switch to an older one, open it and tap **Continue scanning here**.
 
 :::say info "Free: 2 sessions"
-On the free plan you have **2 sessions** at the same time, for example one box and one pack opening. Unlimited sessions with history come with Pro. See [Plans & subscriptions](../plans/).
+On the free plan you have **2 sessions** at the same time, for example one box and one pack opening. Unlimited sessions with history come with Pro and up. See [Plans & subscriptions](../plans/).
 :::
 
 ## The session in detail

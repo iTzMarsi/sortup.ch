@@ -7,6 +7,7 @@ mood2: happy
 card: Für Händler: Sammlung scannen, Angebot steht. Quoten pro Stapel, Export.
 desc: Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.
 lead: Jemand steht mit einer Kiste am Tresen? Scann die Sammlung durch, und SortUp rechnet dir aus, was du dafür bieten kannst. Fair, nachvollziehbar und in Minuten statt Stunden.
+moods: happy, excited, thinking
 ---
 
 ## So funktioniert's

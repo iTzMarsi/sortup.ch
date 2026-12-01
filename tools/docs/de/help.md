@@ -7,6 +7,7 @@ mood2: sleepy
 card: Karte nicht erkannt, falscher Preis, heisses Handy? Lösungen und ein kleines Glossar.
 desc: Hilfe zu SortUp: Karte wird nicht erkannt, falsche oder doppelte Zählung, Preis fehlt, Handy wird heiss, iPhone stellt nicht scharf, keine Kartendaten, Kauf klappt nicht – plus Glossar zu Bulk, Lot, Playset und Set-Code.
 lead: Etwas klemmt? Keine Sorge, die meisten Probleme sind in einer Minute gelöst. Und falls nicht, schreib uns.
+moods: thinking, sad, thinking, sad, thinking, sleepy, sad, happy
 ---
 
 ## Karte wird nicht erkannt

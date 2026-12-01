@@ -28,7 +28,7 @@ Hai una scatola piena di carte e nessuna idea di cosa contenga? Ecco come funzio
 Alla fine sai quante carte ci sono in ogni pila, quanto vale la scatola e quali carte conviene vendere singolarmente.
 
 :::say tip
-Tutto funziona sul tuo telefono, anche senza internet. SortUp ha bisogno di una connessione solo ogni tanto, per i dati delle carte e i prezzi.
+Tutto funziona sul tuo telefono, anche senza internet. SortUp ha bisogno di una connessione solo ogni tanto, per i dati delle carte e i prezzi. Non devi pensarci tu: all’apertura l’app controlla automaticamente se ci sono prezzi nuovi e li scarica quando serve.
 :::
 
 ## Quale capitolo fa per te?

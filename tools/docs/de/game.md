@@ -7,6 +7,7 @@ mood2: excited
 card: XP, Level, Ränge, Wochenziel, Flamme und 17 Abzeichen. Oder schlicht im Tool-Modus.
 desc: Der Spielmodus von SortUp: XP pro Karte, Combos, Level und Sammler-Ränge, Wochenziel mit Streak und Streak-Schutz, alle 17 Abzeichen – und der Tool-Modus ohne Maskottchen.
 lead: Sortieren kann sich wie Leveln anfühlen. Jede Karte gibt XP, Combos belohnen Tempo, und dein Wochenziel hält die Flamme am Brennen. Und wenn dir das zu bunt ist: ein Schalter, und ich bin weg.
+moods: happy, excited, wow, happy, sleepy, idle
 ---
 
 ## Dein Hort auf der Startseite

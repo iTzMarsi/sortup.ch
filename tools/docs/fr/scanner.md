@@ -14,11 +14,11 @@ lead: Le scanner est le cœur de SortUp. Tu tiens ton téléphone au-dessus de l
 Ouvre le scanner avec le grand bouton **Scanner** de la page d’accueil ou le bouton rond au milieu de la barre du bas.
 
 :::screen scanner "Scanner avec le résultat « Unité »"
-- c:.sc-top .pill.grow | **Session active** et jeu. Touche le jeu pour passer de Yu-Gi-Oh! à Pokémon.
-- l:.sc-top .pill:last-child | **Vitesse** en cartes par minute, mesurée en direct.
+- .sc-top .pill.grow | **Session active** et jeu. Touche le jeu pour passer de Yu-Gi-Oh! à Pokémon.
+- .sc-top .pill:last-child | **Vitesse** en cartes par minute, mesurée en direct.
 - .counts | **Compteurs** des trois piles de cette session : [[r]], [[y]], [[g]].
 - .visier | **Zone cible.** Le code doit s’y trouver. Fais-la glisser vers le haut ou le bas avec le doigt pour la déplacer.
-- c:.tools | **Outils :** lampe, zoom, bloquer la mise au point, saisir le code, annuler.
+- c:.tools | **Outils :** lampe, zoom, bloquer la mise au point, tourner l’écran, saisir le code, annuler.
 - .loot .tier | **Résultat :** pile, code, nom, prix et rareté. Tout le bord s’allume de la couleur de la pile.
 :::
 
@@ -29,7 +29,7 @@ Ouvre le scanner avec le grand bouton **Scanner** de la page d’accueil ou le b
 - Dès que le code est reconnu, le scanner affiche le résultat et compte la carte. Retire la carte, pose la suivante.
 
 :::say tip "Mon astuce pour les grosses boîtes"
-Pose ton téléphone sur un trépied ou une pile de livres et fais simplement glisser les cartes dessous. Avec **Bloquer la mise au point**, c’est encore plus rapide.
+Pose ton téléphone sur un trépied, une pile de livres ou au bord de la table et fais simplement glisser les cartes dessous. Si l’écran se retrouve à l’envers pour toi, touche une fois **Tourner l’écran**. Pas besoin de support. Avec **Bloquer la mise au point**, c’est encore plus rapide.
 :::
 
 ## Ce que SortUp lit
@@ -53,6 +53,7 @@ Pour les vieilles cartes Pokémon, les réglages proposent **Scanner les Pokémo
 | **Lampe** | Allume la lampe torche. Utile en faible lumière et avec les cartes mates. |
 | **Zoom** | Agrandit l’image. Pratique quand le téléphone est plus loin. |
 | **Bloquer la mise au point** | Fige la netteté, idéal avec un trépied. Toucher refait la mise au point. |
+| **Tourner l’écran** | Tourne l’affichage de 180°. Pour les téléphones posés à l’envers au-dessus de la carte. Voir [orientation](#zone-de-scan-et-orientation). |
 | **Saisir** | Entrer le code à la main, par exemple pour une carte rayée. |
 | **Annuler** | Annule le dernier scan. |
 
@@ -78,7 +79,7 @@ Sous **Réglages › Scanner**, tu adaptes le scanner à ta table :
 
 - **Zone de scan :** étroite, normale ou haute. « Haute » pardonne une carte mal posée, mais elle est un peu plus lente. Tu peux aussi la déplacer rapidement dans le scanner, avec le doigt.
 - **Scanner toute l’image :** lit toute la carte au lieu de la seule zone cible. Plus lent, mais utile pour les cartes inhabituelles.
-- **Orientation du scanner :** si le téléphone est à plat avec le bord supérieur tourné vers toi, mets le scanner **à l’envers** pour pouvoir le lire depuis ta place. En mode **Automatique**, il se retourne tout seul dès que le texte de la carte est à l’envers du point de vue du téléphone.
+- **Orientation du scanner :** si le téléphone est à plat avec le bord supérieur tourné vers toi, mets le scanner **à l’envers** pour pouvoir le lire depuis ta place. Le plus rapide : le bouton **Tourner l’écran** dans la barre d’outils, ou durablement dans les réglages. En mode **Automatique**, il se retourne tout seul dès que le texte de la carte est à l’envers du point de vue du téléphone.
 - **Démarrer directement dans le scanner :** l’app ouvre tout de suite la caméra au lieu de la page d’accueil. Idéal pour les grandes quantités.
 
 ## Options de vitesse

@@ -7,6 +7,7 @@ mood2: wink
 card: Karte drunter, Stapel ablesen. Dauerscan, Werkzeuge, Tempo und Tricks.
 desc: So scannst du mit SortUp: Dauerscan ohne Antippen, Set-Code und Pokémon-Nummer, Licht, Zoom, Fokus, manuelle Eingabe, Rückgängig, Vibration und Scan-Bereich.
 lead: Der Scanner ist das Herz von SortUp. Du hältst das Handy über die Karte, ich lese den Code und zeige dir den Stapel. Kein Antippen, kein Auslöser.
+moods: wink, happy, thinking, excited, wow, sleepy, thinking, excited
 ---
 
 ## Der Scanner auf einen Blick
@@ -14,11 +15,11 @@ lead: Der Scanner ist das Herz von SortUp. Du hältst das Handy über die Karte,
 Öffne den Scanner über den grossen Knopf **Scannen** auf der Startseite oder den runden Knopf in der Mitte der unteren Leiste.
 
 :::screen scanner "Scanner mit Ergebnis «Einzeln»"
-- c:.sc-top .pill.grow | **Aktive Sitzung** und Spiel. Tipp auf das Spiel, um zwischen Yu-Gi-Oh! und Pokémon zu wechseln.
-- l:.sc-top .pill:last-child | **Tempo** in Karten pro Minute, live gemessen.
+- .sc-top .pill.grow | **Aktive Sitzung** und Spiel. Tipp auf das Spiel, um zwischen Yu-Gi-Oh! und Pokémon zu wechseln.
+- .sc-top .pill:last-child | **Tempo** in Karten pro Minute, live gemessen.
 - .counts | **Zähler** der drei Stapel in dieser Sitzung: [[r]], [[y]], [[g]].
 - .visier | **Zielbereich.** Hier muss der Code liegen. Ziehst du ihn mit dem Finger hoch oder runter, verschiebst du den Bereich.
-- c:.tools | **Werkzeuge:** Licht, Zoom, Fokus fixieren, Code eintippen, Rückgängig.
+- c:.tools | **Werkzeuge:** Licht, Zoom, Fokus fixieren, Bildschirm drehen, Code eintippen, Rückgängig.
 - .loot .tier | **Ergebnis:** Stapel, Code, Name, Preis und Rarität. Der ganze Rand leuchtet in der Stapelfarbe.
 :::
 
@@ -29,7 +30,7 @@ lead: Der Scanner ist das Herz von SortUp. Du hältst das Handy über die Karte,
 - Sobald der Code erkannt ist, zeigt der Scanner das Ergebnis und zählt die Karte. Nimm die Karte weg, leg die nächste hin.
 
 :::say tip "Mein Trick für grosse Kisten"
-Leg das Handy auf ein Stativ oder einen Bücherstapel und schiebe die Karten nur noch darunter durch. Mit **Fokus fixieren** wird es noch schneller.
+Leg das Handy auf ein Stativ, einen Bücherstapel oder über die Tischkante und schiebe die Karten nur noch darunter durch. Liegt das Handy dabei so, dass der Bildschirm für dich auf dem Kopf steht, tippst du einmal auf **Bildschirm drehen**. So brauchst du keine Halterung. Mit **Fokus fixieren** wird es noch schneller.
 :::
 
 ## Was SortUp liest
@@ -53,6 +54,7 @@ Für alte Pokémon-Karten gibt es in den Einstellungen **Pokémon in 4K scannen*
 | **Licht** | Schaltet die Taschenlampe ein. Hilft bei schummrigem Licht und matten Karten. |
 | **Zoom** | Vergrössert das Bild. Praktisch, wenn das Handy weiter weg ist. |
 | **Fokus fixieren** | Friert die Schärfe ein, ideal mit Stativ. Tippen stellt neu scharf. |
+| **Bildschirm drehen** | Dreht die Anzeige um 180°. Für Handys, die umgekehrt über der Karte liegen. Siehe [Ausrichtung](#scan-bereich-und-ausrichtung). |
 | **Eintippen** | Code von Hand eingeben, zum Beispiel bei zerkratzten Karten. |
 | **Rückgängig** | Nimmt den letzten Scan zurück. |
 
@@ -78,7 +80,7 @@ Unter **Einstellungen › Scannen** stellst du den Scanner auf deinen Tisch ein:
 
 - **Scan-Bereich:** Schmal, Normal oder Hoch. «Hoch» verzeiht ungenaues Hinlegen, ist aber etwas langsamer. Verschoben hast du ihn schnell im Scanner selbst, mit dem Finger.
 - **Ganzes Bild scannen:** liest die ganze Karte statt nur den Zielbereich. Langsamer, aber nützlich bei ungewöhnlichen Karten.
-- **Ausrichtung im Scanner:** Liegt das Handy flach und die Oberkante zeigt zu dir, stellst du den Scanner **auf den Kopf**, damit du ihn von deinem Platz aus lesen kannst. Mit **Automatisch** dreht er sich selbst, sobald die Kartenschrift aus Sicht des Handys auf dem Kopf steht.
+- **Ausrichtung im Scanner:** Liegt das Handy flach und die Oberkante zeigt zu dir, stellst du den Scanner **auf den Kopf**, damit du ihn von deinem Platz aus lesen kannst. Am schnellsten geht das mit dem Knopf **Bildschirm drehen** in der Werkzeugleiste, dauerhaft in den Einstellungen. Mit **Automatisch** dreht er sich selbst, sobald die Kartenschrift aus Sicht des Handys auf dem Kopf steht.
 - **Direkt im Scanner starten:** Die App öffnet sofort die Kamera statt der Startseite. Ideal für grosse Mengen.
 
 ## Tempo-Optionen

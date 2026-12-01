@@ -49,7 +49,7 @@ Le paiement passe par ton **compte Apple** ou ton **compte Google**. Les abonnem
 
 ## Utiliser un code promo
 
-Tu reçois peut-être un **code promo** de notre part ou en salon. Il démarre ton abonnement avec une période gratuite, par exemple un mois. Ensuite, il continue en payant, sauf si tu résilies avant.
+Tu reçois peut-être un **code promo** de notre part ou en salon. Il démarre ton abonnement avec une période gratuite, par exemple une semaine. Ensuite, il continue en payant, sauf si tu résilies avant.
 
 - **Dans l’app :** **Profil › Utiliser un code**, puis confirme le code dans la fenêtre d’Apple ou de Google.
 - **Par QR code :** le code mène à [sortup.ch/redeem](/redeem/?lang=fr). Tu le copies d’un geste et tu passes directement à l’activation.

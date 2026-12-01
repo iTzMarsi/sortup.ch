@@ -49,7 +49,7 @@ Il pagamento passa dal tuo **account Apple** o **account Google**. Gli abbonamen
 
 ## Riscattare un codice promozionale
 
-Potresti ricevere un **codice promozionale** da noi o in fiera. Avvia il tuo abbonamento con un periodo gratuito, ad esempio un mese. Poi continua a pagamento, a meno che tu non disdica prima.
+Potresti ricevere un **codice promozionale** da noi o in fiera. Avvia il tuo abbonamento con un periodo gratuito, ad esempio una settimana. Poi continua a pagamento, a meno che tu non disdica prima.
 
 - **Nell’app:** **Profilo › Riscatta codice**, poi conferma il codice nella finestra di Apple o di Google.
 - **Tramite QR code:** il codice porta a [sortup.ch/redeem](/redeem/?lang=it). Lì lo copi con un tocco e passi direttamente al riscatto.

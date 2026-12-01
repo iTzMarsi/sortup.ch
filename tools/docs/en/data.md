@@ -54,7 +54,7 @@ Card names, set codes and rarities stay as printed on the card. They’re never 
 | Scanning | Scan the whole image, scan area | off / normal |
 | Scanning | Speed: quick confirmation, quick recount | off |
 | Buy mode | Green %, yellow %, bulk per card | 40 % / 25 % / CHF 0.01 |
-| Card data | Update automatically | on |
+| Card data | Update automatically | on every start |
 | Backup | Create backup, restore | – |
 
 ## Help and feedback
