@@ -594,6 +594,9 @@ footer .disc{max-width:860px;line-height:1.6}
 @keyframes hjump{0%{transform:translateY(0) scale(1.07,.88)}15%{transform:translateY(-4px) scale(.96,1.06)}50%{transform:translateY(-22px)}85%{transform:translateY(0) scale(1.06,.9)}100%{transform:none}}
 @keyframes hshadow{50%{transform:scale(.65);opacity:.5}}
 .h-all{transform-origin:100px 190px}
+/* Keine blaue Tipp-Markierung auf dem Handy bei Hortli und Knöpfen; Fokusrahmen nur bei Tastatur */
+[data-hortli],.hl,button,.chunky,.lsw-btn,.burger,.mnav a{-webkit-tap-highlight-color:transparent}
+[data-hortli]:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
 .hl .h-point{transform-origin:120px 146px;animation:hpoint 1.6s ease-in-out infinite}
 .hl .h-zzz{animation:hzzz 2.4s ease-in-out infinite}
 .hl .h-q{transform-origin:164px 30px;animation:hq 2.2s ease-in-out infinite}

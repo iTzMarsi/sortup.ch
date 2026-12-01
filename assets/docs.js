@@ -192,6 +192,21 @@ window.DOCS_I18N = {"Scannen": ["Scan", "Scanner", "Scansiona"], "Deine Sitzunge
         if (h && !reduce) { h.classList.remove('jump'); void h.getBoundingClientRect(); h.classList.add('jump'); }
       }
     }
+    // Klick bzw. Tipp direkt auf einen markierten Bereich im Screen wählt den passenden Punkt.
+    // Bei verschachtelten Bereichen gewinnt der kleinste, der den Klick enthält.
+    const phone = fig.querySelector('.phone');
+    function hit(x, y) {
+      let best = -1, area = Infinity;
+      items.forEach((li, i) => {
+        const t = li.dataset.target && screen.querySelector(li.dataset.target);
+        if (!t) return;
+        const r = t.getBoundingClientRect();
+        if (x >= r.left - 4 && x <= r.right + 4 && y >= r.top - 4 && y <= r.bottom + 4 && r.width * r.height < area) { area = r.width * r.height; best = i; }
+      });
+      return best;
+    }
+    phone.addEventListener('click', e => { const i = hit(e.clientX, e.clientY); if (i >= 0) { stopAuto(); activate(i); } });
+    phone.addEventListener('mousemove', e => { phone.style.cursor = hit(e.clientX, e.clientY) >= 0 ? 'pointer' : ''; });
     items.forEach((li, i) => {
       li.tabIndex = 0;
       li.addEventListener('mouseenter', () => { stopAuto(); activate(i); });
