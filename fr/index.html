@@ -491,7 +491,8 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:26px;line-height:1;color:var(--primary-l);transition:transform .25s}
 details[open] summary::after{transform:rotate(45deg)}
 details p{color:var(--dim);font-weight:600;margin-top:10px}
-details a{color:var(--cyan)}
+details a{color:var(--primary-l);font-weight:800;text-decoration:underline;text-decoration-color:rgba(167,139,250,.4);text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+details a:hover{color:#DDD6FE;text-decoration-color:var(--primary-l)}
 
 /* Hortli-Icons (inline SVG) */
 /* kit:start */
@@ -520,7 +521,8 @@ details a{color:var(--cyan)}
 .sr,.hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .wl-msg{min-height:24px;margin-top:12px;font-weight:800}
 .wl-msg.ok{color:var(--single)}.wl-msg.err{color:var(--lot)}
-.wl-msg a{color:var(--cyan)}
+.wl-msg a{color:var(--primary-l);font-weight:800;text-decoration:underline;text-decoration-color:rgba(167,139,250,.4);text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+.wl-msg a:hover{color:#DDD6FE}
 .wl-fine{color:var(--mute);font-size:14px;font-weight:600;margin-top:6px}
 .wl-fine a{color:var(--dim)}
 .messe{display:flex;flex-direction:column;justify-content:center;gap:14px;background:linear-gradient(160deg,rgba(251,191,36,.16),var(--surface) 65%);border:1.5px solid rgba(251,191,36,.45);border-radius:var(--r-xl);padding:28px;box-shadow:0 10px 0 #0b0c1c}
@@ -592,6 +594,9 @@ footer .disc{max-width:860px;line-height:1.6}
 @keyframes hjump{0%{transform:translateY(0) scale(1.07,.88)}15%{transform:translateY(-4px) scale(.96,1.06)}50%{transform:translateY(-22px)}85%{transform:translateY(0) scale(1.06,.9)}100%{transform:none}}
 @keyframes hshadow{50%{transform:scale(.65);opacity:.5}}
 .h-all{transform-origin:100px 190px}
+/* Keine blaue Tipp-Markierung auf dem Handy bei Hortli und Knöpfen; Fokusrahmen nur bei Tastatur */
+[data-hortli],.hl,button,.chunky,.lsw-btn,.burger,.mnav a{-webkit-tap-highlight-color:transparent}
+[data-hortli]:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
 .hl .h-point{transform-origin:120px 146px;animation:hpoint 1.6s ease-in-out infinite}
 .hl .h-zzz{animation:hzzz 2.4s ease-in-out infinite}
 .hl .h-q{transform-origin:164px 30px;animation:hq 2.2s ease-in-out infinite}

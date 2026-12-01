@@ -190,7 +190,8 @@ main{{max-width:760px;margin:0 auto;padding:20px 22px 80px}}
 .top>a:hover{{color:#A78BFA}}
 h1{{font-weight:900;font-size:clamp(1.55em,7.5vw,2.2em);line-height:1.1;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;margin:.2em 0 .5em}} h2{{font-weight:900;color:#A78BFA;margin-top:1.8em;scroll-margin-top:76px}}
 h3{{font-weight:900;margin-top:1.4em;scroll-margin-top:76px}}
-a{{color:#22D3EE;overflow-wrap:anywhere}} b,strong{{font-weight:700}}
+a{{color:#A78BFA;overflow-wrap:anywhere;font-weight:700;text-decoration:underline;text-decoration-color:rgba(167,139,250,.4);text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}}
+a:hover{{color:#DDD6FE;text-decoration-color:#A78BFA}} nav.toc a{{text-decoration-style:dotted}} b,strong{{font-weight:700}}
 .tbl{{overflow-x:auto}} table{{border-collapse:collapse;width:100%}} td,th{{border:1px solid #363A6B;padding:8px;text-align:left;vertical-align:top}}
 th{{background:#1A1B33}} li{{margin:.25em 0}}
 nav.toc{{background:#1A1B33;border-radius:12px;padding:12px 18px;margin:1.5em 0}} nav.toc ol{{margin:.3em 0;padding-left:1.4em}}

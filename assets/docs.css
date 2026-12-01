@@ -318,3 +318,7 @@ a.pile,a.lvl{text-decoration:none;transition:filter .15s,transform .15s}
 a.pile:hover,a.lvl:hover{filter:brightness(1.25);transform:translateY(-1px)}
 .prose table a:not(.pile):not(.lvl){font-weight:900}
 .prose .quick a{color:var(--text);text-decoration:none;font-weight:800}
+
+/* Punkte: grössere Tippfläche auf dem Handy, ohne die Optik zu ändern */
+.mk::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.legend li,.mk,.shot .phone{-webkit-tap-highlight-color:transparent}
