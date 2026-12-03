@@ -38,7 +38,7 @@ Put your phone on a tripod, a stack of books or over the edge of the table and j
 
 SortUp reads the **set code**. The language doesn’t matter: `LOB-DE001`, `LOB-EN001` and `LOB-G001` all hit the same entry. Old codes without a language code such as `LOB001` work too.
 
-### Pokémon (beta)
+### Pokémon
 
 For Pokémon, SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or `SV2a 201/165` on Japanese cards. On older cards without a readable set code, the app recognises the card by name, HP and attack. For that, the **whole card must be inside the frame**.
 

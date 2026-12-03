@@ -58,7 +58,7 @@ Alcuni codici del set esistono in più rarità con prezzi molto diversi, ad esem
 - c:.sheet .skip | **Continua senza scegliere:** conta la più economica. Puoi correggere più tardi nella sessione.
 :::
 
-Per i **Pokémon**, continuare senza scegliere non conta più in silenzio la più economica: la carta viene segnata **da verificare** così puoi guardarla nella sessione. Altro in [Scansione](../scanner/#pokemon-beta).
+Per i **Pokémon**, continuare senza scegliere non conta più in silenzio la più economica: la carta viene segnata **da verificare** così puoi guardarla nella sessione. Altro in [Scansione](../scanner/#pokemon).
 
 Senza rarity tap conta sempre la rarità **più economica**. Così le carte rare non finiscono mai per errore in [[g]]. Se vuoi essere più veloce e preferisci controllare le carte rare alla fine, disattiva **Chiedi la rarità** e correggi nella sessione: tocca la voce, scegli la rarità vera.
 

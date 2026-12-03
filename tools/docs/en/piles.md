@@ -58,7 +58,7 @@ Some set codes exist in several rarities with very different prices, for example
 - c:.sheet .skip | **Continue without choosing:** then the cheapest counts. You can correct it later in the session.
 :::
 
-For **Pokémon**, continuing without a choice no longer quietly counts the cheapest: the card is marked **check** so you can look at it in the session. More under [Scanning](../scanner/#pokemon-beta).
+For **Pokémon**, continuing without a choice no longer quietly counts the cheapest: the card is marked **check** so you can look at it in the session. More under [Scanning](../scanner/#pokemon).
 
 Without rarity tap, the **cheapest** rarity always counts. That way rare cards never end up on [[g]] by mistake. If you want to be faster and prefer checking the rare cards at the end, switch **Ask for rarity** off and correct in the session: tap the entry, choose the real rarity.
 

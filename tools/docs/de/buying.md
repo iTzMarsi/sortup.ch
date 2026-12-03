@@ -4,28 +4,32 @@ nav: Ankaufs-Modus
 icon: ankauf
 mood: wow
 mood2: happy
-card: Für Händler: Sammlung scannen, Angebot steht. Quoten pro Stapel, Export.
-desc: Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.
-lead: Jemand steht mit einer Kiste am Tresen? Scann die Sammlung durch, und SortUp rechnet dir aus, was du dafür bieten kannst. Fair, nachvollziehbar und in Minuten statt Stunden.
+card: Für Händler: Sammlung scannen, Betrag steht. Quoten pro Stapel, Vorlagen, Export.
+desc: Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Vorschlag aus Prozent des Einzelwerts für Einzeln und Lot plus Pauschale pro Bulk-Karte, Standardwerte, Vorlagen und Export.
+lead: Jemand steht mit einer Kiste am Tresen? Scann die Sammlung durch, und SortUp schlägt dir einen Betrag vor. Nachvollziehbar und in Minuten statt Stunden.
 moods: happy, excited, thinking
 ---
 
+**Auf einen Blick**
+
+- [[biz]] Eigene Sitzungsart: Du scannst wie immer, SortUp rechnet einen Betrag mit.
+- SortUp schlägt nur einen Betrag vor. Das Angebot machst du selbst.
+- Quoten pro Sitzung anpassbar, Standardwerte in den Einstellungen, als Vorlage speicherbar.
+
 ## So funktioniert's
 
-[[biz]] Der Ankaufs-Modus ist eine eigene Art von Sitzung. Du scannst wie immer, nur rechnet SortUp zusätzlich ein **Angebot**:
+Der vorgeschlagene Betrag setzt sich aus drei Teilen zusammen, die zusammengezählt werden:
 
-**Angebot** = x % vom Einzelwert der [[g]] Karten + y % vom Einzelwert der [[y]] Karten + Pauschale pro [[r]] Karte
-
-| Stapel | Standard | Warum |
+| Stapel | Standard | Rechnung |
 |---|---|---|
-| [[g]] | 40 % vom Einzelwert | Du musst einzeln listen, verkaufen, versenden |
-| [[y]] | 25 % vom Einzelwert | Lose verkaufen dauert länger |
-| [[r]] | CHF 0.01 pro Karte | Bulk ist Masse, kaum Marge |
+| [[g]] | {{buy_single_pct}} % | vom Einzelwert dieser Karten |
+| [[y]] | {{buy_lot_pct}} % | vom Einzelwert dieser Karten |
+| [[r]] | CHF {{buy_bulk_chf}} | pauschal pro Karte, zusätzlich zu den Prozenten oben |
 
-:::screen offer "Ankaufsangebot für eine Sammlung"
+:::screen offer "Vorgeschlagener Ankaufsbetrag für eine Sammlung"
 - .biz | Ankauf gibt es mit **Business**.
 - .offer-row | Pro Stapel: Anzahl, Einzelwert und dein Prozentsatz.
-- c:.offer | **Dein Angebot**, dazu Anzahl Karten und gesamter Marktwert.
+- c:.offer | **Vorgeschlagener Betrag**, dazu Anzahl Karten und Marktwert.
 - .btns2 | Als **CSV** exportieren oder die Zusammenfassung **teilen**.
 :::
 
@@ -33,13 +37,12 @@ moods: happy, excited, thinking
 
 1. Auf der Startseite **Neuer Ankauf** oder eine neue Sitzung mit Art **Ankauf**.
 2. Name, zum Beispiel «Sammlung Huber».
-3. Scannen. Das Angebot wächst live mit.
-4. Am Schluss das Angebot zeigen oder teilen.
+3. Scannen. Der Betrag wächst live mit.
 
-Die Quoten kannst du **pro Sitzung** anpassen, zum Beispiel wenn eine Sammlung besonders gut erhalten ist. Deine Standardwerte für neue Ankäufe legst du unter **Einstellungen › Ankaufs-Modus** fest.
+**Quoten anpassen:** pro Sitzung, etwa für eine besonders gut erhaltene Sammlung. Standardwerte für neue Ankäufe legst du unter **Einstellungen › Ankaufs-Modus** fest. Arbeitest du mit verschiedenen Quoten, etwa für Stammkunden, speichere eine Sitzung mit **Als Vorlage speichern**. Die Vorlage merkt sich die Quoten.
 
 :::say tip "Transparenz zahlt sich aus"
-Zeig dem Verkäufer die Zusammenfassung: so viele Karten, so viel Marktwert, so viel Angebot. Wer sieht, wie gerechnet wird, nimmt ein faires Angebot lieber an.
+Zeig dem Verkäufer die Zusammenfassung: so viele Karten, so viel Marktwert. Wer sieht, wie gerechnet wird, nimmt ein faires Angebot lieber an.
 :::
 
 ## Vor dem Kauf prüfen
@@ -48,6 +51,4 @@ Zeig dem Verkäufer die Zusammenfassung: so viele Karten, so viel Marktwert, so 
 - **Preis fehlt** heisst nicht wertlos. Japanische oder seltene Drucke kurz auf Cardmarket nachschlagen.
 - Den **Zustand** sieht die App nicht. Bespielte Karten bringen weniger.
 
-:::say info
-SortUp ist ein Hilfsmittel für deine Einschätzung. Das Angebot machst am Ende du. Preise sind Richtwerte ohne Gewähr.
-:::
+Preise sind Richtwerte ohne Gewähr.

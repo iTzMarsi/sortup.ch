@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankaufs-Modus – Anleitung – SortUp</title>
-<meta name="description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.">
+<meta name="description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Vorschlag aus Prozent des Einzelwerts für Einzeln und Lot plus Pauschale pro Bulk-Karte, Standardwerte, Vorlagen und Export.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0F1020">
 <meta name="color-scheme" content="dark">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SortUp">
 <meta property="og:title" content="Ankaufs-Modus – SortUp">
-<meta property="og:description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.">
+<meta property="og:description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Vorschlag aus Prozent des Einzelwerts für Einzeln und Lot plus Pauschale pro Bulk-Karte, Standardwerte, Vorlagen und Export.">
 <meta property="og:url" content="https://sortup.ch/docs/buying/">
 <meta property="og:locale" content="de_CH">
 <meta property="og:locale:alternate" content="en_GB">
@@ -29,7 +29,7 @@
 <meta property="og:image:alt" content="SortUp: Hortli, der kleine Hort-Drache, neben dem Scanner mit dem Ergebnis «Einzeln»">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ankaufs-Modus – SortUp">
-<meta name="twitter:description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.">
+<meta name="twitter:description" content="Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Vorschlag aus Prozent des Einzelwerts für Einzeln und Lot plus Pauschale pro Bulk-Karte, Standardwerte, Vorlagen und Export.">
 <meta name="twitter:image" content="https://sortup.ch/og-image.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -37,7 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Ankaufs-Modus","item":"https://sortup.ch/docs/buying/"}]},{"@type":"TechArticle","headline":"Ankaufs-Modus","description":"Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Angebot aus Prozent des Einzelwerts für grüne und gelbe Karten plus Bulk-Pauschale, Standardwerte, Export und Teilen.","inLanguage":"de-CH","url":"https://sortup.ch/docs/buying/","dateModified":"2026-12-01","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Ankaufs-Modus","item":"https://sortup.ch/docs/buying/"}]},{"@type":"TechArticle","headline":"Ankaufs-Modus","description":"Der Ankaufs-Modus von SortUp Business: Sammlungen in Minuten bewerten, Vorschlag aus Prozent des Einzelwerts für Einzeln und Lot plus Pauschale pro Bulk-Karte, Standardwerte, Vorlagen und Export.","inLanguage":"de-CH","url":"https://sortup.ch/docs/buying/","dateModified":"2026-12-03","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -61,56 +61,60 @@
   <div class="help"><span data-hortli="wink" data-nocard></span><span>Nicht fündig geworden? Schreib uns an <a href="mailto:support@sortup.ch">support@sortup.ch</a>.</span></div>
 </nav>
 <main id="main"><article>
-<div class="crumbs"><a href="/">SortUp</a> › <a href="/docs/">Anleitung</a> › <span>Ankaufs-Modus</span></div><div class="ahead"><span data-hortli="wow" data-nocard></span><div><span class="kick"><i class="su" data-su="ankauf"></i>Kapitel 06</span><h1>Ankaufs-Modus</h1></div></div><p class="lead">Jemand steht mit einer Kiste am Tresen? Scann die Sammlung durch, und SortUp rechnet dir aus, was du dafür bieten kannst. Fair, nachvollziehbar und in Minuten statt Stunden.</p><div class="prose"><h2 id="so-funktioniert-s"><a class="anc" href="#so-funktioniert-s" aria-hidden="true">#</a>So funktioniert's</h2>
-<p><a class="lvl biz" href="/docs/plans/#die-stufen-im-vergleich">BUSINESS</a> Der Ankaufs-Modus ist eine eigene Art von <a class="xref" href="/docs/sessions/">Sitzung</a>. Du scannst wie immer, nur rechnet SortUp zusätzlich ein <strong>Angebot</strong>:</p>
-<p><strong>Angebot</strong> = x % vom Einzelwert der <a class="pile g" href="/docs/piles/#die-drei-stapel">Einzeln</a> Karten + y % vom Einzelwert der <a class="pile y" href="/docs/piles/#die-drei-stapel">Lot</a> Karten + Pauschale pro <a class="pile r" href="/docs/piles/#die-drei-stapel">Bulk</a> Karte</p>
+<div class="crumbs"><a href="/">SortUp</a> › <a href="/docs/">Anleitung</a> › <span>Ankaufs-Modus</span></div><div class="ahead"><span data-hortli="wow" data-nocard></span><div><span class="kick"><i class="su" data-su="ankauf"></i>Kapitel 06</span><h1>Ankaufs-Modus</h1></div></div><p class="lead">Jemand steht mit einer Kiste am Tresen? Scann die Sammlung durch, und SortUp schlägt dir einen Betrag vor. Nachvollziehbar und in Minuten statt Stunden.</p><div class="prose"><p><strong>Auf einen Blick</strong></p>
+<ul>
+<li><a class="lvl biz" href="/docs/plans/#die-stufen-im-vergleich">BUSINESS</a> Eigene Sitzungsart: Du scannst wie immer, SortUp rechnet einen Betrag mit.</li>
+<li>SortUp schlägt nur einen Betrag vor. Das Angebot machst du selbst.</li>
+<li>Quoten pro <a class="xref" href="/docs/sessions/">Sitzung</a> anpassbar, Standardwerte in den Einstellungen, als Vorlage speicherbar.</li>
+</ul>
+<h2 id="so-funktioniert-s"><a class="anc" href="#so-funktioniert-s" aria-hidden="true">#</a>So funktioniert's</h2>
+<p>Der vorgeschlagene Betrag setzt sich aus drei Teilen zusammen, die zusammengezählt werden:</p>
 <div class="tbl"><table>
 <thead>
 <tr>
 <th>Stapel</th>
 <th>Standard</th>
-<th>Warum</th>
+<th>Rechnung</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a class="pile g" href="/docs/piles/#die-drei-stapel">Einzeln</a></td>
-<td>40 % vom Einzelwert</td>
-<td>Du musst einzeln listen, verkaufen, versenden</td>
+<td>40 %</td>
+<td>vom Einzelwert dieser Karten</td>
 </tr>
 <tr>
 <td><a class="pile y" href="/docs/piles/#die-drei-stapel">Lot</a></td>
-<td>25 % vom Einzelwert</td>
-<td>Lose verkaufen dauert länger</td>
+<td>25 %</td>
+<td>vom Einzelwert dieser Karten</td>
 </tr>
 <tr>
 <td><a class="pile r" href="/docs/piles/#die-drei-stapel">Bulk</a></td>
-<td>CHF 0.01 pro Karte</td>
-<td>Bulk ist Masse, kaum Marge</td>
+<td>CHF 0.01</td>
+<td>pauschal pro Karte, zusätzlich zu den Prozenten oben</td>
 </tr>
 </tbody>
 </table></div>
-<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup der App-Ansicht"><div class="island"></div><div class="screen" data-screen="offer"></div></div></div><ol class="legend"><li data-target=".biz" data-at="r"><span>Ankauf gibt es mit <strong>Business</strong>.</span></li><li data-target=".offer-row" data-at="r"><span>Pro Stapel: Anzahl, Einzelwert und dein Prozentsatz.</span></li><li data-target=".offer" data-at="c"><span><strong>Dein Angebot</strong>, dazu Anzahl Karten und gesamter Marktwert.</span></li><li data-target=".btns2" data-at="r"><span>Als <strong>CSV</strong> exportieren oder die Zusammenfassung <strong>teilen</strong>.</span></li></ol><figcaption>Ankaufsangebot für eine Sammlung</figcaption></figure>
+<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup der App-Ansicht"><div class="island"></div><div class="screen" data-screen="offer"></div></div></div><ol class="legend"><li data-target=".biz" data-at="r"><span>Ankauf gibt es mit <strong>Business</strong>.</span></li><li data-target=".offer-row" data-at="r"><span>Pro Stapel: Anzahl, Einzelwert und dein Prozentsatz.</span></li><li data-target=".offer" data-at="c"><span><strong>Vorgeschlagener Betrag</strong>, dazu Anzahl Karten und Marktwert.</span></li><li data-target=".btns2" data-at="r"><span>Als <strong>CSV</strong> exportieren oder die Zusammenfassung <strong>teilen</strong>.</span></li></ol><figcaption>Vorgeschlagener Ankaufsbetrag für eine Sammlung</figcaption></figure>
 <h2 id="ankauf-starten"><a class="anc" href="#ankauf-starten" aria-hidden="true">#</a>Ankauf starten</h2>
 <ol>
 <li>Auf der Startseite <strong>Neuer Ankauf</strong> oder eine neue Sitzung mit Art <strong>Ankauf</strong>.</li>
 <li>Name, zum Beispiel «Sammlung Huber».</li>
-<li>Scannen. Das Angebot wächst live mit.</li>
-<li>Am Schluss das Angebot zeigen oder teilen.</li>
+<li>Scannen. Der Betrag wächst live mit.</li>
 </ol>
-<p>Die Quoten kannst du <strong>pro Sitzung</strong> anpassen, zum Beispiel wenn eine Sammlung besonders gut erhalten ist. Deine Standardwerte für neue Ankäufe legst du unter <strong><a class="xref" href="/docs/data/#alle-einstellungen-im-ueberblick">Einstellungen</a> › Ankaufs-Modus</strong> fest.</p>
-<aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Transparenz zahlt sich aus</b><p>Zeig dem Verkäufer die Zusammenfassung: so viele Karten, so viel Marktwert, so viel Angebot. Wer sieht, wie gerechnet wird, nimmt ein faires Angebot lieber an.</p></div></aside>
+<p><strong>Quoten anpassen:</strong> pro Sitzung, etwa für eine besonders gut erhaltene Sammlung. Standardwerte für neue Ankäufe legst du unter <strong><a class="xref" href="/docs/data/#alle-einstellungen-im-ueberblick">Einstellungen</a> › Ankaufs-Modus</strong> fest. Arbeitest du mit verschiedenen Quoten, etwa für Stammkunden, speichere eine Sitzung mit <strong>Als Vorlage speichern</strong>. Die Vorlage merkt sich die Quoten.</p>
+<aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Transparenz zahlt sich aus</b><p>Zeig dem Verkäufer die Zusammenfassung: so viele Karten, so viel Marktwert. Wer sieht, wie gerechnet wird, nimmt ein faires Angebot lieber an.</p></div></aside>
 <h2 id="vor-dem-kauf-pruefen"><a class="anc" href="#vor-dem-kauf-pruefen" aria-hidden="true">#</a>Vor dem Kauf prüfen</h2>
 <ul>
 <li>Karten mit <strong><a class="xref" href="/docs/piles/#genau-hinschauen">GENAU HINSCHAUEN</a></strong> und <strong>Varianten</strong> von Hand anschauen. Hier versteckt sich oft der Wert.</li>
 <li><strong>Preis fehlt</strong> heisst nicht wertlos. Japanische oder seltene Drucke kurz auf <a class="xref" href="/docs/piles/#woher-die-preise-kommen">Cardmarket</a> nachschlagen.</li>
 <li>Den <strong>Zustand</strong> sieht die App nicht. Bespielte Karten bringen weniger.</li>
 </ul>
-<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Gut zu wissen</b><p>SortUp ist ein Hilfsmittel für deine Einschätzung. Das Angebot machst am Ende du. Preise sind Richtwerte ohne Gewähr.</p></div></aside></div><nav class="pager" aria-label="Kapitel blättern"><a href="/docs/packs/"><small>← Zurück</small><b>Pack-Opening</b></a><a class="next" href="/docs/game/"><small>Weiter →</small><b>Hortli &amp; Spielmodus</b></a></nav>
+<p>Preise sind Richtwerte ohne Gewähr.</p></div><nav class="pager" aria-label="Kapitel blättern"><a href="/docs/packs/"><small>← Zurück</small><b>Pack-Opening</b></a><a class="next" href="/docs/game/"><small>Weiter →</small><b>Hortli &amp; Spielmodus</b></a></nav>
 </article></main>
 <aside class="toc" aria-label="Auf dieser Seite"><h6>Auf dieser Seite</h6><ol><li><a href="#so-funktioniert-s" data-mood="happy">So funktioniert's</a></li><li><a href="#ankauf-starten" data-mood="excited">Ankauf starten</a></li><li><a href="#vor-dem-kauf-pruefen" data-mood="thinking">Vor dem Kauf prüfen</a></li></ol><div class="mini"><span data-hortli="happy" data-nocard class="poke-me"></span></div></aside>
 </div>
-<footer class="dfoot"><div class="in"><a href="/">SortUp</a><a href="/docs/">Anleitung</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/agb.html">AGB</a><a href="mailto:support@sortup.ch">support@sortup.ch</a><span class="disc">SortUp ist ein unabhängiges Werkzeug. Yu-Gi-Oh! ist eine Marke von Konami, Pokémon von Nintendo, Creatures und GAME FREAK; keine Verbindung zu diesen Unternehmen. Bildschirme in dieser Anleitung sind Mockups mit erfundenen Kartennamen. Preisangaben ohne Gewähr.</span></div></footer>
+<footer class="dfoot"><div class="in"><a href="/">SortUp</a><a href="/docs/">Anleitung</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/agb.html">AGB</a><a href="mailto:support@sortup.ch">support@sortup.ch</a><span class="disc">SortUp ist ein unabhängiges Werkzeug. Yu-Gi-Oh! ist eine Marke von Konami, Pokémon ist eine Marke von Nintendo, Creatures, GAME FREAK und The Pokémon Company; keine Verbindung zu diesen Unternehmen. Bildschirme in dieser Anleitung sind Mockups mit erfundenen Kartennamen. Preisangaben ohne Gewähr.</span></div></footer>
 <script>window.DOCS_UI = {"pokes": ["Hoi! Ich bin Hortli.", "Drachen sortieren ihren Hort nach Wert. Ich auch.", "Noch eine Kiste? Ich bin bereit!", "Psst: Taste / startet die Suche.", "Grün heisst: ab in den Binder!", "Ich hüte Karten-Horte, keine Daten."], "nohit": "Dazu finde ich nichts. Versuch ein anderes Wort, z. B. «Rarität» oder «Export».", "point": "Punkt"};</script>
 <script src="/assets/kit.js"></script>
 <script src="/assets/docs.js"></script>

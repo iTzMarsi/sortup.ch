@@ -38,7 +38,7 @@ Pose ton téléphone sur un trépied, une pile de livres ou au bord de la table 
 
 SortUp lit le **code de set**. La langue ne compte pas : `LOB-DE001`, `LOB-EN001` et `LOB-FR001` mènent à la même entrée. Les anciens codes sans indication de langue comme `LOB001` fonctionnent aussi.
 
-### Pokémon (bêta)
+### Pokémon
 
 Pour Pokémon, SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV2a 201/165` sur les cartes japonaises. Sur les cartes plus anciennes sans code de set lisible, l’app reconnaît la carte grâce au nom, aux PV et à l’attaque. Pour cela, **toute la carte doit être dans le cadre**.
 

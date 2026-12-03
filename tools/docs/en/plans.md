@@ -52,7 +52,6 @@ Payment runs through your **Apple account** or **Google account**. Subscriptions
 You may get a **promo code** from us or at a fair. It starts your subscription with a free period, for example one week. After that it continues as a paid subscription unless you cancel before.
 
 - **In the app:** **Profile › Redeem code**, then confirm the code in Apple’s or Google’s window.
-- **Via QR code:** the code leads to [sortup.ch/redeem](/redeem/?lang=en). There you copy it with one tap and jump straight to redeeming.
 
 ## Restore purchases
 

@@ -4,11 +4,17 @@ nav: Hortli & Spielmodus
 icon: pokal
 mood: happy
 mood2: excited
-card: XP, Level, Ränge, Wochenziel, Flamme und 17 Abzeichen. Oder schlicht im Tool-Modus.
-desc: Der Spielmodus von SortUp: XP pro Karte, Combos, Level und Sammler-Ränge, Wochenziel mit Streak und Streak-Schutz, alle 17 Abzeichen – und der Tool-Modus ohne Maskottchen.
+card: XP, Level, Ränge, Wochenziel, Flamme und {{badges}} Abzeichen. Oder schlicht im Tool-Modus.
+desc: Der Spielmodus von SortUp: XP pro Karte, Combos, Level und Sammler-Ränge, Wochenziel mit Streak und Streak-Schutz, alle {{badges}} Abzeichen und der Tool-Modus ohne Maskottchen.
 lead: Sortieren kann sich wie Leveln anfühlen. Jede Karte gibt XP, Combos belohnen Tempo, und dein Wochenziel hält die Flamme am Brennen. Und wenn dir das zu bunt ist: ein Schalter, und ich bin weg.
 moods: happy, excited, wow, happy, sleepy, idle
 ---
+
+**Auf einen Blick**
+
+- Jede Karte gibt XP, je wertvoller, desto mehr.
+- Schaffst du dein Wochenziel, wächst deine Flamme. Verpasst du eine Woche, springt ein Streak-Schutz ein.
+- Kein Interesse? Im **Tool-Modus** ist alles Verspielte weg.
 
 ## Dein Hort auf der Startseite
 
@@ -27,17 +33,17 @@ Jede gescannte Karte bringt Erfahrungspunkte:
 
 | Was | XP |
 |---|---|
-| Karte [[r]] | 1 |
-| Karte [[y]] | 3 |
-| Karte [[g]] | 10 |
-| Karte ab CHF 10 Wert | +15 Bonus |
-| Combo ab der 10. Karte | +2 pro Karte |
+| Karte [[r]] | {{xp_bulk}} |
+| Karte [[y]] | {{xp_lot}} |
+| Karte [[g]] | {{xp_single}} |
+| Karte ab CHF {{xp_bonus_chf}} Wert | +{{xp_bonus}} Bonus |
+| Combo ab der {{combo_from}}. Karte | +{{xp_combo}} pro Karte |
 
-Eine **Combo** entsteht, wenn du Karten im Takt scannst, mit höchstens 10 Sekunden Abstand. Die Anzeige «Combo ×3» im Scanner zeigt, wie lange du schon dranbleibst.
+Eine **Combo** entsteht, wenn du ohne Pause scannst, also höchstens {{combo_gap_s}} Sekunden zwischen zwei Karten. Die Anzeige «Combo ×3» im Scanner zählt mit.
 
 ## Level und Ränge
 
-Mit XP steigst du im Level. Jedes Level braucht etwas mehr XP als das vorherige. Ab bestimmten Levels bekommst du einen neuen Sammler-Rang:
+Mit XP steigst du im Level und bekommst neue Sammler-Ränge:
 
 | Ab Level | Rang |
 |---|---|
@@ -51,9 +57,7 @@ Mit XP steigst du im Level. Jedes Level braucht etwas mehr XP als das vorherige.
 
 ## Wochenziel, Flamme und Streak-Schutz
 
-Eine Woche (Montag bis Sonntag) zählt, wenn du dein **Wochenziel** erreichst. Jede geschaffte Woche in Folge lässt deine **Flamme** wachsen. Wann in der Woche du scannst, ist egal.
-
-Verpasst du mal eine Woche, springt ein **Streak-Schutz** ein und rettet die Flamme. Du kannst bis zu **2** davon haben, und alle 4 Streak-Wochen gibt's einen neuen.
+Erreichst du dein **Wochenziel** (Montag bis Sonntag), wächst deine **Flamme** um eine Woche. Verpasst du eine Woche, rettet sie ein **Streak-Schutz**. Du kannst bis zu **2** davon haben, alle 4 Wochen in Folge gibt es einen neuen.
 
 :::screen badges "Profil: Rang, Flamme und Abzeichen"
 - .rank | **Rang und Level** mit XP bis zum nächsten Level.
@@ -62,7 +66,7 @@ Verpasst du mal eine Woche, springt ein **Streak-Schutz** ein und rettet die Fla
 - .badge.lock | Noch gesperrt. Bei vielen siehst du den Fortschritt.
 :::
 
-## Alle 17 Abzeichen
+## Alle {{badges}} Abzeichen
 
 | Abzeichen | Rarität | So bekommst du es |
 |---|---|---|
@@ -90,6 +94,4 @@ Die Nachteule ist mein Lieblingsabzeichen. Aber schlaf trotzdem genug, die Karte
 
 ## Tool-Modus
 
-Lieber schlicht? Im **Tool-Modus** fallen Maskottchen, XP, Streaks und Effekte weg. Alle Funktionen bleiben gleich, und XP und Streak zählen im Hintergrund weiter. Du kannst jederzeit zurückwechseln.
-
-Umschalten kannst du unter **Profil › Darstellung** oder in den **Einstellungen**. Beim ersten Start fragt dich die App auch direkt.
+Im **Tool-Modus** fallen Maskottchen, XP, Streaks und Effekte weg, alle Funktionen bleiben. Umschalten kannst du jederzeit unter **Einstellungen › Darstellung**, und schon beim ersten Start.
