@@ -24,7 +24,7 @@
     "nohit": "I can’t find anything for that. Try another word, e.g. «rarity» or «export».",
     "helpbox": "Didn’t find it? Write to us at <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
     "imprint": "Legal notice", "privacy": "Privacy", "terms": "Terms",
-    "disclaimer": "SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon of Nintendo, Creatures and GAME FREAK; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.",
+    "disclaimer": "SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon is a trademark of Nintendo, Creatures, GAME FREAK and The Pokémon Company; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.",
     "lost_t": "No card here.", "lost_p": "This page doesn’t exist (any more). Hortli searched everywhere, even under the bulk pile."
   },
   "fr": {
@@ -38,7 +38,7 @@
     "nohit": "Je ne trouve rien. Essaie un autre mot, p. ex. « rareté » ou « export ».",
     "helpbox": "Pas trouvé ? Écris-nous à <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
     "imprint": "Mentions légales", "privacy": "Confidentialité", "terms": "CG",
-    "disclaimer": "SortUp est un outil indépendant. Yu-Gi-Oh! est une marque de Konami, Pokémon de Nintendo, Creatures et GAME FREAK ; aucun lien avec ces entreprises. Les écrans de ce guide sont des maquettes avec des noms de cartes inventés. Prix sans garantie.",
+    "disclaimer": "SortUp est un outil indépendant. Yu-Gi-Oh! est une marque de Konami, Pokémon est une marque de Nintendo, Creatures, GAME FREAK et The Pokémon Company ; aucun lien avec ces entreprises. Les écrans de ce guide sont des maquettes avec des noms de cartes inventés. Prix sans garantie.",
     "lost_t": "Pas de carte ici.", "lost_p": "Cette page n’existe pas (ou plus). Hortli a cherché partout, même sous la pile Bulk."
   },
   "it": {
@@ -52,7 +52,7 @@
     "nohit": "Non trovo niente. Prova un’altra parola, ad es. «rarità» o «export».",
     "helpbox": "Non hai trovato? Scrivici a <a href=\"mailto:support@sortup.ch\">support@sortup.ch</a>.",
     "imprint": "Note legali", "privacy": "Privacy", "terms": "CG",
-    "disclaimer": "SortUp è uno strumento indipendente. Yu-Gi-Oh! è un marchio di Konami, Pokémon di Nintendo, Creatures e GAME FREAK; nessun legame con queste aziende. Le schermate di questa guida sono mockup con nomi di carte inventati. Prezzi senza garanzia.",
+    "disclaimer": "SortUp è uno strumento indipendente. Yu-Gi-Oh! è un marchio di Konami, Pokémon è un marchio di Nintendo, Creatures, GAME FREAK e The Pokémon Company; nessun legame con queste aziende. Le schermate di questa guida sono mockup con nomi di carte inventati. Prezzi senza garanzia.",
     "lost_t": "Qui non c’è nessuna carta.", "lost_p": "Questa pagina non esiste (più). Hortli ha cercato ovunque, perfino sotto la pila Bulk."
   }
 }

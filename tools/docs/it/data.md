@@ -5,61 +5,65 @@ icon: truhe
 mood: idle
 mood2: happy
 card: Cosa resta sul tuo telefono, backup, cambio di telefono, lingua e tutte le impostazioni.
-desc: Privacy e impostazioni in SortUp: nessun account, fotocamera solo sul dispositivo, backup come file per cambiare telefono, scelta della lingua e panoramica di tutte le impostazioni.
-lead: Un drago non cede mai il suo tesoro. Nemmeno i tuoi dati. Ecco cosa salva SortUp, come fare il backup delle sessioni e tutto ciò che puoi impostare.
+desc: Privacy e impostazioni in SortUp: nessun account, fotocamera solo sul dispositivo, backup del telefono e backup come file per cambiare telefono, lingua e tutte le impostazioni in breve.
+lead: Un drago non cede il suo tesoro. Nemmeno i tuoi dati. Qui trovi cosa salva SortUp, come fare il backup delle sessioni e tutto quello che puoi impostare.
 ---
+
+**In breve**
+
+- Nessun account, nessun tracciamento. La tua collezione resta sul tuo telefono.
+- Per tutti, le sessioni fanno parte del normale backup del telefono. Il backup come file è incluso da [[pro]].
+- Il ripristino funziona per tutti, anche gratis.
 
 ## Cosa resta sul tuo telefono
 
-- **Nessun account, nessun tracciamento.** Non serve registrarsi. Sessioni, progressi e impostazioni restano solo sul tuo dispositivo.
+- **Nessun account.** Sessioni, progressi e impostazioni stanno solo sul tuo dispositivo.
 - **La fotocamera resta sul dispositivo.** Il riconoscimento del testo funziona offline. Nessuna immagine viene salvata o inviata.
-- **Cosa scarica SortUp da internet:** dati delle carte, prezzi e cambi. Non viene inviato nulla su di te o sulla tua collezione.
-- **L’eccezione:** se invii una valutazione tramite **Invia feedback**, il tuo messaggio ci arriva via e-mail, insieme a versione dell’app, sistema (iOS/Android) e piano, ma senza nome, account o identificativo del dispositivo. Solo se tocchi «Invia».
+- **Da internet** SortUp carica solo dati delle carte, prezzi e tassi di cambio. Niente su di te o sulla tua collezione viene inviato.
+- **Il feedback** ci arriva solo se tocchi tu «Invia»: il tuo messaggio con versione dell’app, sistema e piano, senza nome, account o ID del dispositivo.
 
 Tutti i dettagli sono nell’[informativa sulla privacy](/it/datenschutz.html).
 
 ## Backup e cambio di telefono
 
-Le tue sessioni sono solo su questo dispositivo. Due modi le proteggono:
+1. **Automatico, per tutti:** sessioni e impostazioni fanno parte del normale backup del tuo telefono. L’app ricarica semplicemente i dati delle carte.
+2. **Come file:** [[pro]] In **Impostazioni › Backup › Crea backup** salvi tutte le sessioni e i modelli in un file. Mettilo nei tuoi file o nel cloud.
 
-1. **Automaticamente:** sessioni e impostazioni fanno parte del normale backup del telefono. La grande banca dati delle carte è esclusa, l’app la scarica semplicemente di nuovo.
-2. **Come file:** [[pro]] In **Impostazioni › Backup › Crea backup** salvi tutte le sessioni e i modelli in un file, ad esempio `SortUp-Sicherung-2027-01-23.json`. Mettilo nei tuoi file, nel cloud o mandalo a te stesso.
-
-**Ripristinare** è possibile per tutti, anche gratis: **Impostazioni › Backup › Ripristina backup**, scegli il file, fatto.
+Il **ripristino** funziona per tutti, anche gratis: **Impostazioni › Backup › Ripristina backup**, scegli il file.
 
 :::say warn "Il ripristino sostituisce tutto"
-Un backup **sostituisce tutte le sessioni e i modelli** su questo dispositivo. Non si può annullare, quindi salva prima ciò che vuoi tenere.
+Un backup **sostituisce tutte le sessioni e i modelli** su questo dispositivo. Non si può annullare.
 :::
 
 ## Lingua
 
-SortUp esiste in **tedesco, inglese, francese e italiano**. Al primo avvio l’app usa la lingua del telefono se è tra queste, altrimenti l’inglese. Puoi cambiare in **Impostazioni › Lingua**.
+SortUp è disponibile in **tedesco, inglese, francese e italiano**. L’app parte nella lingua del tuo telefono, altrimenti in inglese. Cambi in **Impostazioni › Lingua**.
 
-Nomi delle carte, codici del set e rarità restano come stampati sulla carta. Non vengono mai tradotti.
+Nomi delle carte, codici del set e rarità non vengono mai tradotti.
 
 ## Tutte le impostazioni in breve
 
 | Area | Impostazione | Predefinito |
 |---|---|---|
-| Profilo | Nome, obiettivo settimanale | – / 100 carte |
+| Profilo | Nome, obiettivo settimanale | – / {{goal_default}} carte |
 | Aspetto | Modalità gioco o modalità strumento | Modalità gioco |
-| Giochi | Yu-Gi-Oh!, Pokémon incl. JP, Pokémon in 4K | – |
+| Giochi | Yu-Gi-Oh!, Pokémon incl. JP, scansiona Pokémon in 4K | tutto attivo |
 | Valuta | CHF, EUR, USD | CHF |
-| Soglie delle pile | Rosso sotto, verde da | CHF 0.30 / 1.00 |
-| Soglie delle pile | Chiedi la rarità da una differenza di | attivo, CHF 2.00 |
-| Soglie delle pile | «Guarda meglio» da una differenza di | CHF 10.00 |
+| Soglie delle pile | Bulk sotto, Singola da | CHF {{red_below}} / {{green_from}} |
+| Soglie delle pile | Chiedi la rarità da una differenza di | attivo, CHF {{rarity_diff}} |
+| Soglie delle pile | «Guarda meglio» da una differenza di | CHF {{warn_span}} |
 | Scansione | Avvia direttamente nello scanner | spento |
 | Scansione | Orientamento, mantieni la rotazione, ruota tutta l’app | normale |
 | Scansione | Vibrazione per pila | spento |
 | Scansione | Suono durante la scansione | spento |
 | Scansione | Scansiona l’immagine intera, area di scansione | spento / normale |
 | Scansione | Velocità: conferma rapida, riconteggio rapido | spento |
-| Modalità acquisto | Verde %, giallo %, bulk per carta | 40 % / 25 % / CHF 0.01 |
+| Modalità acquisto | Singola %, Lotto %, bulk per carta | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Dati delle carte | Aggiorna automaticamente | a ogni avvio |
 | Backup | Crea, ripristina | – |
 
 ## Aiuto e feedback
 
 - **Rivedi l’intro di Hortli:** l’introduzione è disponibile in ogni momento in **Profilo**.
-- **Invia feedback** (in **Profilo**): stelle e un breve messaggio direttamente a noi. Leggiamo tutto.
+- **Invia feedback** (in **Profilo**): stelle e un breve messaggio direttamente a noi.
 - **Info, privacy e fonti:** testi legali, fonti dei dati e licenze open source.

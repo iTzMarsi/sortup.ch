@@ -4,54 +4,53 @@ nav: Pack opening
 icon: booster
 mood: excited
 mood2: wow
-card: Was the display worth it? Profit, avg. per pack, top pulls and templates.
-desc: Evaluate pack openings with SortUp: record what you paid, scan the cards, profit or loss, average per pack, top pulls, templates for boosters, displays and tins and the pack analysis across all openings.
-lead: Boosters, displays, tins: just scan everything that comes out. I work out whether the opening was worth it and how it compares to your previous ones.
+card: Was the display worth it? Profit, Ø per pack, top pulls and templates.
+desc: Evaluate pack openings with SortUp: record the price paid, scan the cards, profit or loss, average per pack, top pulls, templates and the comparison across all openings.
+lead: Packs, displays, tins: just scan everything that comes out. I work out whether the opening paid off and how it compares with your earlier ones.
 ---
+
+**At a glance**
+
+- Create a pack opening, enter the price paid, scan everything. SortUp shows profit or loss.
+- Scan pack by pack, then the per-pack analysis is right too.
+- Values are market prices of the single cards, not a guaranteed sales revenue.
 
 ## Start an opening
 
-1. Create a **new session** and choose **Pack opening** as the kind. On the home screen you can also go straight to **Open a pack**.
-2. Under **Pack data & price**, enter:
-   - **Product / name**, for example «Rage of the Abyss booster»,
-   - **Category**, for example booster, display or tin,
+1. Create a **new session** of kind **pack opening** or tap **Open a pack** on the home screen.
+2. Under **Pack data & price** enter:
+   - **Name**, for example «Rage of the Abyss Display»,
+   - **Category**, free to choose, for example Booster, Display, Tin, Bundle or Elite Trainer Box,
    - **Number of packs** and **cards per pack**,
-   - **Total paid** in your currency.
-3. Open the pack, scan the cards. Done.
+   - **Total paid**.
+3. Open the pack, scan the cards.
 
-If you leave «Number of packs» empty, SortUp estimates it from the cards per pack. If you leave «Paid» empty, no profit is calculated.
+Without «Number of packs», SortUp estimates it from the cards per pack. Without «Paid» there is no profit.
 
 ## The analysis
 
 :::screen pack "Analysis of a pack opening"
-- .kpi | **Paid** and the current **market value** of all cards pulled.
-- .profit | **Profit or loss**, in percent and compared to your average.
-- .mini3 | **Avg. per pack**, **avg. per card** and the **median**. The median shows what a typical card is worth.
-- .bars | **History** of your openings. Gold is the best, light the current one.
+- .kpi | **Paid** and current **market value** of all cards pulled.
+- .profit | **Profit or loss**, also compared with your average.
+- .mini3 | **Ø per pack**, **Ø per card** and the value of a typical card.
+- .bars | Your earlier openings. Gold is the best, light the current one.
 - l:.pull | **Top pulls:** your three most valuable cards.
 :::
 
-SortUp also shows how many **green hits per pack** you pulled, and under **Value per pack** which pack was the best. That’s estimated from the scan order, so ideally scan pack by pack.
-
-:::say tip "How to make the per-pack estimate accurate"
-Open one pack, scan all its cards, then the next pack. That way SortUp knows which cards belong together, and the golden «best pack» is right.
-:::
+SortUp also shows the [green hits](../help/#glossary) per pack and which pack was the best. That works when you scan pack by pack.
 
 ## Templates
 
-If you often open the same product, save it with **Save as template**. The template remembers name, category, cards per pack and the usual price per pack. Next time you start with one tap. If the price changes, you can take it over with **Remember the new price in the template**.
-
-You can edit or delete templates. Deleting a template doesn’t remove any sessions.
+If you often open the same product, tap **Save as template**. The template remembers name, category, cards per pack and the usual price per pack. Next time you start with one tap. If the price changes, take it over with **Remember the new price in the template**. Deleting a template keeps its sessions.
 
 ## Pack analysis across all openings
 
-[[pro]] Under **Pack analysis** you compare all your openings:
+Under **Pack analysis** you compare your openings, grouped **by template** or **by category**:
 
-- grouped as **All openings**, **By template** or **By category**,
-- avg. per pack and avg. per opening,
-- how often you got your **money back** (openings ≥ paid),
+- Ø per pack and Ø per opening,
+- how often you got your [money back](../help/#glossary),
 - best and weakest opening.
 
 :::say info "Good to know"
-Pack values are market values of the single cards, not a guaranteed sales revenue. Fees, shipping and the time it takes to sell are not included.
+Fees, shipping and the time spent selling are not included.
 :::

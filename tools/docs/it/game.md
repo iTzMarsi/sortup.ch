@@ -4,10 +4,16 @@ nav: Hortli e modalità gioco
 icon: pokal
 mood: happy
 mood2: excited
-card: XP, livelli, gradi, obiettivo settimanale, fiamma e 17 distintivi. Oppure semplice, in modalità strumento.
-desc: La modalità gioco di SortUp: XP per carta, combo, livelli e gradi da collezionista, obiettivo settimanale con serie e scudo della serie, tutti i 17 distintivi – e la modalità strumento senza mascotte.
+card: XP, livelli, gradi, obiettivo settimanale, fiamma e {{badges}} distintivi. Oppure semplice, in modalità strumento.
+desc: La modalità gioco di SortUp: XP per carta, combo, livelli e gradi da collezionista, obiettivo settimanale con serie e scudo della serie, tutti i {{badges}} distintivi e la modalità strumento senza mascotte.
 lead: Smistare può sembrare salire di livello. Ogni carta dà XP, le combo premiano la velocità e il tuo obiettivo settimanale tiene accesa la fiamma. E se è troppo colorato per te: un interruttore e sparisco.
 ---
+
+**In breve**
+
+- Ogni carta dà XP, più vale, più ne ricevi.
+- Raggiungi l’obiettivo settimanale e la tua fiamma cresce. Se salti una settimana, interviene uno scudo della serie.
+- Non fa per te? La **modalità strumento** toglie tutta la parte ludica.
 
 ## Il tuo tesoro nella pagina iniziale
 
@@ -26,17 +32,17 @@ Ogni carta scansionata porta punti esperienza:
 
 | Cosa | XP |
 |---|---|
-| Carta [[r]] | 1 |
-| Carta [[y]] | 3 |
-| Carta [[g]] | 10 |
-| Carta che vale CHF 10 o più | +15 bonus |
-| Combo dalla 10ª carta | +2 per carta |
+| Carta [[r]] | {{xp_bulk}} |
+| Carta [[y]] | {{xp_lot}} |
+| Carta [[g]] | {{xp_single}} |
+| Carta che vale CHF {{xp_bonus_chf}} o più | +{{xp_bonus}} bonus |
+| Combo dalla {{combo_from}}ª carta | +{{xp_combo}} per carta |
 
-Una **combo** nasce quando scansioni a ritmo, con al massimo 10 secondi di distanza. Il badge «Combo ×3» nello scanner mostra da quanto tieni il ritmo.
+Una **combo** nasce quando scansioni senza pause, al massimo {{combo_gap_s}} secondi tra due carte. «Combo ×3» nello scanner tiene il conto.
 
 ## Livelli e gradi
 
-Con gli XP sali di livello. Ogni livello richiede un po’ più XP del precedente. A certi livelli ottieni un nuovo grado da collezionista:
+Con gli XP sali di livello e ottieni nuovi gradi da collezionista:
 
 | Dal livello | Grado |
 |---|---|
@@ -50,9 +56,7 @@ Con gli XP sali di livello. Ogni livello richiede un po’ più XP del precedent
 
 ## Obiettivo settimanale, fiamma e scudo della serie
 
-Una settimana (da lunedì a domenica) conta quando raggiungi il tuo **obiettivo settimanale**. Ogni settimana riuscita di fila fa crescere la tua **fiamma**. Non importa quando scansioni durante la settimana.
-
-Se salti una settimana, interviene uno **scudo della serie** e salva la fiamma. Puoi averne fino a **2**, e ne ricevi uno nuovo ogni 4 settimane di serie.
+Raggiungi il tuo **obiettivo settimanale** (da lunedì a domenica) e la tua **fiamma** cresce di una settimana. Se salti una settimana, uno **scudo della serie** la salva. Puoi averne fino a **2**, e ogni 4 settimane di fila ne ricevi uno nuovo.
 
 :::screen badges "Profilo: grado, fiamma e distintivi"
 - .rank | **Grado e livello** con gli XP che mancano al livello successivo.
@@ -61,7 +65,7 @@ Se salti una settimana, interviene uno **scudo della serie** e salva la fiamma. 
 - .badge.lock | Ancora bloccato. Per molti vedi i tuoi progressi.
 :::
 
-## Tutti i 17 distintivi
+## Tutti i {{badges}} distintivi
 
 | Distintivo | Rarità | Come ottenerlo |
 |---|---|---|
@@ -89,6 +93,4 @@ Il Nottambulo è il mio distintivo preferito. Ma dormi comunque abbastanza, le c
 
 ## Modalità strumento
 
-Preferisci la semplicità? In **modalità strumento** spariscono mascotte, XP, serie ed effetti. Tutte le funzioni restano uguali, e XP e serie continuano a contare in background. Puoi tornare indietro in qualsiasi momento.
-
-Per cambiare: **Profilo › Aspetto** o nelle **impostazioni**. L’app te lo chiede anche al primo avvio.
+In **modalità strumento** spariscono mascotte, XP, serie ed effetti, tutte le funzioni restano. Cambi in qualsiasi momento in **Impostazioni › Aspetto**, e già al primo avvio.

@@ -4,10 +4,16 @@ nav: Hortli & game mode
 icon: pokal
 mood: happy
 mood2: excited
-card: XP, levels, ranks, weekly goal, flame and 17 badges. Or plain and simple in tool mode.
-desc: SortUp’s game mode: XP per card, combos, levels and collector ranks, weekly goal with streak and streak shield, all 17 badges – and tool mode without the mascot.
+card: XP, levels, ranks, weekly goal, flame and {{badges}} badges. Or plain and simple in tool mode.
+desc: SortUp’s game mode: XP per card, combos, levels and collector ranks, weekly goal with streak and streak shield, all {{badges}} badges and tool mode without the mascot.
 lead: Sorting can feel like levelling up. Every card gives XP, combos reward speed and your weekly goal keeps the flame burning. And if that’s too colourful for you: one switch and I’m gone.
 ---
+
+**At a glance**
+
+- Every card gives XP, the more valuable, the more.
+- Reach your weekly goal and your flame grows. Miss a week and a streak shield steps in.
+- Not your thing? **Tool mode** removes everything playful.
 
 ## Your hoard on the home screen
 
@@ -26,17 +32,17 @@ Every scanned card earns experience points:
 
 | What | XP |
 |---|---|
-| [[r]] card | 1 |
-| [[y]] card | 3 |
-| [[g]] card | 10 |
-| Card worth CHF 10 or more | +15 bonus |
-| Combo from the 10th card | +2 per card |
+| [[r]] card | {{xp_bulk}} |
+| [[y]] card | {{xp_lot}} |
+| [[g]] card | {{xp_single}} |
+| Card worth CHF {{xp_bonus_chf}} or more | +{{xp_bonus}} bonus |
+| Combo from the {{combo_from}}th card | +{{xp_combo}} per card |
 
-A **combo** builds up when you scan cards in rhythm, at most 10 seconds apart. The «Combo ×3» badge in the scanner shows how long you’ve kept it up.
+A **combo** builds up when you scan without a break, at most {{combo_gap_s}} seconds between two cards. «Combo ×3» in the scanner keeps count.
 
 ## Levels and ranks
 
-XP make you level up. Each level needs a bit more XP than the one before. At certain levels you get a new collector rank:
+XP make you level up and earn new collector ranks:
 
 | From level | Rank |
 |---|---|
@@ -50,9 +56,7 @@ XP make you level up. Each level needs a bit more XP than the one before. At cer
 
 ## Weekly goal, flame and streak shield
 
-A week (Monday to Sunday) counts when you reach your **weekly goal**. Every week in a row makes your **flame** grow. It doesn’t matter when during the week you scan.
-
-If you miss a week, a **streak shield** steps in and saves your flame. You can hold up to **2**, and you get a new one every 4 streak weeks.
+Reach your **weekly goal** (Monday to Sunday) and your **flame** grows by one week. Miss a week and a **streak shield** saves it. You can hold up to **2**, and every 4 weeks in a row you get a new one.
 
 :::screen badges "Profile: rank, flame and badges"
 - .rank | **Rank and level** with the XP to the next level.
@@ -61,7 +65,7 @@ If you miss a week, a **streak shield** steps in and saves your flame. You can h
 - .badge.lock | Still locked. For many you can see your progress.
 :::
 
-## All 17 badges
+## All {{badges}} badges
 
 | Badge | Rarity | How to get it |
 |---|---|---|
@@ -89,6 +93,4 @@ The Night Owl is my favourite badge. But get enough sleep anyway, the cards aren
 
 ## Tool mode
 
-Prefer it plain? In **tool mode** the mascot, XP, streaks and effects disappear. All features stay the same, and XP and streak keep counting in the background. You can switch back at any time.
-
-Switch under **Profile › Appearance** or in the **settings**. The app also asks you right away on the first start.
+In **tool mode** the mascot, XP, streaks and effects disappear, every feature stays. Switch at any time under **Settings › Appearance**, or right at the first start.

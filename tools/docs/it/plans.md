@@ -5,67 +5,72 @@ icon: krone
 mood: excited
 mood2: wink
 card: Gratis, Pro o Business. Cosa è incluso, codici promozionali e ripristino degli acquisti.
-desc: SortUp Gratis, Pro e Business a confronto: 100 scansioni gratis ogni 7 giorni, abbonamenti settimanali, mensili o annuali, riscattare codici promozionali, ripristinare acquisti e disdire.
-lead: Inizi gratis e puoi già smistare davvero. Se scansioni molto, ti servono tante sessioni o acquisti collezioni, passa a Pro o Business.
+desc: SortUp Gratis, Pro e Business a confronto: {{free_scans}} scansioni gratuite ogni 7 giorni, abbonamenti settimanali, mensili o annuali, codici promozionali, ripristino degli acquisti, disdetta e rimborsi.
+lead: Inizi gratis e puoi già smistare davvero. Chi scansiona di più, ha bisogno di molte sessioni o acquista collezioni passa a Pro o Business.
 ---
+
+**In breve**
+
+- Gratis: {{free_scans}} scansioni ogni 7 giorni e {{free_sessions}} sessioni.
+- Pro e Business sono abbonamenti settimanali, mensili o annuali, pagati tramite Apple o Google.
+- Disdetta e rimborsi passano dal tuo store.
 
 ## I piani a confronto
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
-| Scansioni | 100 ogni 7 giorni | illimitate | illimitate |
-| Sessioni | 2 contemporaneamente | illimitate, con cronologia | illimitate, con cronologia |
-| Funzioni base di smistamento, rarity tap | ✓ | ✓ | ✓ |
+| Scansioni | {{free_scans}} ogni 7 giorni | illimitate | illimitate |
+| Sessioni | {{free_sessions}} | illimitate | illimitate |
+| Smistamento, Rarity tap, apertura buste | ✓ | ✓ | ✓ |
 | Modalità gioco, distintivi | ✓ | ✓ | ✓ |
-| Analisi di tutte le aperture di buste | – | ✓ | ✓ |
 | Export testo e CSV | – | ✓ | ✓ |
 | Backup come file | – | ✓ | ✓ |
-| Modalità acquisto con offerta | – | – | ✓ |
+| Modalità acquisto | – | – | ✓ |
 | Supporto prioritario | – | – | ✓ |
 
-Pro e Business sono disponibili come **abbonamento settimanale, mensile o annuale**. I prezzi li vedi nell’app e nello store. Li comunicheremo al lancio.
+**Supporto prioritario** significa: alle domande e richieste dei clienti Business rispondiamo per primi.
 
-:::screen plans "I piani nell’app"
+I prezzi li vedi nell’app e nello store. Li comunicheremo al lancio.
+
+:::screen plans "Piani nell’app"
 - c:.segs.per | Scegli la durata: settimana, mese o anno.
-- .plan.pro | **Pro** per chi smista molto.
-- .plan.biz2 | **Business** per i negozianti: tutto Pro più l’acquisto.
+- .plan.pro | **Pro** per chi smista tanto.
+- .plan.biz2 | **Business** per i commercianti: tutto di Pro più l’acquisto.
 - .plan.free | Il tuo piano attuale.
 - c:.restore | **Ripristina acquisti** e **Riscatta codice**.
 :::
 
 ## Come contano le scansioni gratuite
 
-Hai **100 scansioni ogni 7 giorni**. Il periodo inizia con la tua prima scansione e dura 7 giorni. Poi ne hai di nuovo 100. La pagina iniziale mostra quante ne restano e quando arrivano le nuove.
-
-Le carte aggiunte a mano («+» nella sessione) **non** contano come scansione.
+Hai **{{free_scans}} scansioni ogni 7 giorni**, contate dalla tua prima scansione. La pagina iniziale mostra quante ne restano e quando arrivano le nuove. Le carte aggiunte a mano non contano come scansioni.
 
 ## Abbonarsi
 
-1. Tocca **Passa a Pro** (pagina iniziale, profilo o quando raggiungi un limite).
+1. Tocca **Passa a Pro**, nella pagina iniziale, nel profilo o quando raggiungi un limite.
 2. Scegli piano e durata.
-3. Conferma nella finestra di Apple o di Google.
+3. Conferma nella finestra di Apple o Google.
 
 Il pagamento passa dal tuo **account Apple** o **account Google**. Gli abbonamenti si rinnovano automaticamente, a meno che tu non disdica almeno 24 ore prima della scadenza.
 
 ## Riscattare un codice promozionale
 
-Potresti ricevere un **codice promozionale** da noi o in fiera. Avvia il tuo abbonamento con un periodo gratuito, ad esempio una settimana. Poi continua a pagamento, a meno che tu non disdica prima.
+In fiera o da noi potresti ricevere un **codice promozionale**. Il tuo abbonamento parte allora con una settimana gratis e poi continua a pagamento, a meno che tu non disdica prima.
 
-- **Nell’app:** **Profilo › Riscatta codice**, poi conferma il codice nella finestra di Apple o di Google.
+Lo riscatti in **Profilo › Riscatta codice**. La conferma avviene nella finestra di Apple o Google.
 
 ## Ripristinare gli acquisti
 
-Telefono nuovo o app reinstallata? Tocca **Ripristina acquisti**. SortUp verifica con lo store e sblocca di nuovo il tuo abbonamento. Accedi con lo stesso account Apple o Google usato per l’acquisto.
+Telefono nuovo o app reinstallata? Tocca **Ripristina acquisti**, con lo stesso account Apple o Google usato per l’acquisto.
 
 :::say info "Offline in fiera?"
-Il tuo abbonamento resta valido **7 giorni senza internet** dopo l’ultima conferma dello store. Niente Wi-Fi nel padiglione? Nessun problema.
+Il tuo abbonamento resta valido **{{offline_days}} giorni senza internet** dopo l’ultima conferma dello store.
 :::
 
 ## Gestire o disdire l’abbonamento
 
-Puoi disdire e gestire in qualsiasi momento nelle **impostazioni degli abbonamenti** del tuo store:
+Puoi disdire in qualsiasi momento nelle impostazioni degli abbonamenti del tuo store. Nell’app, **Gestisci abbonamento** ti porta direttamente lì.
 
 - **iPhone:** Impostazioni › [il tuo nome] › Abbonamenti
 - **Android:** Google Play › Profilo › Pagamenti e abbonamenti › Abbonamenti
 
-Nell’app, **Gestisci abbonamento** ti porta direttamente lì.
+Anche i **rimborsi** passano da Apple o Google, secondo le loro regole. Noi stessi non possiamo stornare pagamenti.
