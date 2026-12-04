@@ -34,7 +34,8 @@ moods: thinking, sad, thinking, sad, thinking, sleepy, sad, wow, happy
 ## Der Preis stimmt nicht oder fehlt
 
 - **Rarität prüfen:** Gibt es unter dem Code mehrere Raritäten und du hast keine gewählt, zählt die günstigste. In der Sitzung antippen und die richtige wählen.
-- **Preis fehlt:** Die Karte ist grau im Bulk. Bitte auf Cardmarket nachschauen.
+- **Preis fehlt:** Die Karte ist als «prüfen» markiert und gehört auf [[g]]. Bitte auf Cardmarket nachschauen.
+- **«Preis unsicher»:** Es gab keine Verkäufe, nur Angebote. Der Preis ist das günstigste Angebot.
 - **Alte Preise:** Unter **Einstellungen › Kartendaten** siehst du, von wann die Preise sind. Mit **Aktualisieren** holst du neue. Ältere Sitzungen kannst du **neu bewerten**.
 
 Mehr dazu unter [Stapel & Preise](../piles/).

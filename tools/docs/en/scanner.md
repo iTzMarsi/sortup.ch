@@ -42,13 +42,15 @@ Put the phone on a tripod or a stack of books and just slide the cards underneat
 
 ### Yu-Gi-Oh!
 
-SortUp reads the **set code**. The language doesn’t matter: `LOB-DE001`, `LOB-EN001` and `LOB-G001` all lead to the same entry. The **G** is the language code that very early German prints carry instead of DE. Codes without any language code like `LOB001` work too.
+SortUp reads the **set code**. The language doesn’t matter: `LOB-DE001`, `LOB-EN001` and `LOB-G001` all lead to the same entry. The **G** is the language code that very early German prints carry instead of DE. Codes without any language code like `LOB001` work too. The CSV still lists the language that was read in its own column.
+
+Dark cards (Xyz, Link, traps) are read a second time with more contrast and light on dark if SortUp hasn’t found a code after half a second. The result appears as a slim bar at the bottom so the card stays visible.
 
 ### Pokémon
 
 SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or `SV2a 201/165` on Japanese cards. Older cards without a readable set code are recognised by name, HP and attack. For that, the **whole card has to be in the frame**.
 
-If several cards match and they belong to different piles, a **choice** appears at the bottom with number, set and hints like «Full Art» or «Reverse». If the scanner still reads the number, it picks by itself. Tap **Check later** and the card is marked «check», with the cheapest option as a provisional value.
+If several cards match and they belong to different piles, a **choice** appears at the bottom with number, set and hints like «Full Art» or «Reverse». If the scanner still reads the number, it picks by itself. Tap **Check later** and the card is marked «check», with the cheapest option as a provisional value. Put it on [[g]]. If the scanner then reads the card clearly, it replaces the entry until you take the card away.
 
 :::say info
 **Scan Pokémon in 4K** is switched on in the settings and reads the small numbers on old cards more sharply. If the phone gets hot or the preview stutters, switch it off.
@@ -74,7 +76,8 @@ With several identical cards in front of you, take the card **away briefly** and
 - **Counted:** the edge flashes in the pile colour, the counter at the bottom jumps.
 - **Choice needed:** the edge pulses blue.
 - **Not recognised:** the card frame turns grey and dashed. Lay the card straight, move a little closer or type the code.
-- **Check:** a golden frame means take a closer look or check later.
+- **Check:** a grey frame means choice open or price missing. Put the card on [[g]].
+- **Take a closer look:** a golden frame means another version could be worth more.
 
 Under **Settings › Scan** you can also switch on (default: off):
 

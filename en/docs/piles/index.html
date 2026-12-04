@@ -37,7 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Piles & prices","item":"https://sortup.ch/en/docs/piles/"}]},{"@type":"TechArticle","headline":"Piles & prices","description":"How SortUp values trading cards: Bulk, Lot and Single piles, pile thresholds, prices from public Cardmarket data, rarity tap, «Take a closer look», CHF, EUR, USD and price updates.","inLanguage":"en","url":"https://sortup.ch/en/docs/piles/","dateModified":"2026-12-03","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Piles & prices","item":"https://sortup.ch/en/docs/piles/"}]},{"@type":"TechArticle","headline":"Piles & prices","description":"How SortUp values trading cards: Bulk, Lot and Single piles, pile thresholds, prices from public Cardmarket data, rarity tap, «Take a closer look», CHF, EUR, USD and price updates.","inLanguage":"en","url":"https://sortup.ch/en/docs/piles/","dateModified":"2026-12-04","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -66,6 +66,7 @@
 <li>The pile depends only on the market price, not on the rarity.</li>
 <li>SortUp values rather cautiously. Better double-check the exact selling price of a <span class="pile g">Single</span> card.</li>
 <li><strong>TAKE A CLOSER LOOK</strong> means: another version of the card could be worth much more.</li>
+<li><strong>Check</strong> means: the card goes on <span class="pile g">Single</span>, because you go through that pile card by card anyway. It isn’t counted in any pile, though.</li>
 </ul>
 <h2 id="the-three-piles"><a class="anc" href="#the-three-piles" aria-hidden="true">#</a>The three piles</h2>
 <div class="tbl"><table>
@@ -93,9 +94,9 @@
 <td>List individually or put in the binder</td>
 </tr>
 <tr>
-<td><span class="pile u">Price missing</span></td>
-<td>no known price</td>
-<td>Goes to bulk, but marked: please check by hand</td>
+<td><span class="pile u">Check</span></td>
+<td>choice open or no known price</td>
+<td>Put it on <span class="pile g">Single</span> and check it there by hand. Own count, not counted in any pile</td>
 </tr>
 </tbody>
 </table></div>
@@ -105,27 +106,28 @@
 <figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="settings"></div></div></div><ol class="legend"><li data-target=".srow.lim" data-at="r"><span><strong>Bulk below</strong> this value.</span></li><li data-target=".srow.lim2" data-at="r"><span><strong>Single from</strong> this value.</span></li><li data-target=".srow.cur" data-at="r"><span><strong>Currency:</strong> CHF, EUR or USD.</span></li><li data-target=".srow.rar" data-at="r"><span><strong>Ask for rarity:</strong> rarity tap on or off.</span></li><li data-target=".srow.vib" data-at="r"><span><strong>Vibration per pile.</strong></span></li><li data-target=".srow.area" data-at="r"><span><strong>Scan area:</strong> narrow, normal or high.</span></li></ol><figcaption>Settings: pile thresholds, currency and scan options</figcaption></figure>
 <aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Hortli’s tip</b><p>Dealers often set the <span class="pile g">Single</span> threshold higher, for example CHF 2.00, because listing single cards only pays off from there.</p></div></aside>
 <h2 id="where-the-prices-come-from"><a class="anc" href="#where-the-prices-come-from" aria-hidden="true">#</a>Where the prices come from</h2>
-<p>SortUp only uses public data. The price is an <strong>average of recent sales and offers</strong> on Cardmarket.</p>
+<p>SortUp only uses public data. The price is the <strong>average of sales over the last 7 days</strong> on Cardmarket, for a card in good condition. A short price spike doesn’t count: if the week is more than three times the 30-day average, the 30-day average applies. If there are no sales at all, SortUp takes the cheapest offer and adds «Price uncertain».</p>
+<p>The <a class="xref" href="/en/docs/scanner/">scanner</a> shows for example <strong>≈ CHF 0.45 · from 0.03</strong>: first the price used for sorting, then the cheapest offer.</p>
 <ul>
-<li><strong>Pokémon:</strong> price per print.</li>
-<li><strong>Yu-Gi-Oh!:</strong> price of the cheapest version of the card. Higher rarities under the same <a class="xref" href="/en/docs/scanner/#what-sortup-reads">set code</a> get a higher price when YGOPRODeck’s card data knows one.</li>
-<li><strong>No price:</strong> the card goes to bulk, marked grey.</li>
+<li><strong>Pokémon:</strong> price per print. Reverse Holo and holo-only prints have their own price.</li>
+<li><strong>Yu-Gi-Oh!:</strong> the public data knows the card, not the print. So the Cardmarket price of the cheapest version only applies to the cheapest print. More expensive prints such as Gold, Starlight or Secret Rare are valued by SortUp from the US price of exactly that print, converted and cautiously reduced.</li>
+<li><strong>No price:</strong> the card is marked <strong>check</strong> and goes on <span class="pile g">Single</span>.</li>
 </ul>
 <h2 id="rarity-tap"><a class="anc" href="#rarity-tap" aria-hidden="true">#</a>Rarity tap</h2>
 <p>Some set codes exist in several rarities with very different prices. If the prices are more than CHF 2.00 apart, I quickly ask which one is in front of you.</p>
 <figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="rarity"></div></div></div><ol class="legend"><li data-target=".sheet .sh-t" data-at="r"><span>SortUp only asks when the difference is big enough.</span></li><li data-target=".sheet .opt.hot" data-at="r"><span>Tap the rarity you’re holding. Its price counts.</span></li><li data-target=".sheet .opt.holo" data-at="r"><span>You recognise rare versions by embossing, foil and the rarity symbol.</span></li><li data-target=".sheet .skip" data-at="c"><span><strong>Continue without choosing:</strong> see below.</span></li></ol><figcaption>Rarity tap: several rarities under one code</figcaption></figure>
 <p>What happens without a choice:</p>
 <ul>
-<li><strong>Yu-Gi-Oh!:</strong> the cheapest rarity counts. That way no card lands on <span class="pile g">Single</span> too expensive by accident.</li>
-<li><strong>Pokémon:</strong> the card is marked <strong>check</strong>, provisionally with the cheapest price. In the <a class="xref" href="/en/docs/sessions/">session</a> you then pick the right one.</li>
+<li><strong>Yu-Gi-Oh!:</strong> the cheapest rarity counts. That way no card lands on <span class="pile g">Single</span> too expensive by accident. With 4 or more rarities under one code (such as Rarity Collection), SortUp always shows a hint.</li>
+<li><strong>Pokémon:</strong> the card is marked <strong>check</strong>, provisionally with the cheapest price, and goes on <span class="pile g">Single</span>. If the scanner then reads it clearly after all, it corrects the entry itself. Otherwise you pick the right one in the <a class="xref" href="/en/docs/sessions/">session</a>.</li>
 </ul>
 <p>Want to be faster? Switch off <strong>Ask for rarity</strong> and correct at the end in the session: tap the entry, choose the real rarity.</p>
 <h2 id="take-a-closer-look"><a class="anc" href="#take-a-closer-look" aria-hidden="true">#</a>«Take a closer look»</h2>
 <p>If another print of the same card is worth clearly more, for example an old set, a 1st Edition or another rarity, SortUp marks the card <strong>TAKE A CLOSER LOOK</strong> and shows how much it could be worth. Then check set, edition, rarity and condition. You set the price span for the warning in the settings (default: CHF 10.00).</p>
 <h2 id="special-cases"><a class="anc" href="#special-cases" aria-hidden="true">#</a>Special cases</h2>
 <ul>
-<li><strong>Japanese cards and special prints</strong> are valued if they are in the card data. Otherwise grey, «Price missing».</li>
-<li><strong>Reverse Holo, 1st Edition and similar variants</strong> can’t be seen by the camera. The standard price counts. If the variant would be worth <span class="pile g">Single</span>, the <a class="xref" href="/en/docs/scanner/">scanner</a> warns you. In the session you pick the variant by hand.</li>
+<li><strong>Japanese cards and special prints</strong> are valued if they are in the card data. Otherwise «Price missing» and <strong>check</strong>.</li>
+<li><strong>Reverse Holo, 1st Edition and similar variants</strong> can’t be seen by the camera. The standard price counts. If the variant would be worth <span class="pile g">Single</span>, the scanner warns you. In the session you pick the variant by hand.</li>
 <li><strong>Condition</strong> (Near Mint, Played …) can’t be seen by the app. Prices apply to cards in good condition.</li>
 </ul>
 <h2 id="currency-and-exchange-rates"><a class="anc" href="#currency-and-exchange-rates" aria-hidden="true">#</a>Currency and exchange rates</h2>

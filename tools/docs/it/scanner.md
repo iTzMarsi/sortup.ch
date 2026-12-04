@@ -42,13 +42,15 @@ Metti il telefono su un treppiede o una pila di libri e fai semplicemente scorre
 
 ### Yu-Gi-Oh!
 
-SortUp legge il **codice del set**. La lingua non conta: `LOB-DE001`, `LOB-IT001` e `LOB-G001` portano alla stessa voce. La **G** è il codice lingua che le primissime stampe tedesche hanno al posto di DE. Funzionano anche i codici senza codice lingua come `LOB001`.
+SortUp legge il **codice del set**. La lingua non conta: `LOB-DE001`, `LOB-IT001` e `LOB-G001` portano alla stessa voce. La **G** è il codice lingua che le primissime stampe tedesche hanno al posto di DE. Funzionano anche i codici senza codice lingua come `LOB001`. Nel CSV la lingua letta compare comunque in una colonna propria.
+
+Le carte scure (Xyz, Link, trappole) SortUp le rilegge una seconda volta con più contrasto e chiaro su scuro se dopo mezzo secondo non ha ancora trovato un codice. Il risultato appare in una barra sottile in basso, così la carta resta visibile.
 
 ### Pokémon
 
 SortUp legge il **numero in basso a sinistra**, per esempio `SVI IT 081/198`, o `SV2a 201/165` sulle carte giapponesi. Le carte più vecchie senza codice del set leggibile vengono riconosciute da nome, PS e attacco. Per questo **tutta la carta deve stare nella cornice**.
 
-Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelta** con numero, set e indicazioni come «Full Art» o «Reverse». Se lo scanner legge comunque il numero, sceglie da solo. Con **Verifica dopo** la carta viene segnata «da verificare», con l’opzione più economica come valore provvisorio.
+Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelta** con numero, set e indicazioni come «Full Art» o «Reverse». Se lo scanner legge comunque il numero, sceglie da solo. Con **Verifica dopo** la carta viene segnata «da verificare», con l’opzione più economica come valore provvisorio. Mettila su [[g]]. Se poi lo scanner legge la carta chiaramente, sostituisce la voce finché non togli la carta.
 
 :::say info
 **Scansiona Pokémon in 4K** è attivo nelle impostazioni e legge in modo più nitido i numeri piccoli delle carte vecchie. Se il telefono si scalda o l’anteprima scatta, disattivalo.
@@ -74,7 +76,8 @@ Con più carte uguali davanti, togli la carta **un attimo** e metti la successiv
 - **Contata:** il bordo si illumina brevemente nel colore della pila, il contatore in basso scatta.
 - **Serve una scelta:** il bordo pulsa di blu.
 - **Non riconosciuta:** la cornice della carta diventa grigia e tratteggiata. Metti la carta dritta, avvicinati un po’ o digita il codice.
-- **Da verificare:** una cornice dorata significa guarda meglio o verifica dopo.
+- **Da verificare:** una cornice grigia significa scelta aperta o prezzo mancante. Metti la carta su [[g]].
+- **Guarda meglio:** una cornice dorata significa che un’altra versione potrebbe valere di più.
 
 In **Impostazioni › Scansiona** puoi anche attivare (predefinito: spento):
 

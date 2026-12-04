@@ -50,7 +50,7 @@ Die neue Sitzung ist sofort aktiv. Zu einer älteren wechselst du mit **Hier wei
 - .goalbar | **Zielmenge** mit Hochrechnung, wie lange es noch dauert.
 - .tag-v | **Varianten:** Unter diesem Code gibt es mehrere Raritäten. Antippen und die echte wählen.
 - .tag-w | **Genau hinschauen:** Ein anderer Druck ist deutlich mehr wert.
-- .tag-g | **Preis fehlt:** grau im Bulk, bitte von Hand prüfen.
+- .tag-g | **Preis fehlt:** liegt auf «prüfen» (physisch auf Einzeln), bitte von Hand nachschauen. «Prüfen» hat oben einen eigenen Filter mit Anzahl und Wert.
 - .btns2 .p | **Hier weiterscannen** macht diese Sitzung aktiv und öffnet den Scanner.
 :::
 
@@ -82,7 +82,8 @@ Die **Suche** in der unteren Leiste findet Karten nach Name oder Set-Code in all
 
 [[pro]] In jeder Sitzung:
 
-- **CSV exportieren:** eine Datei für Excel oder Google Sheets mit Set-Code, Name, Rarität, Stapel, Menge und Preis.
+- **CSV exportieren:** eine Datei für Excel oder Google Sheets mit Set-Code, Name, Rarität, gelesener Sprache, Stapel, «prüfen», Menge und Preis.
+- **Preis-Details exportieren (CSV)** im Menü: pro Karte die Cardmarket-Werte (günstigstes Angebot, Schnitt 1, 7 und 30 Tage, Trend) und den US-Preis. Praktisch, um Preise selbst nachzurechnen.
 - **Zusammenfassung teilen:** ein kurzer Text mit Anzahl und Wert pro Stapel, etwa für WhatsApp oder Mail.
 
 :::say pro

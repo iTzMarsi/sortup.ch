@@ -1,419 +1,419 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://sortup.ch/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority>
+  <url><loc>https://sortup.ch/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/"/>
   </url>
-  <url><loc>https://sortup.ch/en/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority>
+  <url><loc>https://sortup.ch/en/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority>
+  <url><loc>https://sortup.ch/fr/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/"/>
   </url>
-  <url><loc>https://sortup.ch/it/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority>
+  <url><loc>https://sortup.ch/it/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/start/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/start/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/start/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/start/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/start/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/start/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/start/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/start/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/start/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/start/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/start/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/start/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/start/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/scanner/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/scanner/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/scanner/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/scanner/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/scanner/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/scanner/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/scanner/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/scanner/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/scanner/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/scanner/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/scanner/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/scanner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/scanner/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/piles/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/piles/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/piles/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/piles/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/piles/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/piles/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/piles/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/piles/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/piles/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/piles/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/piles/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/piles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/piles/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/sessions/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/sessions/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/sessions/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/sessions/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/sessions/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/sessions/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/sessions/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/sessions/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/sessions/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/sessions/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/sessions/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/sessions/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/sessions/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/packs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/packs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/packs/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/packs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/packs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/packs/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/packs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/packs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/packs/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/packs/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/packs/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/packs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/packs/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/buying/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/buying/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/buying/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/buying/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/buying/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/buying/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/buying/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/buying/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/buying/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/buying/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/buying/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/buying/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/buying/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/game/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/game/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/game/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/game/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/game/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/game/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/game/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/game/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/game/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/game/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/game/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/game/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/game/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/plans/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/plans/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/plans/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/plans/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/plans/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/plans/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/plans/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/plans/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/plans/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/plans/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/plans/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/plans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/plans/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/data/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/data/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/data/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/data/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/data/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/data/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/data/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/data/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/data/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/data/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/data/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/data/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/data/"/>
   </url>
-  <url><loc>https://sortup.ch/docs/help/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/docs/help/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/help/"/>
   </url>
-  <url><loc>https://sortup.ch/en/docs/help/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/en/docs/help/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/help/"/>
   </url>
-  <url><loc>https://sortup.ch/fr/docs/help/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/fr/docs/help/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/help/"/>
   </url>
-  <url><loc>https://sortup.ch/it/docs/help/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority>
+  <url><loc>https://sortup.ch/it/docs/help/</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/docs/help/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/docs/help/"/>
   </url>
-  <url><loc>https://sortup.ch/agb.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/agb.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/agb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/agb.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/agb.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/agb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/agb.html"/>
   </url>
-  <url><loc>https://sortup.ch/en/agb.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/en/agb.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/agb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/agb.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/agb.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/agb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/agb.html"/>
   </url>
-  <url><loc>https://sortup.ch/fr/agb.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/fr/agb.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/agb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/agb.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/agb.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/agb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/agb.html"/>
   </url>
-  <url><loc>https://sortup.ch/it/agb.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/it/agb.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/agb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/agb.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/agb.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/agb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/agb.html"/>
   </url>
-  <url><loc>https://sortup.ch/datenschutz.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/datenschutz.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/datenschutz.html"/>
   </url>
-  <url><loc>https://sortup.ch/en/datenschutz.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/en/datenschutz.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/datenschutz.html"/>
   </url>
-  <url><loc>https://sortup.ch/fr/datenschutz.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/fr/datenschutz.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/datenschutz.html"/>
   </url>
-  <url><loc>https://sortup.ch/it/datenschutz.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/it/datenschutz.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/datenschutz.html"/>
   </url>
-  <url><loc>https://sortup.ch/impressum.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/impressum.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/impressum.html"/>
   </url>
-  <url><loc>https://sortup.ch/en/impressum.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/en/impressum.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/impressum.html"/>
   </url>
-  <url><loc>https://sortup.ch/fr/impressum.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/fr/impressum.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sortup.ch/it/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sortup.ch/impressum.html"/>
   </url>
-  <url><loc>https://sortup.ch/it/impressum.html</loc><lastmod>2026-12-03</lastmod><priority>0.3</priority>
+  <url><loc>https://sortup.ch/it/impressum.html</loc><lastmod>2026-12-04</lastmod><priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sortup.ch/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sortup.ch/en/impressum.html"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sortup.ch/fr/impressum.html"/>

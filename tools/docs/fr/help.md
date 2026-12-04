@@ -33,7 +33,8 @@ lead: Quelque chose coince ? Pas de souci, la plupart des problèmes se règlent
 ## Le prix est faux ou manquant
 
 - **Vérifier la rareté :** s’il y a plusieurs raretés sous le code et que tu n’en as choisi aucune, c’est la moins chère qui compte. Touche-la dans la session et choisis la bonne.
-- **Prix manquant :** la carte est grise dans le bulk. Vérifie-la sur Cardmarket.
+- **Prix manquant :** la carte est marquée « à vérifier » et va sur [[g]]. Vérifie-la sur Cardmarket.
+- **« Prix incertain » :** il n’y a eu aucune vente, seulement des offres. Le prix est l’offre la moins chère.
 - **Vieux prix :** sous **Réglages › Données de cartes**, tu vois de quand datent les prix. **Mettre à jour** en charge de nouveaux. Les anciennes sessions peuvent être **réévaluées**.
 
 Plus d’infos dans [Piles & prix](../piles/).

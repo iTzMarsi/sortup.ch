@@ -14,6 +14,7 @@ lead: Tre pile, una regola: conta il prezzo di mercato. Qui trovi da dove vengon
 - La pila dipende solo dal prezzo di mercato, non dalla rarità.
 - SortUp valuta in modo piuttosto prudente. Il prezzo di vendita esatto di una carta [[g]] conviene ricontrollarlo.
 - **GUARDA MEGLIO** significa: un’altra versione della carta potrebbe valere molto di più.
+- **Da verificare** significa: la carta va su [[g]], perché quella pila la passi comunque in rassegna carta per carta. Però non conta in nessuna pila.
 
 ## Le tre pile
 
@@ -22,7 +23,7 @@ lead: Tre pile, una regola: conta il prezzo di mercato. Qui trovi da dove vengon
 | [[r]] | sotto CHF {{red_below}} | Nella scatola del bulk, vendibile solo in un grande lotto |
 | [[y]] | da CHF {{red_below}} a {{lot_to}} | Da vendere in un lotto o come playset |
 | [[g]] | da CHF {{green_from}} | Da vendere singolarmente o nel raccoglitore |
-| [[u]] | nessun prezzo noto | Va nel bulk, ma segnata: controlla a mano |
+| [[u]] | scelta aperta o nessun prezzo noto | Mettila su [[g]] e controllala lì a mano. Conteggio a parte, in nessuna pila |
 
 Una Secret Rare costosa finisce su [[g]], perché lo dice il suo prezzo. Una vecchia Secret Rare con un basso valore di rivendita finisce su [[r]] o [[y]], ed è giusto anche così.
 
@@ -45,11 +46,13 @@ I commercianti spesso alzano la soglia [[g]], per esempio a CHF 2.00, perché ve
 
 ## Da dove vengono i prezzi
 
-SortUp usa solo dati pubblici. Il prezzo è una **media di vendite e offerte recenti** su Cardmarket.
+SortUp usa solo dati pubblici. Il prezzo è la **media delle vendite degli ultimi 7 giorni** su Cardmarket, per una carta in buone condizioni. Un picco di prezzo passeggero non conta: se la settimana supera di oltre tre volte la media a 30 giorni, vale la media a 30 giorni. Se non ci sono vendite, SortUp prende l’offerta più economica e aggiunge «Prezzo incerto».
 
-- **Pokémon:** prezzo per stampa.
-- **Yu-Gi-Oh!:** prezzo della versione più economica della carta. Le rarità più alte sotto lo stesso codice del set ricevono un prezzo più alto quando i dati delle carte di YGOPRODeck ne conoscono uno.
-- **Senza prezzo:** la carta va nel bulk, segnata in grigio.
+Nello scanner compare per esempio **≈ CHF 0.45 · da 0.03**: prima il prezzo usato per lo smistamento, poi l’offerta più economica.
+
+- **Pokémon:** prezzo per stampa. Reverse Holo e stampe solo holo hanno un prezzo proprio.
+- **Yu-Gi-Oh!:** i dati pubblici conoscono la carta, non la stampa. Il prezzo Cardmarket della versione più economica vale quindi solo per la stampa più economica. Le stampe più care come Gold, Starlight o Secret Rare SortUp le valuta in base al prezzo USA proprio di quella stampa, convertito e ridotto con prudenza.
+- **Senza prezzo:** la carta viene segnata **da verificare** e va su [[g]].
 
 ## Rarity tap
 
@@ -64,8 +67,8 @@ Alcuni codici del set esistono in più rarità con prezzi molto diversi. Se i pr
 
 Cosa succede senza scelta:
 
-- **Yu-Gi-Oh!:** conta la rarità più economica. Così nessuna carta finisce per sbaglio troppo cara su [[g]].
-- **Pokémon:** la carta viene segnata **da verificare**, provvisoriamente con il prezzo più economico. Nella sessione scegli poi quella giusta.
+- **Yu-Gi-Oh!:** conta la rarità più economica. Così nessuna carta finisce per sbaglio troppo cara su [[g]]. Con 4 o più rarità sotto un codice (come Rarity Collection), SortUp mostra sempre un avviso.
+- **Pokémon:** la carta viene segnata **da verificare**, provvisoriamente con il prezzo più economico, e va su [[g]]. Se poi lo scanner la legge chiaramente, corregge la voce da solo. Altrimenti scegli quella giusta nella sessione.
 
 Vuoi andare più veloce? Disattiva **Chiedi la rarità** e correggi alla fine nella sessione: tocca la voce, scegli la rarità vera.
 
@@ -75,7 +78,7 @@ Se un’altra stampa della stessa carta vale molto di più, per esempio un vecch
 
 ## Casi particolari
 
-- **Carte giapponesi e stampe speciali** vengono valutate se sono nei dati delle carte. Altrimenti grigio, «Prezzo mancante».
+- **Carte giapponesi e stampe speciali** vengono valutate se sono nei dati delle carte. Altrimenti «Prezzo mancante» e **da verificare**.
 - **Reverse Holo, 1st Edition e varianti simili** la fotocamera non le vede. Conta il prezzo standard. Se la variante valesse [[g]], lo scanner ti avvisa. Nella sessione scegli la variante a mano.
 - **La condizione** (Near Mint, Played …) l’app non la vede. I prezzi valgono per carte in buono stato.
 

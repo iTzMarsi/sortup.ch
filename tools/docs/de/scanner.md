@@ -43,13 +43,15 @@ Leg das Handy auf ein Stativ oder einen Bücherstapel und schieb die Karten nur 
 
 ### Yu-Gi-Oh!
 
-SortUp liest den **Set-Code**. Die Sprache spielt keine Rolle: `LOB-DE001`, `LOB-EN001` und `LOB-G001` landen beim selben Eintrag. Das **G** ist das Sprachkürzel, das ganz frühe deutsche Drucke statt DE tragen. Codes ganz ohne Sprachkürzel wie `LOB001` funktionieren auch.
+SortUp liest den **Set-Code**. Die Sprache spielt keine Rolle: `LOB-DE001`, `LOB-EN001` und `LOB-G001` landen beim selben Eintrag. Das **G** ist das Sprachkürzel, das ganz frühe deutsche Drucke statt DE tragen. Codes ganz ohne Sprachkürzel wie `LOB001` funktionieren auch. In der CSV steht die gelesene Sprache trotzdem in einer eigenen Spalte.
+
+Dunkle Karten (Xyz, Link, Fallen) liest SortUp ein zweites Mal mit mehr Kontrast und hell auf dunkel, wenn es nach einer halben Sekunde noch keinen Code gefunden hat. Das Ergebnis erscheint als schmale Leiste unten, damit die Karte sichtbar bleibt.
 
 ### Pokémon
 
 SortUp liest die **Nummer unten links**, zum Beispiel `SVI EN 081/198`, bei japanischen Karten `SV2a 201/165`. Ältere Karten ohne lesbaren Set-Code erkennt die App über Name, KP und Attacke. Dafür muss die **ganze Karte in den Rahmen**.
 
-Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten eine **Auswahl** mit Nummer, Set und Hinweisen wie «Full Art» oder «Reverse». Liest der Scanner die Nummer doch noch, wählt er selbst. Tippst du auf **Später prüfen**, wird die Karte als «prüfen» markiert, mit der günstigsten Möglichkeit als vorläufigem Wert.
+Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten eine **Auswahl** mit Nummer, Set und Hinweisen wie «Full Art» oder «Reverse». Liest der Scanner die Nummer doch noch, wählt er selbst. Tippst du auf **Später prüfen**, wird die Karte als «prüfen» markiert, mit der günstigsten Möglichkeit als vorläufigem Wert. Leg sie auf [[g]]. Liest der Scanner die Karte danach eindeutig, ersetzt er den Eintrag, bis du die Karte wegnimmst.
 
 :::say info
 **Pokémon in 4K scannen** ist in den Einstellungen eingeschaltet und liest kleine Nummern alter Karten schärfer. Wird das Handy heiss oder ruckelt die Vorschau, schalte es aus.
@@ -75,7 +77,8 @@ Liegen mehrere gleiche Karten vor dir, nimm die Karte **kurz weg** und leg die n
 - **Gezählt:** Der Rand leuchtet kurz in der Stapelfarbe auf, unten springt der Zähler.
 - **Auswahl nötig:** Der Rand pulsiert blau.
 - **Nicht erkannt:** Der Kartenrahmen wird grau gestrichelt. Leg die Karte gerade hin, geh etwas näher oder tipp den Code ein.
-- **Prüfen:** Ein goldener Rahmen heisst: genau hinschauen oder später prüfen.
+- **Prüfen:** Ein grauer Rahmen heisst: Auswahl offen oder Preis fehlt. Leg die Karte auf [[g]].
+- **Genau hinschauen:** Ein goldener Rahmen heisst: Eine andere Fassung könnte mehr wert sein.
 
 Zusätzlich gibt es unter **Einstellungen › Scannen** (Standard: aus):
 

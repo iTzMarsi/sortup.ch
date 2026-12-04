@@ -49,7 +49,7 @@ The new session is active right away. To go back to an older one, use **Continue
 - .goalbar | **Target quantity** with a forecast of how long it will take.
 - .tag-v | **Variants:** this code exists in several rarities. Tap and choose the real one.
 - .tag-w | **Take a closer look:** another print is worth clearly more.
-- .tag-g | **Price missing:** grey in bulk, please check by hand.
+- .tag-g | **Price missing:** marked «check» (physically on Single), please look it up by hand. «Check» has its own filter at the top with count and value.
 - .btns2 .p | **Continue scanning here** makes this session active and opens the scanner.
 :::
 
@@ -81,7 +81,8 @@ The **search** in the bottom bar finds cards by name or set code in all sessions
 
 [[pro]] In every session:
 
-- **Export CSV:** a file for Excel or Google Sheets with set code, name, rarity, pile, quantity and price.
+- **Export CSV:** a file for Excel or Google Sheets with set code, name, rarity, language read, pile, «check», quantity and price.
+- **Export price details (CSV)** in the menu: for each card the Cardmarket values (cheapest offer, 1, 7 and 30-day average, trend) and the US price. Handy for checking prices yourself.
 - **Share summary:** a short text with count and value per pile, for WhatsApp or email.
 
 :::say pro

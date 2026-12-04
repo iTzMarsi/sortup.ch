@@ -37,7 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Stapel & Preise","item":"https://sortup.ch/docs/piles/"}]},{"@type":"TechArticle","headline":"Stapel & Preise","description":"Wie SortUp Sammelkarten bewertet: Stapel Bulk, Lot und Einzeln, Stapel-Grenzen, Preise aus öffentlichen Cardmarket-Daten, Rarity-Tap, «Genau hinschauen», CHF, EUR, USD und Preis-Updates.","inLanguage":"de-CH","url":"https://sortup.ch/docs/piles/","dateModified":"2026-12-03","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Stapel & Preise","item":"https://sortup.ch/docs/piles/"}]},{"@type":"TechArticle","headline":"Stapel & Preise","description":"Wie SortUp Sammelkarten bewertet: Stapel Bulk, Lot und Einzeln, Stapel-Grenzen, Preise aus öffentlichen Cardmarket-Daten, Rarity-Tap, «Genau hinschauen», CHF, EUR, USD und Preis-Updates.","inLanguage":"de-CH","url":"https://sortup.ch/docs/piles/","dateModified":"2026-12-04","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -66,6 +66,7 @@
 <li>Der Stapel richtet sich nur nach dem Marktpreis, nicht nach der Rarität.</li>
 <li>SortUp bewertet eher vorsichtig. Den genauen Verkaufspreis einer Karte <span class="pile g">Einzeln</span> schaust du besser nochmal nach.</li>
 <li><strong>GENAU HINSCHAUEN</strong> heisst: Eine andere Fassung der Karte könnte deutlich mehr wert sein.</li>
+<li><strong>Prüfen</strong> heisst: Die Karte kommt auf <span class="pile g">Einzeln</span>, weil du den Stapel ohnehin Karte für Karte durchschaust. Sie zählt aber zu keinem Stapel.</li>
 </ul>
 <h2 id="die-drei-stapel"><a class="anc" href="#die-drei-stapel" aria-hidden="true">#</a>Die drei Stapel</h2>
 <div class="tbl"><table>
@@ -93,9 +94,9 @@
 <td>Einzeln listen oder in den Binder</td>
 </tr>
 <tr>
-<td><span class="pile u">Preis fehlt</span></td>
-<td>kein Preis bekannt</td>
-<td>Liegt im Bulk, aber markiert: bitte von Hand nachschauen</td>
+<td><span class="pile u">Prüfen</span></td>
+<td>Auswahl offen oder kein Preis bekannt</td>
+<td>Auf <span class="pile g">Einzeln</span> legen und dort von Hand nachschauen. Eigene Anzahl, zählt zu keinem Stapel</td>
 </tr>
 </tbody>
 </table></div>
@@ -105,27 +106,28 @@
 <figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup der App-Ansicht"><div class="island"></div><div class="screen" data-screen="settings"></div></div></div><ol class="legend"><li data-target=".srow.lim" data-at="r"><span><strong>Bulk unter</strong> diesem Wert.</span></li><li data-target=".srow.lim2" data-at="r"><span><strong>Einzeln ab</strong> diesem Wert.</span></li><li data-target=".srow.cur" data-at="r"><span><strong>Währung:</strong> CHF, EUR oder USD.</span></li><li data-target=".srow.rar" data-at="r"><span><strong>Rarität abfragen:</strong> Rarity-Tap ein oder aus.</span></li><li data-target=".srow.vib" data-at="r"><span><strong>Vibration pro Stapel.</strong></span></li><li data-target=".srow.area" data-at="r"><span><strong>Scan-Bereich:</strong> schmal, normal oder hoch.</span></li></ol><figcaption>Einstellungen: Stapel-Grenzen, Währung und Scan-Optionen</figcaption></figure>
 <aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Hortlis Tipp</b><p>Händler setzen die Grenze für <span class="pile g">Einzeln</span> oft höher, zum Beispiel auf CHF 2.00, weil sich das Einzellisten erst dann lohnt.</p></div></aside>
 <h2 id="woher-die-preise-kommen"><a class="anc" href="#woher-die-preise-kommen" aria-hidden="true">#</a>Woher die Preise kommen</h2>
-<p>SortUp nutzt ausschliesslich öffentliche Daten. Der Preis ist ein <strong>Durchschnitt aus aktuellen Verkäufen und Angeboten</strong> auf Cardmarket.</p>
+<p>SortUp nutzt ausschliesslich öffentliche Daten. Der Preis ist der <strong>Schnitt der Verkäufe der letzten 7 Tage</strong> auf Cardmarket, für eine Karte in gutem Zustand. Ein kurzer Preissprung zählt nicht: Liegt die Woche mehr als dreimal über dem 30-Tage-Schnitt, gilt der 30-Tage-Schnitt. Gibt es gar keine Verkäufe, nimmt SortUp das günstigste Angebot und schreibt «Preis unsicher» dazu.</p>
+<p>Im <a class="xref" href="/docs/scanner/">Scanner</a> steht zum Beispiel <strong>≈ CHF 0.45 · ab 0.03</strong>: vorne der Preis, nach dem sortiert wird, dahinter das günstigste Angebot.</p>
 <ul>
-<li><strong>Pokémon:</strong> Preis pro Druck.</li>
-<li><strong>Yu-Gi-Oh!:</strong> Preis der günstigsten Fassung der Karte. Höhere Raritäten unter demselben <a class="xref" href="/docs/scanner/#was-sortup-liest">Set-Code</a> bekommen einen höheren Preis, wenn die Kartendaten von YGOPRODeck einen kennen.</li>
-<li><strong>Ohne Preis:</strong> Die Karte liegt grau markiert im Bulk.</li>
+<li><strong>Pokémon:</strong> Preis pro Druck. Reverse Holo und reine Holo-Drucke haben ihren eigenen Preis.</li>
+<li><strong>Yu-Gi-Oh!:</strong> Die öffentlichen Daten kennen nur die Karte, nicht den Druck. Der Cardmarket-Preis der günstigsten Fassung gilt deshalb nur für den günstigsten Druck. Teurere Drucke wie Gold, Starlight oder Secret Rare bewertet SortUp über den US-Preis genau dieses Drucks, umgerechnet und vorsichtig abgeschlagen.</li>
+<li><strong>Ohne Preis:</strong> Die Karte wird als <strong>prüfen</strong> markiert und kommt auf <span class="pile g">Einzeln</span>.</li>
 </ul>
 <h2 id="rarity-tap"><a class="anc" href="#rarity-tap" aria-hidden="true">#</a>Rarity-Tap</h2>
 <p>Manche Set-Codes gibt es in mehreren Raritäten mit sehr unterschiedlichem Preis. Liegen die Preise mehr als CHF 2.00 auseinander, frage ich kurz nach, welche vor dir liegt.</p>
 <figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup der App-Ansicht"><div class="island"></div><div class="screen" data-screen="rarity"></div></div></div><ol class="legend"><li data-target=".sheet .sh-t" data-at="r"><span>SortUp fragt nur, wenn der Unterschied gross genug ist.</span></li><li data-target=".sheet .opt.hot" data-at="r"><span>Tipp auf die Rarität, die du in der Hand hältst. Gezählt wird ihr Preis.</span></li><li data-target=".sheet .opt.holo" data-at="r"><span>Seltene Fassungen erkennst du an Prägung, Folie und Rarity-Symbol.</span></li><li data-target=".sheet .skip" data-at="c"><span><strong>Ohne Auswahl weiter:</strong> siehe unten.</span></li></ol><figcaption>Rarity-Tap: Mehrere Raritäten unter einem Code</figcaption></figure>
 <p>Was ohne Auswahl passiert:</p>
 <ul>
-<li><strong>Yu-Gi-Oh!:</strong> Es zählt die günstigste Rarität. So landet nie eine Karte aus Versehen zu teuer auf <span class="pile g">Einzeln</span>.</li>
-<li><strong>Pokémon:</strong> Die Karte wird als <strong>prüfen</strong> markiert, vorläufig mit dem günstigsten Preis. In der <a class="xref" href="/docs/sessions/">Sitzung</a> wählst du dann die richtige.</li>
+<li><strong>Yu-Gi-Oh!:</strong> Es zählt die günstigste Rarität. So landet nie eine Karte aus Versehen zu teuer auf <span class="pile g">Einzeln</span>. Gibt es unter einem Code 4 oder mehr Raritäten (etwa Rarity Collection), zeigt SortUp immer einen Hinweis.</li>
+<li><strong>Pokémon:</strong> Die Karte wird als <strong>prüfen</strong> markiert, vorläufig mit dem günstigsten Preis, und kommt auf <span class="pile g">Einzeln</span>. Liest der Scanner sie danach doch noch eindeutig, korrigiert er den Eintrag selbst. Sonst wählst du in der <a class="xref" href="/docs/sessions/">Sitzung</a> die richtige.</li>
 </ul>
 <p>Lieber schneller? Schalte <strong>Rarität abfragen</strong> aus und korrigiere am Schluss in der Sitzung: Eintrag antippen, echte Rarität wählen.</p>
 <h2 id="genau-hinschauen"><a class="anc" href="#genau-hinschauen" aria-hidden="true">#</a>«Genau hinschauen»</h2>
 <p>Ist ein anderer Druck derselben Karte deutlich mehr wert, etwa ein altes Set, eine 1st Edition oder eine andere Rarität, markiert SortUp die Karte mit <strong>GENAU HINSCHAUEN</strong> und zeigt, bis wie viel sie wert sein könnte. Prüfe dann Set, Edition, Rarität und Zustand. Ab welcher Spanne gewarnt wird, stellst du in den Einstellungen ein (Standard: CHF 10.00).</p>
 <h2 id="sonderfaelle"><a class="anc" href="#sonderfaelle" aria-hidden="true">#</a>Sonderfälle</h2>
 <ul>
-<li><strong>Japanische Karten und Spezialdrucke</strong> werden bewertet, sofern sie in den Kartendaten stehen. Sonst grau, «Preis fehlt».</li>
-<li><strong>Reverse Holo, 1st Edition und ähnliche Varianten</strong> sieht die Kamera nicht. Es zählt der Standardpreis. Wäre die Variante <span class="pile g">Einzeln</span> wert, warnt der <a class="xref" href="/docs/scanner/">Scanner</a>. In der Sitzung wählst du die Variante von Hand.</li>
+<li><strong>Japanische Karten und Spezialdrucke</strong> werden bewertet, sofern sie in den Kartendaten stehen. Sonst «Preis fehlt» und <strong>prüfen</strong>.</li>
+<li><strong>Reverse Holo, 1st Edition und ähnliche Varianten</strong> sieht die Kamera nicht. Es zählt der Standardpreis. Wäre die Variante <span class="pile g">Einzeln</span> wert, warnt der Scanner. In der Sitzung wählst du die Variante von Hand.</li>
 <li><strong>Zustand</strong> (Near Mint, Played …) sieht die App nicht. Die Preise gelten für gut erhaltene Karten.</li>
 </ul>
 <h2 id="waehrung-und-wechselkurse"><a class="anc" href="#waehrung-und-wechselkurse" aria-hidden="true">#</a>Währung und Wechselkurse</h2>

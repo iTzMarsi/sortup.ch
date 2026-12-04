@@ -33,7 +33,8 @@ lead: Something stuck? Don’t worry, most problems are solved in a minute. And 
 ## The price is wrong or missing
 
 - **Check the rarity:** if there are several rarities under the code and you didn’t choose one, the cheapest counts. Tap it in the session and choose the right one.
-- **Price missing:** the card is grey in bulk. Please look it up on Cardmarket.
+- **Price missing:** the card is marked «check» and belongs on [[g]]. Please look it up on Cardmarket.
+- **«Price uncertain»:** there were no sales, only offers. The price is the cheapest offer.
 - **Old prices:** under **Settings › Card data** you see how old the prices are. **Update** fetches new ones. Older sessions can be **revalued**.
 
 More under [Piles & prices](../piles/).

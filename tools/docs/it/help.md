@@ -33,7 +33,8 @@ lead: Qualcosa non va? Niente paura, la maggior parte dei problemi si risolve in
 ## Il prezzo è sbagliato o manca
 
 - **Controlla la rarità:** se sotto il codice ci sono più rarità e non ne hai scelta nessuna, conta la più economica. Toccala nella sessione e scegli quella giusta.
-- **Prezzo mancante:** la carta è grigia nel bulk. Controllala su Cardmarket.
+- **Prezzo mancante:** la carta è segnata «da verificare» e va su [[g]]. Controllala su Cardmarket.
+- **«Prezzo incerto»:** non ci sono state vendite, solo offerte. Il prezzo è l’offerta più economica.
 - **Prezzi vecchi:** in **Impostazioni › Dati delle carte** vedi di quando sono i prezzi. **Aggiorna** ne carica di nuovi. Le sessioni vecchie si possono **rivalutare**.
 
 Di più in [Pile e prezzi](../piles/).

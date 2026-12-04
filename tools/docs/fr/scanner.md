@@ -42,13 +42,15 @@ Pose le téléphone sur un trépied ou une pile de livres et fais simplement gli
 
 ### Yu-Gi-Oh!
 
-SortUp lit le **code de set**. La langue ne joue aucun rôle : `LOB-DE001`, `LOB-FR001` et `LOB-G001` mènent à la même entrée. Le **G** est le code de langue des toutes premières impressions allemandes, à la place de DE. Les codes sans code de langue comme `LOB001` fonctionnent aussi.
+SortUp lit le **code de set**. La langue ne joue aucun rôle : `LOB-DE001`, `LOB-FR001` et `LOB-G001` mènent à la même entrée. Le **G** est le code de langue des toutes premières impressions allemandes, à la place de DE. Les codes sans code de langue comme `LOB001` fonctionnent aussi. Dans le CSV, la langue lue figure malgré tout dans sa propre colonne.
+
+Les cartes sombres (Xyz, Link, pièges), SortUp les relit une deuxième fois avec plus de contraste et en clair sur foncé s’il n’a pas trouvé de code après une demi-seconde. Le résultat s’affiche dans une barre étroite en bas, pour que la carte reste visible.
 
 ### Pokémon
 
 SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV2a 201/165` sur les cartes japonaises. Les cartes plus anciennes sans code de set lisible sont reconnues par le nom, les PV et l’attaque. Pour cela, **toute la carte doit être dans le cadre**.
 
-Si plusieurs cartes correspondent et qu’elles vont dans des piles différentes, un **choix** apparaît en bas avec numéro, set et indications comme « Full Art » ou « Reverse ». Si le scanner lit quand même le numéro, il choisit tout seul. Avec **Vérifier plus tard**, la carte est marquée « à vérifier », avec l’option la moins chère comme valeur provisoire.
+Si plusieurs cartes correspondent et qu’elles vont dans des piles différentes, un **choix** apparaît en bas avec numéro, set et indications comme « Full Art » ou « Reverse ». Si le scanner lit quand même le numéro, il choisit tout seul. Avec **Vérifier plus tard**, la carte est marquée « à vérifier », avec l’option la moins chère comme valeur provisoire. Pose-la sur [[g]]. Si le scanner lit ensuite la carte clairement, il remplace l’entrée jusqu’à ce que tu retires la carte.
 
 :::say info
 **Scanner les Pokémon en 4K** est activé dans les réglages et lit plus nettement les petits numéros des vieilles cartes. Si le téléphone chauffe ou si l’aperçu saccade, désactive-le.
@@ -74,7 +76,8 @@ Avec plusieurs cartes identiques devant toi, retire la carte **un instant** et p
 - **Comptée :** le bord s’allume brièvement dans la couleur de la pile, le compteur en bas saute.
 - **Choix nécessaire :** le bord pulse en bleu.
 - **Non reconnue :** le cadre de la carte devient gris et pointillé. Pose la carte droite, rapproche-toi un peu ou saisis le code.
-- **À vérifier :** un cadre doré signifie regarder de plus près ou vérifier plus tard.
+- **À vérifier :** un cadre gris signifie choix ouvert ou prix manquant. Pose la carte sur [[g]].
+- **Regarde de plus près :** un cadre doré signifie qu’une autre version pourrait valoir plus.
 
 Sous **Réglages › Scanner**, tu peux aussi activer (par défaut : désactivé) :
 

@@ -49,7 +49,7 @@ La nouvelle session est tout de suite active. Pour revenir à une ancienne, util
 - .goalbar | **Quantité visée** avec une prévision du temps restant.
 - .tag-v | **Variantes :** ce code existe en plusieurs raretés. Touche et choisis la vraie.
 - .tag-w | **Regarde de plus près :** une autre impression vaut nettement plus.
-- .tag-g | **Prix manquant :** gris dans le bulk, vérifie à la main.
+- .tag-g | **Prix manquant :** marquée « à vérifier » (physiquement sur Unité), vérifie à la main. « À vérifier » a son propre filtre en haut, avec nombre et valeur.
 - .btns2 .p | **Continuer à scanner ici** rend cette session active et ouvre le scanner.
 :::
 
@@ -81,7 +81,8 @@ La **recherche** dans la barre du bas trouve les cartes par nom ou code de set d
 
 [[pro]] Dans chaque session :
 
-- **Exporter en CSV :** un fichier pour Excel ou Google Sheets avec code de set, nom, rareté, pile, quantité et prix.
+- **Exporter en CSV :** un fichier pour Excel ou Google Sheets avec code de set, nom, rareté, langue lue, pile, « à vérifier », quantité et prix.
+- **Exporter le détail des prix (CSV)** dans le menu : pour chaque carte les valeurs Cardmarket (offre la moins chère, moyennes sur 1, 7 et 30 jours, tendance) et le prix US. Pratique pour recalculer les prix toi-même.
 - **Partager le résumé :** un court texte avec nombre et valeur par pile, pour WhatsApp ou e-mail.
 
 :::say pro

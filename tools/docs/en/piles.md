@@ -14,6 +14,7 @@ lead: Three piles, one rule: the market price decides. Here you’ll find where 
 - The pile depends only on the market price, not on the rarity.
 - SortUp values rather cautiously. Better double-check the exact selling price of a [[g]] card.
 - **TAKE A CLOSER LOOK** means: another version of the card could be worth much more.
+- **Check** means: the card goes on [[g]], because you go through that pile card by card anyway. It isn’t counted in any pile, though.
 
 ## The three piles
 
@@ -22,7 +23,7 @@ lead: Three piles, one rule: the market price decides. Here you’ll find where 
 | [[r]] | below CHF {{red_below}} | Into the bulk box, only sellable as a big lot |
 | [[y]] | CHF {{red_below}} to {{lot_to}} | Sell in a lot or as a playset |
 | [[g]] | from CHF {{green_from}} | List individually or put in the binder |
-| [[u]] | no known price | Goes to bulk, but marked: please check by hand |
+| [[u]] | choice open or no known price | Put it on [[g]] and check it there by hand. Own count, not counted in any pile |
 
 An expensive Secret Rare lands on [[g]] because its price says so. An old Secret Rare with a low resale value lands on [[r]] or [[y]], and that is right too.
 
@@ -45,11 +46,13 @@ Dealers often set the [[g]] threshold higher, for example CHF 2.00, because list
 
 ## Where the prices come from
 
-SortUp only uses public data. The price is an **average of recent sales and offers** on Cardmarket.
+SortUp only uses public data. The price is the **average of sales over the last 7 days** on Cardmarket, for a card in good condition. A short price spike doesn’t count: if the week is more than three times the 30-day average, the 30-day average applies. If there are no sales at all, SortUp takes the cheapest offer and adds «Price uncertain».
 
-- **Pokémon:** price per print.
-- **Yu-Gi-Oh!:** price of the cheapest version of the card. Higher rarities under the same set code get a higher price when YGOPRODeck’s card data knows one.
-- **No price:** the card goes to bulk, marked grey.
+The scanner shows for example **≈ CHF 0.45 · from 0.03**: first the price used for sorting, then the cheapest offer.
+
+- **Pokémon:** price per print. Reverse Holo and holo-only prints have their own price.
+- **Yu-Gi-Oh!:** the public data knows the card, not the print. So the Cardmarket price of the cheapest version only applies to the cheapest print. More expensive prints such as Gold, Starlight or Secret Rare are valued by SortUp from the US price of exactly that print, converted and cautiously reduced.
+- **No price:** the card is marked **check** and goes on [[g]].
 
 ## Rarity tap
 
@@ -64,8 +67,8 @@ Some set codes exist in several rarities with very different prices. If the pric
 
 What happens without a choice:
 
-- **Yu-Gi-Oh!:** the cheapest rarity counts. That way no card lands on [[g]] too expensive by accident.
-- **Pokémon:** the card is marked **check**, provisionally with the cheapest price. In the session you then pick the right one.
+- **Yu-Gi-Oh!:** the cheapest rarity counts. That way no card lands on [[g]] too expensive by accident. With 4 or more rarities under one code (such as Rarity Collection), SortUp always shows a hint.
+- **Pokémon:** the card is marked **check**, provisionally with the cheapest price, and goes on [[g]]. If the scanner then reads it clearly after all, it corrects the entry itself. Otherwise you pick the right one in the session.
 
 Want to be faster? Switch off **Ask for rarity** and correct at the end in the session: tap the entry, choose the real rarity.
 
@@ -75,7 +78,7 @@ If another print of the same card is worth clearly more, for example an old set,
 
 ## Special cases
 
-- **Japanese cards and special prints** are valued if they are in the card data. Otherwise grey, «Price missing».
+- **Japanese cards and special prints** are valued if they are in the card data. Otherwise «Price missing» and **check**.
 - **Reverse Holo, 1st Edition and similar variants** can’t be seen by the camera. The standard price counts. If the variant would be worth [[g]], the scanner warns you. In the session you pick the variant by hand.
 - **Condition** (Near Mint, Played …) can’t be seen by the app. Prices apply to cards in good condition.
 
