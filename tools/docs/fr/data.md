@@ -5,61 +5,65 @@ icon: truhe
 mood: idle
 mood2: happy
 card: Ce qui reste sur ton téléphone, sauvegarde, changement de téléphone, langue et tous les réglages.
-desc: Confidentialité et réglages dans SortUp : pas de compte, caméra uniquement sur l’appareil, sauvegarde sous forme de fichier pour changer de téléphone, choix de la langue et vue d’ensemble des réglages.
-lead: Un dragon ne cède jamais son trésor. Tes données non plus. Voici ce que SortUp enregistre, comment sauvegarder tes sessions et tout ce que tu peux régler.
+desc: Confidentialité et réglages dans SortUp : pas de compte, caméra uniquement sur l’appareil, sauvegarde du téléphone et sauvegarde en fichier pour changer de téléphone, langue et tous les réglages en un coup d’œil.
+lead: Un dragon ne lâche pas son trésor. Tes données non plus. Ici, tu vois ce que SortUp enregistre, comment sauvegarder tes sessions et tout ce que tu peux régler.
 ---
+
+**En un coup d’œil**
+
+- Pas de compte, pas de pistage. Ta collection reste sur ton téléphone.
+- Pour tout le monde, les sessions font partie de la sauvegarde normale du téléphone. La sauvegarde en fichier est incluse dès [[pro]].
+- Restaurer fonctionne pour tout le monde, aussi en gratuit.
 
 ## Ce qui reste sur ton téléphone
 
-- **Pas de compte, pas de suivi.** Aucune inscription nécessaire. Sessions, progression et réglages restent uniquement sur ton appareil.
+- **Pas de compte.** Sessions, progression et réglages sont uniquement sur ton appareil.
 - **La caméra reste sur l’appareil.** La reconnaissance de texte fonctionne hors ligne. Aucune image n’est enregistrée ni envoyée.
-- **Ce que SortUp télécharge :** données de cartes, prix et taux de change. Rien sur toi ou ta collection n’est envoyé.
-- **L’exception :** si tu envoies une note via **Donner un feedback**, ton message nous parvient par e-mail, avec la version de l’app, le système (iOS/Android) et la formule, mais sans nom, compte ni identifiant d’appareil. Seulement si tu touches « Envoyer ».
+- **Depuis internet**, SortUp charge seulement les données de cartes, les prix et les taux de change. Rien sur toi ou ta collection n’est envoyé.
+- **Le feedback** ne nous parvient que si tu touches toi-même « Envoyer » : ton message avec la version de l’app, le système et la formule, sans nom, compte ni identifiant d’appareil.
 
 Tous les détails se trouvent dans la [politique de confidentialité](/fr/datenschutz.html).
 
 ## Sauvegarde et changement de téléphone
 
-Tes sessions sont uniquement sur cet appareil. Deux moyens les protègent :
+1. **Automatique, pour tout le monde :** sessions et réglages font partie de la sauvegarde normale de ton téléphone. L’app recharge simplement les données de cartes.
+2. **En fichier :** [[pro]] Sous **Réglages › Sauvegarde › Créer une sauvegarde**, tu enregistres toutes les sessions et tous les modèles dans un fichier. Range-le dans tes fichiers ou dans le cloud.
 
-1. **Automatiquement :** les sessions et les réglages font partie de la sauvegarde normale de ton téléphone. La grosse base de cartes en est exclue, l’app la retélécharge simplement.
-2. **Sous forme de fichier :** [[pro]] Sous **Réglages › Sauvegarde › Créer une sauvegarde**, tu enregistres toutes les sessions et tous les modèles dans un fichier, par exemple `SortUp-Sicherung-2027-01-23.json`. Range-le dans tes fichiers, dans le cloud ou envoie-le-toi.
+**Restaurer** fonctionne pour tout le monde, aussi en gratuit : **Réglages › Sauvegarde › Restaurer une sauvegarde**, choisis le fichier.
 
-**Restaurer** est possible pour tout le monde, même gratuitement : **Réglages › Sauvegarde › Restaurer une sauvegarde**, choisis le fichier, c’est fait.
-
-:::say warn "La restauration remplace tout"
-Une sauvegarde **remplace toutes les sessions et tous les modèles** de cet appareil. C’est irréversible, alors sauvegarde d’abord ce que tu veux garder.
+:::say warn "Restaurer remplace tout"
+Une sauvegarde **remplace toutes les sessions et tous les modèles** sur cet appareil. On ne peut pas revenir en arrière.
 :::
 
 ## Langue
 
-SortUp existe en **allemand, anglais, français et italien**. Au premier lancement, l’app prend la langue de ton téléphone si elle en fait partie, sinon l’anglais. Tu peux changer sous **Réglages › Langue**.
+SortUp existe en **allemand, anglais, français et italien**. L’app démarre dans la langue de ton téléphone, sinon en anglais. Tu changes sous **Réglages › Langue**.
 
-Les noms de cartes, codes de set et raretés restent tels qu’imprimés sur la carte. Ils ne sont jamais traduits.
+Les noms de cartes, codes de set et raretés ne sont jamais traduits.
 
 ## Tous les réglages en un coup d’œil
 
 | Domaine | Réglage | Par défaut |
 |---|---|---|
-| Profil | Nom, objectif hebdo | – / 100 cartes |
+| Profil | Nom, objectif hebdo | – / {{goal_default}} cartes |
 | Affichage | Mode jeu ou mode outil | Mode jeu |
-| Jeux | Yu-Gi-Oh!, Pokémon avec JP, Pokémon en 4K | – |
+| Jeux | Yu-Gi-Oh!, Pokémon avec JP, scanner les Pokémon en 4K | tout activé |
 | Devise | CHF, EUR, USD | CHF |
-| Seuils des piles | Rouge sous, vert dès | CHF 0.30 / 1.00 |
-| Seuils des piles | Demander la rareté à partir d’un écart de | activé, CHF 2.00 |
-| Seuils des piles | « Regarde de plus près » à partir d’un écart de | CHF 10.00 |
+| Seuils des piles | Bulk sous, Unité dès | CHF {{red_below}} / {{green_from}} |
+| Seuils des piles | Demander la rareté à partir d’un écart de | activé, CHF {{rarity_diff}} |
+| Seuils des piles | « Regarde de plus près » à partir d’un écart de | CHF {{warn_span}} |
 | Scanner | Démarrer directement dans le scanner | désactivé |
 | Scanner | Orientation, garder la rotation, tourner toute l’app | normal |
 | Scanner | Vibration par pile | désactivé |
 | Scanner | Son pendant le scan | désactivé |
 | Scanner | Scanner toute l’image, zone de scan | désactivé / normale |
 | Scanner | Vitesse : confirmation rapide, recomptage rapide | désactivé |
-| Mode rachat | Vert %, jaune %, bulk par carte | 40 % / 25 % / CHF 0.01 |
+| Mode rachat | Unité %, Lot %, bulk par carte | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Données de cartes | Mettre à jour automatiquement | à chaque démarrage |
 | Sauvegarde | Créer, restaurer | – |
 
 ## Aide et feedback
 
 - **Revoir l’intro de Hortli :** l’introduction est disponible à tout moment sous **Profil**.
-- **Donner un feedback** (sous **Profil**) : des étoiles et un court message directement pour nous. Nous lisons tout.
+- **Donner un feedback** (sous **Profil**) : des étoiles et un court message directement pour nous.
 - **À propos, confidentialité & sources :** textes juridiques, sources de données et licences open source.

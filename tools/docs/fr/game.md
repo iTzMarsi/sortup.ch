@@ -4,10 +4,16 @@ nav: Hortli & mode jeu
 icon: pokal
 mood: happy
 mood2: excited
-card: XP, niveaux, rangs, objectif hebdo, flamme et 17 badges. Ou tout simple en mode outil.
-desc: Le mode jeu de SortUp : XP par carte, combos, niveaux et rangs de collectionneur, objectif hebdo avec série et bouclier de série, les 17 badges – et le mode outil sans mascotte.
+card: XP, niveaux, rangs, objectif hebdo, flamme et {{badges}} badges. Ou tout simple en mode outil.
+desc: Le mode jeu de SortUp : XP par carte, combos, niveaux et rangs de collectionneur, objectif hebdo avec série et bouclier de série, les {{badges}} badges et le mode outil sans mascotte.
 lead: Trier peut ressembler à monter de niveau. Chaque carte donne de l’XP, les combos récompensent la vitesse et ton objectif hebdo entretient la flamme. Et si c’est trop coloré pour toi : un interrupteur, et je disparais.
 ---
+
+**En un coup d’œil**
+
+- Chaque carte rapporte de l’XP, plus elle vaut, plus tu en gagnes.
+- Atteins ton objectif hebdo et ta flamme grandit. Si tu rates une semaine, un bouclier de série intervient.
+- Pas pour toi ? Le **mode outil** enlève tout l’aspect ludique.
 
 ## Ton trésor sur la page d’accueil
 
@@ -26,17 +32,17 @@ Chaque carte scannée rapporte des points d’expérience :
 
 | Quoi | XP |
 |---|---|
-| Carte [[r]] | 1 |
-| Carte [[y]] | 3 |
-| Carte [[g]] | 10 |
-| Carte d’une valeur dès CHF 10 | +15 bonus |
-| Combo dès la 10e carte | +2 par carte |
+| Carte [[r]] | {{xp_bulk}} |
+| Carte [[y]] | {{xp_lot}} |
+| Carte [[g]] | {{xp_single}} |
+| Carte d’une valeur dès CHF {{xp_bonus_chf}} | +{{xp_bonus}} bonus |
+| Combo dès la {{combo_from}}e carte | +{{xp_combo}} par carte |
 
-Un **combo** se forme quand tu scannes en rythme, avec au plus 10 secondes d’écart. Le badge « Combo ×3 » dans le scanner montre depuis combien de temps tu tiens le rythme.
+Un **combo** se forme quand tu scannes sans pause, au plus {{combo_gap_s}} secondes entre deux cartes. « Combo ×3 » dans le scanner compte avec toi.
 
 ## Niveaux et rangs
 
-L’XP te fait monter de niveau. Chaque niveau demande un peu plus d’XP que le précédent. À certains niveaux, tu obtiens un nouveau rang de collectionneur :
+Avec l’XP, tu montes de niveau et reçois de nouveaux rangs de collectionneur :
 
 | Dès le niveau | Rang |
 |---|---|
@@ -50,9 +56,7 @@ L’XP te fait monter de niveau. Chaque niveau demande un peu plus d’XP que le
 
 ## Objectif hebdo, flamme et bouclier de série
 
-Une semaine (du lundi au dimanche) compte quand tu atteins ton **objectif hebdo**. Chaque semaine réussie d’affilée fait grandir ta **flamme**. Peu importe quand tu scannes dans la semaine.
-
-Si tu rates une semaine, un **bouclier de série** intervient et sauve ta flamme. Tu peux en avoir jusqu’à **2**, et tu en reçois un nouveau toutes les 4 semaines de série.
+Atteins ton **objectif hebdo** (du lundi au dimanche) et ta **flamme** grandit d’une semaine. Si tu rates une semaine, un **bouclier de série** la sauve. Tu peux en avoir jusqu’à **2**, et tu en reçois un nouveau toutes les 4 semaines d’affilée.
 
 :::screen badges "Profil : rang, flamme et badges"
 - .rank | **Rang et niveau** avec l’XP jusqu’au niveau suivant.
@@ -61,7 +65,7 @@ Si tu rates une semaine, un **bouclier de série** intervient et sauve ta flamme
 - .badge.lock | Encore verrouillé. Pour beaucoup, tu vois ta progression.
 :::
 
-## Les 17 badges
+## Les {{badges}} badges
 
 | Badge | Rareté | Comment l’obtenir |
 |---|---|---|
@@ -89,6 +93,4 @@ L’oiseau de nuit, c’est mon badge préféré. Mais dors quand même assez, l
 
 ## Mode outil
 
-Tu préfères la sobriété ? En **mode outil**, la mascotte, l’XP, les séries et les effets disparaissent. Toutes les fonctions restent les mêmes, et l’XP et la série continuent de compter en arrière-plan. Tu peux revenir en arrière à tout moment.
-
-Pour changer : **Profil › Affichage** ou dans les **réglages**. L’app te pose aussi la question au premier lancement.
+En **mode outil**, la mascotte, l’XP, les séries et les effets disparaissent, toutes les fonctions restent. Tu changes à tout moment sous **Réglages › Affichage**, et dès le premier lancement.

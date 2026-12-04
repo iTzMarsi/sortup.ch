@@ -4,49 +4,50 @@ nav: Modalità acquisto
 icon: ankauf
 mood: wow
 mood2: happy
-card: Per negozianti: scansiona la collezione, l’offerta è pronta. Quote per pila, export.
-desc: La modalità acquisto di SortUp Business: valutare collezioni in pochi minuti, un’offerta basata su una percentuale del valore singolo per le carte verdi e gialle più un forfait per il bulk, valori predefiniti, export e condivisione.
-lead: Qualcuno è al bancone con una scatola? Scansiona la collezione e SortUp calcola quanto puoi offrire. Equo, trasparente e in minuti invece che in ore.
+card: Per commercianti: scansiona la collezione, l’importo è pronto. Quote per pila, modelli, export.
+desc: La modalità acquisto di SortUp Business: valutare collezioni in pochi minuti, una proposta in percentuale del valore singolo per Singola e Lotto più un forfait per carta bulk, valori predefiniti, modelli ed export.
+lead: Qualcuno è al bancone con una scatola? Scansiona la collezione e SortUp ti propone un importo. Trasparente, e in minuti invece che in ore.
 ---
+
+**In breve**
+
+- [[biz]] Un tipo di sessione a sé: scansioni come sempre, SortUp calcola un importo in parallelo.
+- SortUp propone solo un importo. L’offerta la fai tu.
+- Quote regolabili per sessione, valori predefiniti nelle impostazioni, salvabili come modello.
 
 ## Come funziona
 
-[[biz]] La modalità acquisto è un tipo di sessione a sé. Scansioni come sempre, ma SortUp calcola anche un’**offerta**:
+L’importo proposto è fatto di tre parti che si sommano:
 
-**Offerta** = x % del valore singolo delle carte [[g]] + y % del valore singolo delle carte [[y]] + un forfait per carta [[r]]
-
-| Pila | Predefinito | Perché |
+| Pila | Predefinito | Calcolo |
 |---|---|---|
-| [[g]] | 40 % del valore singolo | Devi mettere in vendita, vendere e spedire singolarmente |
-| [[y]] | 25 % del valore singolo | Vendere a lotti richiede più tempo |
-| [[r]] | CHF 0.01 per carta | Il bulk è volume, quasi senza margine |
+| [[g]] | {{buy_single_pct}} % | del valore singolo di queste carte |
+| [[y]] | {{buy_lot_pct}} % | del valore singolo di queste carte |
+| [[r]] | CHF {{buy_bulk_chf}} | forfait per carta, in aggiunta alle percentuali sopra |
 
-:::screen offer "Offerta d’acquisto per una collezione"
+:::screen offer "Importo d’acquisto proposto per una collezione"
 - .biz | L’acquisto è incluso in **Business**.
-- .offer-row | Per pila: numero di carte, valore singolo e la tua percentuale.
-- c:.offer | **La tua offerta**, con numero di carte e valore di mercato totale.
-- .btns2 | **Esporta** come CSV o **condividi** il riepilogo.
+- .offer-row | Per pila: numero, valore singolo e la tua percentuale.
+- c:.offer | **Importo proposto**, con numero di carte e valore di mercato.
+- .btns2 | **Esporta CSV** o **condividi** il riepilogo.
 :::
 
 ## Avviare un acquisto
 
-1. Nella pagina iniziale tocca **Nuovo acquisto**, oppure crea una nuova sessione di tipo **Acquisto**.
-2. Un nome, ad esempio «Collezione Huber».
-3. Scansiona. L’offerta cresce in diretta.
-4. Alla fine mostra o condividi l’offerta.
+1. Nella pagina iniziale **Nuovo acquisto**, o una nuova sessione di tipo **Acquisto**.
+2. Nome, per esempio «Collezione Huber».
+3. Scansiona. L’importo cresce in diretta.
 
-Puoi regolare le quote **per sessione**, ad esempio se una collezione è in condizioni particolarmente buone. I valori predefiniti per i nuovi acquisti si impostano in **Impostazioni › Modalità acquisto**.
+**Regolare le quote:** per sessione, per esempio per una collezione in condizioni particolarmente buone. I valori predefiniti per i nuovi acquisti sono in **Impostazioni › Modalità acquisto**. Se lavori con quote diverse, per esempio per i clienti abituali, salva una sessione con **Salva come modello**. Il modello ricorda le quote.
 
 :::say tip "La trasparenza paga"
-Mostra il riepilogo al venditore: tante carte, tanto valore di mercato, tanta offerta. Chi vede come si calcola accetta più volentieri un’offerta equa.
+Mostra il riepilogo a chi vende: tante carte, tanto valore di mercato. Chi vede come si calcola accetta più volentieri un’offerta giusta.
 :::
 
 ## Da controllare prima di comprare
 
-- Guarda a mano le carte con **GUARDA MEGLIO** e le **varianti**. Spesso il valore si nasconde lì.
-- **Prezzo mancante** non vuol dire senza valore. Controlla velocemente le stampe giapponesi o rare su Cardmarket.
+- Guarda a mano le carte con **GUARDA MEGLIO** e le **varianti**. Spesso è lì che si nasconde il valore.
+- **Prezzo mancante** non significa senza valore. Controlla velocemente su Cardmarket le stampe giapponesi o rare.
 - L’app non vede la **condizione**. Le carte giocate valgono meno.
 
-:::say info
-SortUp è uno strumento a supporto della tua valutazione. L’offerta, alla fine, la fai tu. I prezzi sono indicativi e senza garanzia.
-:::
+I prezzi sono indicativi e senza garanzia.

@@ -5,28 +5,35 @@ icon: krone
 mood: excited
 mood2: wink
 card: Free, Pro or Business. What’s included, promo codes and restoring purchases.
-desc: SortUp Free, Pro and Business compared: 100 free scans every 7 days, subscriptions per week, month or year, redeeming promo codes, restoring purchases and cancelling.
-lead: You start for free and can do real sorting with it. If you scan a lot, need many sessions or buy collections, level up to Pro or Business.
+desc: SortUp Free, Pro and Business compared: {{free_scans}} free scans every 7 days, subscriptions per week, month or year, redeeming promo codes, restoring purchases, cancelling and refunds.
+lead: You start for free and can really sort with it. Anyone who scans more, needs many sessions or buys collections switches to Pro or Business.
 ---
+
+**At a glance**
+
+- Free: {{free_scans}} scans every 7 days and {{free_sessions}} sessions.
+- Pro and Business come as weekly, monthly or yearly subscriptions, paid through Apple or Google.
+- Cancelling and refunds go through your store.
 
 ## The plans compared
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
-| Scans | 100 every 7 days | unlimited | unlimited |
-| Sessions | 2 at a time | unlimited, with history | unlimited, with history |
-| Basic sorting features, rarity tap | ✓ | ✓ | ✓ |
+| Scans | {{free_scans}} every 7 days | unlimited | unlimited |
+| Sessions | {{free_sessions}} | unlimited | unlimited |
+| Sorting, rarity tap, pack opening | ✓ | ✓ | ✓ |
 | Game mode, badges | ✓ | ✓ | ✓ |
-| Pack analysis across all openings | – | ✓ | ✓ |
 | Text and CSV export | – | ✓ | ✓ |
 | Backup as a file | – | ✓ | ✓ |
-| Buy mode with offer | – | – | ✓ |
+| Buy mode | – | – | ✓ |
 | Priority support | – | – | ✓ |
 
-Pro and Business come as a **weekly, monthly or yearly subscription**. You’ll see the prices in the app and in the store. We’ll announce them at launch.
+**Priority support** means: we answer questions and requests from Business customers first.
+
+You’ll see the prices in the app and in the store. We’ll announce them at launch.
 
 :::screen plans "Plans in the app"
-- c:.segs.per | Choose the period: week, month or year.
+- c:.segs.per | Choose the term: week, month or year.
 - .plan.pro | **Pro** for everyone who sorts a lot.
 - .plan.biz2 | **Business** for dealers: everything in Pro plus buying.
 - .plan.free | Your current plan.
@@ -35,38 +42,35 @@ Pro and Business come as a **weekly, monthly or yearly subscription**. You’ll 
 
 ## How the free scans count
 
-You get **100 scans per 7 days**. The window starts with your first scan and runs for 7 days. After that you get 100 again. The home screen shows how many are left and when new ones arrive.
-
-Cards added by hand («+» in the session) **don’t** count as a scan.
+You have **{{free_scans}} scans per 7 days**, counted from your first scan. The home screen shows how many are left and when new ones come. Cards added by hand don’t count as scans.
 
 ## Subscribe
 
-1. Tap **Upgrade** (home screen, profile or when you reach a limit).
-2. Choose the plan and period.
+1. Tap **Upgrade**, on the home screen, in the profile or when you hit a limit.
+2. Choose plan and term.
 3. Confirm in Apple’s or Google’s window.
 
-Payment runs through your **Apple account** or **Google account**. Subscriptions renew automatically unless you cancel at least 24 hours before they expire.
+Payment goes through your **Apple Account** or **Google account**. Subscriptions renew automatically unless you cancel at least 24 hours before they end.
 
 ## Redeem a promo code
 
-You may get a **promo code** from us or at a fair. It starts your subscription with a free period, for example one week. After that it continues as a paid subscription unless you cancel before.
+You may get a **promo code** at a fair or from us. It starts your subscription with a free week, after which it continues as a paid subscription unless you cancel before.
 
-- **In the app:** **Profile › Redeem code**, then confirm the code in Apple’s or Google’s window.
-- **Via QR code:** the code leads to [sortup.ch/redeem](/redeem/?lang=en). There you copy it with one tap and jump straight to redeeming.
+Redeem it under **Profile › Redeem code**. You confirm in Apple’s or Google’s window.
 
 ## Restore purchases
 
-New phone or reinstalled the app? Tap **Restore purchases**. SortUp checks with the store and unlocks your subscription again. Sign in with the same Apple account or Google account you used to buy.
+New phone or reinstalled the app? Tap **Restore purchases**, with the same Apple Account or Google account as for the purchase.
 
 :::say info "Offline at a fair?"
-Your subscription stays valid for **7 days without internet** after the store last confirmed it. No Wi-Fi in the hall is no problem.
+Your subscription stays valid for **{{offline_days}} days without internet** after the store last confirmed it.
 :::
 
 ## Manage or cancel your subscription
 
-You can cancel and manage at any time in your store’s **subscription settings**:
+You can cancel at any time in your store’s subscription settings. In the app, **Manage subscription** takes you straight there.
 
 - **iPhone:** Settings › [your name] › Subscriptions
 - **Android:** Google Play › Profile › Payments & subscriptions › Subscriptions
 
-In the app, **Manage subscription** takes you straight there.
+**Refunds** also go through Apple or Google, under their rules. We can’t reverse payments ourselves.

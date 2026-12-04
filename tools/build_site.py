@@ -50,13 +50,13 @@ from build_legal import switcher, LSW_CSS  # noqa: E402  (gleicher Sprach-Umscha
 
 META = {
     "de": dict(
-        title="SortUp – Sammelkarten blitzschnell nach Wert sortieren",
+        title="SortUp: Sammelkarten blitzschnell nach Wert sortieren",
         desc="Handy über die Karte halten, SortUp liest Set-Code oder Kartennummer und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Deine Sammlung bleibt auf deinem Handy.",
-        og_title="SortUp – Sortier deinen Hort. Blitzschnell.",
+        og_title="SortUp: Sortier deinen Hort. Blitzschnell.",
         og_desc="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Start im Januar 2027, jetzt auf die Warteliste.",
         og_alt="SortUp: Hortli, der kleine Hort-Drache, neben dem Scanner mit dem Ergebnis «Einzeln»",
         app_desc="App zum Vorsortieren von Sammelkarten: Die Kamera liest Set-Code oder Kartennummer, SortUp kennt den Marktpreis und zeigt sofort den Stapel Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG, offline, ohne Konto.",
-        features=["Dauerscan ohne Antippen", "Drei Stapel nach Wert: Bulk, Lot, Einzeln", "Preise in CHF, EUR oder USD", "Sitzungen mit Verlauf und Zielmenge", "Pack-Opening mit Gewinn pro Pack", "Ankaufs-Modus mit Angebot in Sekunden", "CSV-Export", "Spielmodus mit Hortli, XP und Abzeichen", "Läuft offline, kein Konto"],
+        features=["Dauerscan ohne Antippen", "Drei Stapel nach Wert: Bulk, Lot, Einzeln", "Preise in CHF, EUR oder USD", "Sitzungen mit Zielmenge", "Pack-Opening mit Gewinn pro Pack", "Ankaufs-Modus mit Angebot in Sekunden", "CSV-Export", "Spielmodus mit Hortli, XP und Abzeichen", "Läuft offline, kein Konto"],
     ),
     "en": dict(
         title="SortUp – Sort trading cards by value in a flash",
@@ -65,7 +65,7 @@ META = {
         og_desc="Sort trading cards by value with your camera: Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon. Launching January 2027 – join the waiting list.",
         og_alt="SortUp: Hortli, the little hoard dragon, next to the scanner showing «Single»",
         app_desc="App for pre-sorting trading cards: the camera reads the set code or card number, SortUp knows the market price and instantly shows the pile – Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon TCG, offline, no account.",
-        features=["Continuous scanning without tapping", "Three piles by value: Bulk, Lot, Single", "Prices in CHF, EUR or USD", "Sessions with history and target quantity", "Pack opening with profit per pack", "Buy mode with an offer in seconds", "CSV export", "Game mode with Hortli, XP and badges", "Works offline, no account"],
+        features=["Continuous scanning without tapping", "Three piles by value: Bulk, Lot, Single", "Prices in CHF, EUR or USD", "Sessions with target quantity", "Pack opening with profit per pack", "Buy mode with an offer in seconds", "CSV export", "Game mode with Hortli, XP and badges", "Works offline, no account"],
     ),
     "fr": dict(
         title="SortUp – Trier ses cartes à collectionner par valeur en un éclair",
@@ -74,7 +74,7 @@ META = {
         og_desc="Trier ses cartes par valeur avec la caméra : Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon. Lancement en janvier 2027 – inscris-toi sur la liste d’attente.",
         og_alt="SortUp : Hortli, le petit dragon gardien de trésor, à côté du scanner affichant «Unité»",
         app_desc="App pour pré-trier ses cartes à collectionner : la caméra lit le code de set ou le numéro, SortUp connaît le prix du marché et affiche aussitôt la pile Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon TCG, hors ligne, sans compte.",
-        features=["Scan continu sans toucher l’écran", "Trois piles selon la valeur : Bulk, Lot, Unité", "Prix en CHF, EUR ou USD", "Sessions avec historique et quantité visée", "Ouverture de packs avec gain par pack", "Mode rachat avec offre en quelques secondes", "Export CSV", "Mode jeu avec Hortli, XP et badges", "Fonctionne hors ligne, sans compte"],
+        features=["Scan continu sans toucher l’écran", "Trois piles selon la valeur : Bulk, Lot, Unité", "Prix en CHF, EUR ou USD", "Sessions avec quantité visée", "Ouverture de packs avec gain par pack", "Mode rachat avec offre en quelques secondes", "Export CSV", "Mode jeu avec Hortli, XP et badges", "Fonctionne hors ligne, sans compte"],
     ),
     "it": dict(
         title="SortUp – Ordina le carte collezionabili per valore in un lampo",
@@ -83,7 +83,7 @@ META = {
         og_desc="Smista le carte collezionabili per valore con la fotocamera: Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon. Lancio a gennaio 2027 – iscriviti alla lista d’attesa.",
         og_alt="SortUp: Hortli, il piccolo drago del tesoro, accanto allo scanner con il risultato «Singola»",
         app_desc="App per smistare le carte collezionabili: la fotocamera legge il codice del set o il numero, SortUp conosce il prezzo di mercato e mostra subito la pila Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon TCG, offline, senza account.",
-        features=["Scansione continua senza toccare", "Tre pile per valore: Bulk, Lotto, Singola", "Prezzi in CHF, EUR o USD", "Sessioni con cronologia e quantità obiettivo", "Apertura buste con guadagno per busta", "Modalità acquisto con offerta in pochi secondi", "Esportazione CSV", "Modalità gioco con Hortli, XP e distintivi", "Funziona offline, senza account"],
+        features=["Scansione continua senza toccare", "Tre pile per valore: Bulk, Lotto, Singola", "Prezzi in CHF, EUR o USD", "Sessioni con quantità obiettivo", "Apertura buste con guadagno per busta", "Modalità acquisto con offerta in pochi secondi", "Esportazione CSV", "Modalità gioco con Hortli, XP e distintivi", "Funziona offline, senza account"],
     ),
 }
 SWITCH_LABEL = {"de": "Sprache wählen", "en": "Choose language", "fr": "Choisir la langue", "it": "Scegli la lingua"}
@@ -475,8 +475,20 @@ def link_doc(h, lang, chap, tocs, ui):
     return "".join(out)
 
 
+APP = json.loads((ROOT / "tools" / "app_constants.json").read_text(encoding="utf-8"))
+
+
+def app_values(text):
+    """{{name}} durch Zahlen aus der App ersetzen (tools/app_constants.json, siehe sync_app_constants.py)."""
+    def rep(m):
+        if m.group(1) not in APP:
+            raise SystemExit(f"unbekannter App-Wert: {{{{{m.group(1)}}}}}")
+        return str(APP[m.group(1)])
+    return re.sub(r"\{\{([a-z0-9_]+)\}\}", rep, text)
+
+
 def render_doc(text, lang, ui):
-    meta, body = front(text)
+    meta, body = front(app_values(text))
     body = inline_codes(body, ui)
     body, blocks = render_blocks(body, lang, ui)
     h = md(body, lang)

@@ -4,11 +4,17 @@ nav: Probleme & Tipps
 icon: birne
 mood: thinking
 mood2: sleepy
-card: Karte nicht erkannt, falscher Preis, heisses Handy? Lösungen und ein kleines Glossar.
-desc: Hilfe zu SortUp: Karte wird nicht erkannt, falsche oder doppelte Zählung, Preis fehlt, Handy wird heiss, iPhone stellt nicht scharf, keine Kartendaten, Kauf klappt nicht – plus Glossar zu Bulk, Lot, Playset und Set-Code.
+card: Karte nicht erkannt, falscher Preis, heisses Handy? Lösungen, Ratgeber und Glossar.
+desc: Hilfe zu SortUp: Karte wird nicht erkannt, falsche Zählung, Preis fehlt, Handy wird heiss, Kauf klappt nicht. Dazu Ratgeber: Was sind Yu-Gi-Oh!-Karten wert, lohnt sich Bulk, japanische Pokémon-Karten und ein Glossar.
 lead: Etwas klemmt? Keine Sorge, die meisten Probleme sind in einer Minute gelöst. Und falls nicht, schreib uns.
-moods: thinking, sad, thinking, sad, thinking, sleepy, sad, happy
+moods: thinking, sad, thinking, sad, thinking, sleepy, sad, wow, happy
 ---
+
+**Auf einen Blick**
+
+- Nicht erkannt: Code ins leuchtende Feld, mehr Licht, im Notfall eintippen.
+- Falsch gezählt: **Rückgängig** oder in der Sitzung die Menge ändern.
+- Nicht gelöst? Schreib uns an [support@sortup.ch](mailto:support@sortup.ch).
 
 ## Karte wird nicht erkannt
 
@@ -16,7 +22,7 @@ moods: thinking, sad, thinking, sad, thinking, sleepy, sad, happy
 - **Mehr Licht:** Die Taschenlampe im Scanner hilft bei schummrigem Licht. Spiegelt die Karte, halte das Handy leicht schräg.
 - **Abstand:** Die Karte soll den Rahmen ausfüllen. Ist das Bild unscharf, geh etwas höher.
 - **Spiel prüfen:** Steht oben im Scanner das richtige Spiel? Ein Tipp darauf wechselt zwischen Yu-Gi-Oh! und Pokémon. Pokémon muss in den Einstellungen eingeschaltet sein.
-- **Alte Pokémon-Karten:** Die ganze Karte in den Rahmen. Bei kleinen Nummern hilft **Pokémon in 4K scannen**.
+- **Alte Pokémon-Karten:** Die ganze Karte muss in den Rahmen.
 - **Notlösung:** Code von Hand **eintippen**. Steht der Code gar nicht in der Datenbank, meldet die App «nicht gefunden».
 
 ## Die Karte wurde doppelt oder falsch gezählt
@@ -27,19 +33,20 @@ moods: thinking, sad, thinking, sad, thinking, sleepy, sad, happy
 
 ## Der Preis stimmt nicht oder fehlt
 
-- **Rarität prüfen:** Gibt es unter dem Code mehrere Raritäten, zählt ohne Auswahl die günstigste. In der Sitzung antippen und die echte wählen.
-- **Preis fehlt:** Die Karte ist grau im Bulk. Bitte auf Cardmarket nachschauen.
+- **Rarität prüfen:** Gibt es unter dem Code mehrere Raritäten und du hast keine gewählt, zählt die günstigste. In der Sitzung antippen und die richtige wählen.
+- **Preis fehlt:** Die Karte ist als «prüfen» markiert und gehört auf [[g]]. Bitte auf Cardmarket nachschauen.
+- **«Preis unsicher»:** Es gab keine Verkäufe, nur Angebote. Der Preis ist das günstigste Angebot.
 - **Alte Preise:** Unter **Einstellungen › Kartendaten** siehst du, von wann die Preise sind. Mit **Aktualisieren** holst du neue. Ältere Sitzungen kannst du **neu bewerten**.
 
 Mehr dazu unter [Stapel & Preise](../piles/).
 
 ## Das Handy wird heiss
 
-Dauerscannen fordert Kamera und Prozessor. Wird das Handy warm, spart der Scanner Energie und wird etwas langsamer. Ist es heiss, **schliess den Scanner für 2 bis 3 Minuten**. Hilft auch: Handy aus der Hülle nehmen, nicht in der prallen Sonne scannen und **Pokémon in 4K** ausschalten.
+**Schliess den Scanner für 2 bis 3 Minuten.** Hilft auch: Handy aus der Hülle nehmen, nicht in der prallen Sonne scannen und **Pokémon in 4K scannen** ausschalten.
 
 ## Das iPhone stellt nicht scharf
 
-Neuere iPhones mit grosser Hauptkamera stellen erst ab einigen Zentimetern Abstand scharf. SortUp schaltet dafür den **2×-Zoom** automatisch ein. Halte das iPhone einfach etwas höher, die App zeigt dir den passenden Abstand an.
+Neuere iPhones stellen erst ab einigen Zentimetern Abstand scharf. Halte das iPhone etwas höher, die App zeigt dir den passenden Abstand an.
 
 ## «Keine Kartendaten»
 
@@ -51,6 +58,32 @@ Die App braucht einmal Internet, um die Kartendatenbank zu laden. Verbinde dich 
 - Abo schon gekauft, aber nicht aktiv? **Käufe wiederherstellen** tippen, mit demselben Konto wie beim Kauf.
 - Mehr dazu unter [Stufen & Abos](../plans/).
 
+## Ratgeber: Sammelkarten bewerten und verkaufen
+
+### Wo steht der Set-Code auf einer Karte?
+
+Bei Yu-Gi-Oh! rechts direkt unter dem Bild, zum Beispiel `LOB-DE001`: zuerst das Set, dann die Sprache, dann die Nummer. Bei Pokémon stehen Set-Kürzel und Nummer unten links, zum Beispiel `SVI DE 081/198`. Ganz alte Karten haben teils keinen Set-Code.
+
+### Was sind meine Yu-Gi-Oh!-Karten wert?
+
+Der Wert hängt am genauen Druck: Set, Rarität, Edition und Zustand. Von Hand suchst du den Set-Code auf Cardmarket und vergleichst aktuelle Angebote und Verkäufe. Bei vielen Karten geht es mit SortUp schneller: Code scannen, Stapel ablesen. Teure Funde schaust du danach einzeln nach.
+
+### Sind japanische Pokémon-Karten mehr wert?
+
+Nicht automatisch. Viele japanische Karten sind günstiger als die westliche Fassung, einzelne Drucke wie besondere Illustrationen oder Promos sind dagegen sehr gefragt. Es zählt der Preis genau dieses Drucks. SortUp erkennt japanische Karten am Code unten links.
+
+### Lohnt es sich, Bulk zu verkaufen?
+
+Einzeln kaum, in der Masse schon. Bulk geht meist als grosses Lot nach Stückzahl weg, an Händler, auf Flohmärkten oder online. Vorher die wertvollen Karten heraussortieren, damit keine Perle im Bulk landet. Genau dafür sind die drei Stapel da.
+
+### Wie sortiere ich eine grosse Sammlung am schnellsten?
+
+Zuerst nach Wert, nicht nach Set. Drei Stapel reichen: Bulk, Lot und Einzeln. Leg das Handy auf ein Stativ und schieb die Karten darunter durch, wie unter [Scannen](../scanner/#so-haeltst-du-das-handy) beschrieben. Erst die wenigen wertvollen Karten ordnest du danach genauer, etwa nach Set oder für den Binder.
+
+### Wie schnell geht das Scannen?
+
+Eine Karte ist in unter einer Sekunde erkannt. Mit etwas Übung schaffst du rund 20 Karten pro Minute. Dein Tempo siehst du live im Scanner.
+
 ## Glossar
 
 | Begriff | Bedeutung |
@@ -61,9 +94,11 @@ Die App braucht einmal Internet, um die Kartendatenbank zu laden. Verbinde dich 
 | **Set-Code** | Der Code auf der Karte, zum Beispiel `LOB-DE001`: Set, Sprache, Nummer |
 | **Rarität** | Seltenheit des Drucks: Common, Rare, Super, Ultra, Secret, Starlight … |
 | **1st Edition** | Erstauflage eines Sets, oft mehr wert |
-| **Cardmarket** | Grösster europäischer Marktplatz für Sammelkarten, Quelle der Preise |
-| **Median** | Der mittlere Wert: Die Hälfte der Karten ist mehr wert, die Hälfte weniger |
+| **Cardmarket** | Grosser europäischer Marktplatz für Sammelkarten, Quelle der öffentlichen Preisdaten |
+| **Display** | Eine Box mit mehreren versiegelten Packs, meist 24 oder 36 |
+| **Grüne Hits** | Karten aus einem Opening, die auf dem Stapel Einzeln landen |
+| **Einsatz zurück** | Der Marktwert der gezogenen Karten ist mindestens so hoch wie der bezahlte Preis |
 
 :::say tip "Immer noch nicht gelöst?"
-Schreib uns an [support@sortup.ch](mailto:support@sortup.ch) oder nutze **Feedback geben** in der App. Sag uns kurz, welches Handy du hast und was passiert. Wir helfen gern.
+Schreib uns an [support@sortup.ch](mailto:support@sortup.ch) oder nutze **Feedback geben** in der App. Sag uns kurz, welches Handy du hast und was passiert.
 :::

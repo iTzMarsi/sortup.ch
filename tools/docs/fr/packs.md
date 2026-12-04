@@ -4,54 +4,53 @@ nav: Ouverture de packs
 icon: booster
 mood: excited
 mood2: wow
-card: Le display valait-il le coup ? Bénéfice, moy. par pack, top pulls et modèles.
-desc: Évaluer ses ouvertures de packs avec SortUp : saisir le prix payé, scanner les cartes, bénéfice ou perte, moyenne par pack, top pulls, modèles pour boosters, displays et tins, et l’analyse de toutes les ouvertures.
-lead: Boosters, displays, tins : scanne tout ce qui sort. Je calcule si l’ouverture valait le coup et comment elle se situe par rapport aux précédentes.
+card: Le display en valait-il la peine ? Bénéfice, Ø par pack, meilleurs pulls et modèles.
+desc: Évaluer les ouvertures de packs avec SortUp : saisir le prix payé, scanner les cartes, bénéfice ou perte, moyenne par pack, meilleurs pulls, modèles et comparaison de toutes les ouvertures.
+lead: Packs, displays, tins : scanne simplement tout ce qui sort. Je calcule si l’ouverture valait la peine et comment elle se situe par rapport aux précédentes.
 ---
+
+**En un coup d’œil**
+
+- Crée une ouverture de pack, saisis le prix payé, scanne tout. SortUp affiche le bénéfice ou la perte.
+- Scanne pack par pack, ainsi l’analyse par pack est juste aussi.
+- Les valeurs sont des prix du marché des cartes à l’unité, pas un revenu de vente garanti.
 
 ## Démarrer une ouverture
 
-1. Crée une **nouvelle session** et choisis le type **Ouverture de pack**. Depuis la page d’accueil, tu peux aussi passer directement par **Ouvrir un pack**.
+1. Crée une **nouvelle session** de type **ouverture de pack** ou touche **Ouvrir un pack** sur la page d’accueil.
 2. Sous **Données du pack & prix**, saisis :
-   - **Produit / nom**, par exemple « Booster Rage of the Abyss »,
-   - **Catégorie**, par exemple booster, display ou tin,
+   - **Nom**, par exemple « Rage of the Abyss Display »,
+   - **Catégorie**, au choix, par exemple Booster, Display, Tin, Bundle ou Elite Trainer Box,
    - **Nombre de packs** et **cartes par pack**,
-   - **Total payé** dans ta devise.
-3. Ouvre le pack, scanne les cartes. C’est tout.
+   - **Total payé**.
+3. Ouvre le pack, scanne les cartes.
 
-Si tu laisses « Nombre de packs » vide, SortUp l’estime à partir des cartes par pack. Si tu laisses « Payé » vide, aucun bénéfice n’est calculé.
+Sans « Nombre de packs », SortUp l’estime à partir des cartes par pack. Sans « Payé », pas de bénéfice.
 
 ## L’analyse
 
 :::screen pack "Analyse d’une ouverture de pack"
-- .kpi | **Payé** et **valeur marchande** actuelle de toutes les cartes tirées.
-- .profit | **Bénéfice ou perte**, en pourcentage et par rapport à ta moyenne.
-- .mini3 | **Moy. par pack**, **moy. par carte** et la **médiane**. La médiane montre ce que vaut une carte typique.
-- .bars | **Historique** de tes ouvertures. Or pour la meilleure, clair pour l’actuelle.
-- l:.pull | **Top pulls :** tes trois cartes les plus précieuses.
+- .kpi | **Payé** et **valeur de marché** actuelle de toutes les cartes tirées.
+- .profit | **Bénéfice ou perte**, aussi comparé à ta moyenne.
+- .mini3 | **Ø par pack**, **Ø par carte** et la valeur d’une carte typique.
+- .bars | Tes ouvertures précédentes. L’or est la meilleure, le clair l’actuelle.
+- l:.pull | **Meilleurs pulls :** tes trois cartes les plus précieuses.
 :::
 
-SortUp indique aussi combien de **hits verts par pack** tu as tirés, et sous **Valeur par pack** quel pack était le meilleur. C’est estimé d’après l’ordre de scan, donc scanne de préférence pack par pack.
-
-:::say tip "Pour une estimation par pack précise"
-Ouvre un pack, scanne toutes ses cartes, puis passe au suivant. Ainsi SortUp sait quelles cartes vont ensemble, et le « meilleur pack » doré est juste.
-:::
+SortUp montre aussi les [hits verts](../help/#glossaire) par pack et quel pack était le meilleur. Ça marche si tu scannes pack par pack.
 
 ## Modèles
 
-Si tu ouvres souvent le même produit, enregistre-le avec **Enregistrer comme modèle**. Le modèle retient le nom, la catégorie, les cartes par pack et le prix habituel par pack. La prochaine fois, tu démarres en un geste. Si le prix change, tu peux le reprendre avec **Retenir le nouveau prix dans le modèle**.
-
-Tu peux modifier ou supprimer les modèles. Supprimer un modèle ne supprime aucune session.
+Si tu ouvres souvent le même produit, touche **Enregistrer comme modèle**. Le modèle retient nom, catégorie, cartes par pack et le prix habituel par pack. La prochaine fois, tu démarres d’un geste. Si le prix change, reprends-le avec **Retenir le nouveau prix dans le modèle**. Supprimer un modèle garde ses sessions.
 
 ## Analyse de toutes les ouvertures
 
-[[pro]] Sous **Analyse des packs**, tu compares toutes tes ouvertures :
+Sous **Analyse des packs**, tu compares tes ouvertures, regroupées **par modèle** ou **par catégorie** :
 
-- regroupées en **Toutes les ouvertures**, **Par modèle** ou **Par catégorie**,
-- moy. par pack et moy. par ouverture,
-- combien de fois tu as eu ta **mise récupérée** (ouvertures ≥ payé),
+- Ø par pack et Ø par ouverture,
+- combien de fois tu as eu ta [mise récupérée](../help/#glossaire),
 - meilleure et plus faible ouverture.
 
 :::say info "Bon à savoir"
-Les valeurs des packs sont les valeurs marchandes des cartes à l’unité, pas un revenu de vente garanti. Frais, envoi et temps de vente ne sont pas compris.
+Les frais, l’envoi et le temps passé à vendre ne sont pas inclus.
 :::

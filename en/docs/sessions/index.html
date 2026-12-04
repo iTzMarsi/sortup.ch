@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sessions &amp; export – Guide – SortUp</title>
-<meta name="description" content="Sessions in SortUp: keep boxes, pack openings and purchases separate, target quantity with time estimate, cards per minute, edit, move and search entries, and export as CSV.">
+<meta name="description" content="Sessions in SortUp: record boxes, pack openings and purchases separately, target quantity with forecast, edit entries, move, search and export as CSV for Excel or Google Sheets.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0F1020">
 <meta name="color-scheme" content="dark">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SortUp">
 <meta property="og:title" content="Sessions &amp; export – SortUp">
-<meta property="og:description" content="Sessions in SortUp: keep boxes, pack openings and purchases separate, target quantity with time estimate, cards per minute, edit, move and search entries, and export as CSV.">
+<meta property="og:description" content="Sessions in SortUp: record boxes, pack openings and purchases separately, target quantity with forecast, edit entries, move, search and export as CSV for Excel or Google Sheets.">
 <meta property="og:url" content="https://sortup.ch/en/docs/sessions/">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="de_CH">
@@ -29,7 +29,7 @@
 <meta property="og:image:alt" content="SortUp: Hortli, the little hoard dragon, next to the scanner showing «Single»">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sessions &amp; export – SortUp">
-<meta name="twitter:description" content="Sessions in SortUp: keep boxes, pack openings and purchases separate, target quantity with time estimate, cards per minute, edit, move and search entries, and export as CSV.">
+<meta name="twitter:description" content="Sessions in SortUp: record boxes, pack openings and purchases separately, target quantity with forecast, edit entries, move, search and export as CSV for Excel or Google Sheets.">
 <meta name="twitter:image" content="https://sortup.ch/og-image.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -37,7 +37,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Sessions & export","item":"https://sortup.ch/en/docs/sessions/"}]},{"@type":"TechArticle","headline":"Sessions & export","description":"Sessions in SortUp: keep boxes, pack openings and purchases separate, target quantity with time estimate, cards per minute, edit, move and search entries, and export as CSV.","inLanguage":"en","url":"https://sortup.ch/en/docs/sessions/","dateModified":"2026-12-01","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Sessions & export","item":"https://sortup.ch/en/docs/sessions/"}]},{"@type":"TechArticle","headline":"Sessions & export","description":"Sessions in SortUp: record boxes, pack openings and purchases separately, target quantity with forecast, edit entries, move, search and export as CSV for Excel or Google Sheets.","inLanguage":"en","url":"https://sortup.ch/en/docs/sessions/","dateModified":"2026-12-04","image":"https://sortup.ch/og-image.jpg","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -61,13 +61,19 @@
   <div class="help"><span data-hortli="wink" data-nocard></span><span>Didn’t find it? Write to us at <a href="mailto:support@sortup.ch">support@sortup.ch</a>.</span></div>
 </nav>
 <main id="main"><article>
-<div class="crumbs"><a href="/en/">SortUp</a> › <a href="/en/docs/">Guide</a> › <span>Sessions &amp; export</span></div><div class="ahead"><span data-hortli="happy" data-nocard></span><div><span class="kick"><i class="su" data-su="ordner"></i>Chapter 04</span><h1>Sessions &amp; export</h1></div></div><p class="lead">Every box, every pack, every purchase gets its own session with counters, value and history. That way everything stays neatly separated.</p><div class="prose"><h2 id="what-is-a-session"><a class="anc" href="#what-is-a-session" aria-hidden="true">#</a>What is a session?</h2>
-<p>A session is a folder for one round of scanning: «Box 3», «Old binder» or «Booster display #4». Every scan goes into the <strong>active session</strong>. There are three kinds:</p>
+<div class="crumbs"><a href="/en/">SortUp</a> › <a href="/en/docs/">Guide</a> › <span>Sessions &amp; export</span></div><div class="ahead"><span data-hortli="happy" data-nocard></span><div><span class="kick"><i class="su" data-su="ordner"></i>Chapter 04</span><h1>Sessions &amp; export</h1></div></div><p class="lead">Every box, every pack and every purchase gets its own session with counter and value. That keeps everything neatly apart.</p><div class="prose"><p><strong>At a glance</strong></p>
+<ul>
+<li>A session is a folder for one round of scanning. You always scan into the <strong>active session</strong>.</li>
+<li>Free gives you 2 sessions, from <a class="lvl pro" href="/en/docs/plans/#the-plans-compared">PRO</a> as many as you like.</li>
+<li>Export as CSV or text comes with <a class="lvl pro" href="/en/docs/plans/#the-plans-compared">PRO</a>.</li>
+</ul>
+<h2 id="what-is-a-session"><a class="anc" href="#what-is-a-session" aria-hidden="true">#</a>What is a session?</h2>
+<p>A session is a folder, for example «Box 3», «Old binder» or «Display #4». Every scan lands in the <strong>active session</strong>. There are three kinds:</p>
 <div class="tbl"><table>
 <thead>
 <tr>
 <th>Kind</th>
-<th>For</th>
+<th>What for</th>
 <th>Extra</th>
 </tr>
 </thead>
@@ -75,21 +81,21 @@
 <tr>
 <td><strong>Sorting</strong></td>
 <td>Boxes, binders, collections</td>
-<td>Counters and value per pile</td>
+<td>Count and value per pile</td>
 </tr>
 <tr>
 <td><strong><a class="xref" href="/en/docs/packs/">Pack opening</a></strong></td>
-<td>Boosters, displays, tins</td>
-<td>Paid, profit, avg. per pack (<a href="../packs/">more</a>)</td>
+<td>Packs, displays, tins</td>
+<td>Paid, profit, Ø per pack (<a href="../packs/">more</a>)</td>
 </tr>
 <tr>
 <td><strong>Buying</strong></td>
 <td>Valuing and buying collections</td>
-<td>An offer in seconds (<a href="../buying/">more</a>) <a class="lvl biz" href="/en/docs/plans/#the-plans-compared">BUSINESS</a></td>
+<td>Amount (<a href="../buying/">more</a>) <a class="lvl biz" href="/en/docs/plans/#the-plans-compared">BUSINESS</a></td>
 </tr>
 </tbody>
 </table></div>
-<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="sessions"></div></div></div><ol class="legend"><li data-target=".segs" data-at="r"><span>Filter by kind: all, sorting, pack opening or buying.</span></li><li data-target=".ses.active" data-at="r"><span>The <strong>active session</strong>. This is where the scanner is counting right now.</span></li><li data-target=".ses:nth-of-type(4) .v" data-at="l"><span>Pack openings show the profit, purchases show the offer.</span></li><li data-target=".newbtn" data-at="c"><span>Create a <strong>new session</strong>: name, kind and optionally a target quantity.</span></li></ol><figcaption>Session list with a filter by kind</figcaption></figure>
+<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="sessions"></div></div></div><ol class="legend"><li data-target=".segs" data-at="r"><span>Filter by kind.</span></li><li data-target=".ses.active" data-at="r"><span>The <strong>active session</strong>. This is where the scanner counts right now.</span></li><li data-target=".ses:nth-of-type(4) .v" data-at="l"><span>Pack openings show the profit, purchases the amount.</span></li><li data-target=".newbtn" data-at="c"><span>Create a <strong>new session</strong>.</span></li></ol><figcaption>Session list with filter by kind</figcaption></figure>
 <h2 id="create-a-new-session"><a class="anc" href="#create-a-new-session" aria-hidden="true">#</a>Create a new session</h2>
 <ol>
 <li>Tap <strong>Sessions</strong> at the bottom, then <strong>New session</strong>.</li>
@@ -97,34 +103,33 @@
 <li>Choose the kind: sorting, pack opening or buying.</li>
 <li>Optionally set a <strong>target quantity</strong>, such as the estimated number of cards in the box.</li>
 </ol>
-<p>The new session becomes active straight away. To switch to an older one, open it and tap <strong>Continue scanning here</strong>.</p>
-<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Free: 2 sessions</b><p>On the free plan you have <strong>2 sessions</strong> at the same time, for example one box and one pack opening. Unlimited sessions with history come with Pro and up. See <a href="../plans/">Plans &amp; subscriptions</a>.</p></div></aside>
+<p>The new session is active right away. To go back to an older one, use <strong>Continue scanning here</strong>.</p>
 <h2 id="the-session-in-detail"><a class="anc" href="#the-session-in-detail" aria-hidden="true">#</a>The session in detail</h2>
-<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="session"></div></div></div><ol class="legend"><li data-target=".piles3" data-at="r"><span>Number and value per pile.</span></li><li data-target=".ttl .chips" data-at="c"><span><strong>Cards per minute</strong>, the median of the last 20 scans. Breaks over 10 minutes don’t count.</span></li><li data-target=".goalbar" data-at="r"><span><strong>Target quantity</strong> with an estimate of how long it will take.</span></li><li data-target=".tag-v" data-at="r"><span><strong>Variants:</strong> there are several rarities under this code. Tap and choose the real one.</span></li><li data-target=".tag-w" data-at="r"><span><strong>Take a closer look:</strong> another print is worth considerably more.</span></li><li data-target=".tag-g" data-at="r"><span><strong>Price missing:</strong> grey in bulk, please check by hand.</span></li><li data-target=".btns2 .p" data-at="r"><span><strong>Continue scanning here</strong> makes this session active and opens the scanner.</span></li></ol><figcaption>A session with target quantity and entries</figcaption></figure>
+<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="session"></div></div></div><ol class="legend"><li data-target=".piles3" data-at="r"><span>Count and value per pile.</span></li><li data-target=".ttl .chips" data-at="c"><span><strong>Cards per minute</strong>, your current speed.</span></li><li data-target=".goalbar" data-at="r"><span><strong>Target quantity</strong> with a forecast of how long it will take.</span></li><li data-target=".tag-v" data-at="r"><span><strong>Variants:</strong> this code exists in several rarities. Tap and choose the real one.</span></li><li data-target=".tag-w" data-at="r"><span><strong>Take a closer look:</strong> another print is worth clearly more.</span></li><li data-target=".tag-g" data-at="r"><span><strong>Price missing:</strong> marked «check» (physically on Single), please look it up by hand. «Check» has its own filter at the top with count and value.</span></li><li data-target=".btns2 .p" data-at="r"><span><strong>Continue scanning here</strong> makes this session active and opens the scanner.</span></li></ol><figcaption>A session with target quantity and entries</figcaption></figure>
 <h2 id="edit-entries"><a class="anc" href="#edit-entries" aria-hidden="true">#</a>Edit entries</h2>
-<p>Identical cards are grouped in one row, with a quantity (×3). How it works:</p>
+<p>Identical cards share one row, with a quantity (×3).</p>
 <ul>
-<li><strong>Tap:</strong> quantity and details. This is also where you choose the rarity or variant. Quantity 0 deletes the row.</li>
-<li><strong>Long press:</strong> start selecting. Then delete several cards at once or <strong>move them to another session</strong>.</li>
-<li><strong>Swipe left twice:</strong> delete the entry.</li>
+<li><strong>Tap:</strong> quantity and details, this is also where you choose rarity or variant. Quantity 0 deletes the row.</li>
+<li><strong>Long press:</strong> select several cards, then delete them or <strong>move them to another session</strong>.</li>
+<li><strong>Swipe left twice:</strong> the first swipe asks, the second deletes. With several identical cards it removes one.</li>
 </ul>
-<p>You can sort by <strong>Newest first</strong>, <strong>Most expensive first</strong>, <strong>Cheapest first</strong> or <strong>Name A–Z</strong>.</p>
-<aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Hortli’s tip</b><p>Scanned into the wrong session by accident? Long-press the first card, tap the others, choose <strong>Move to …</strong>. Done.</p></div></aside>
+<p>You can sort by <strong>newest</strong>, <strong>most expensive</strong>, <strong>cheapest</strong> or <strong>name</strong>.</p>
+<aside class="say tip"><span data-hortli="happy" data-nocard></span><div class="bub"><b class="t">Hortli’s tip</b><p>Scanned into the wrong session? Long-press the first card, tap the others, choose <strong>Move to …</strong>.</p></div></aside>
 <h2 id="search-across-all-sessions"><a class="anc" href="#search-across-all-sessions" aria-hidden="true">#</a>Search across all sessions</h2>
-<p>«Where was that dragon again?» The <strong>Search</strong> in the bottom bar looks through all your sessions by name or <a class="xref" href="/en/docs/scanner/#what-sortup-reads">set code</a>. You see which session the card is in and what it’s worth.</p>
-<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="search"></div></div></div><ol class="legend"><li data-target=".sfield" data-at="r"><span>Type a name or set code, at least two characters.</span></li><li data-target=".hits" data-at="c"><span>Hits, number of sessions and total value.</span></li><li data-target=".tag-s" data-at="r"><span>Which session the card is in.</span></li></ol><figcaption>Search across all sessions</figcaption></figure>
-<p>The first 200 hits are shown, most expensive first. Search more precisely if you want fewer.</p>
+<p>The <strong>search</strong> in the bottom bar finds cards by name or <a class="xref" href="/en/docs/scanner/#what-sortup-reads">set code</a> in all sessions and shows where they are and what they’re worth.</p>
+<figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup of the app screen"><div class="island"></div><div class="screen" data-screen="search"></div></div></div><ol class="legend"><li data-target=".sfield" data-at="r"><span>Type a name or set code.</span></li><li data-target=".hits" data-at="c"><span>Hits, number of sessions and total value.</span></li><li data-target=".tag-s" data-at="r"><span>Which session the card is in.</span></li></ol><figcaption>Search across all sessions</figcaption></figure>
 <h2 id="export-for-excel-and-google-sheets"><a class="anc" href="#export-for-excel-and-google-sheets" aria-hidden="true">#</a>Export for Excel and Google Sheets</h2>
-<p><a class="lvl pro" href="/en/docs/plans/#the-plans-compared">PRO</a> Every session has two ways to pass on the data:</p>
+<p><a class="lvl pro" href="/en/docs/plans/#the-plans-compared">PRO</a> In every session:</p>
 <ul>
-<li><strong>Export CSV:</strong> a file for Excel or Google Sheets (semicolon-separated, UTF-8). Columns include set code, name, rarity, pile, quantity, price, total and whether the card was scanned or entered by hand.</li>
-<li><strong>Share summary:</strong> a short text with the number and value per pile, for example for WhatsApp or email.</li>
+<li><strong>Export CSV:</strong> a file for Excel or Google Sheets with set code, name, rarity, language read, pile, «check», quantity and price.</li>
+<li><strong>Export price details (CSV)</strong> in the menu: for each card the <a class="xref" href="/en/docs/piles/#where-the-prices-come-from">Cardmarket</a> values (cheapest offer, 1, 7 and 30-day average, trend) and the US price. Handy for checking prices yourself.</li>
+<li><strong>Share summary:</strong> a short text with count and value per pile, for WhatsApp or email.</li>
 </ul>
-<aside class="say pro"><span data-hortli="excited" data-nocard data-crown></span><div class="bub"><b class="t">With Pro &amp; Business</b><p>The export is ideal for listing green cards on <a class="xref" href="/en/docs/piles/#where-the-prices-come-from">Cardmarket</a>, eBay or in your shop. In Excel, simply filter by the «Pile» column.</p></div></aside></div><nav class="pager" aria-label="Browse chapters"><a href="/en/docs/piles/"><small>← Previous</small><b>Piles &amp; prices</b></a><a class="next" href="/en/docs/packs/"><small>Next →</small><b>Pack opening</b></a></nav>
+<aside class="say pro"><span data-hortli="excited" data-nocard data-crown></span><div class="bub"><b class="t">With Pro &amp; Business</b><p>Ideal for listing <a class="pile g" href="/en/docs/piles/#the-three-piles">Single</a> cards on Cardmarket, Ricardo or in your shop: in Excel, filter by the «Pile» column.</p></div></aside></div><nav class="pager" aria-label="Browse chapters"><a href="/en/docs/piles/"><small>← Previous</small><b>Piles &amp; prices</b></a><a class="next" href="/en/docs/packs/"><small>Next →</small><b>Pack opening</b></a></nav>
 </article></main>
 <aside class="toc" aria-label="On this page"><h6>On this page</h6><ol><li><a href="#what-is-a-session" data-mood="happy">What is a session?</a></li><li><a href="#create-a-new-session" data-mood="excited">Create a new session</a></li><li><a href="#the-session-in-detail" data-mood="thinking">The session in detail</a></li><li><a href="#edit-entries" data-mood="happy">Edit entries</a></li><li><a href="#search-across-all-sessions" data-mood="thinking">Search across all sessions</a></li><li><a href="#export-for-excel-and-google-sheets" data-mood="excited">Export for Excel and Google Sheets</a></li></ol><div class="mini"><span data-hortli="happy" data-nocard class="poke-me"></span></div></aside>
 </div>
-<footer class="dfoot"><div class="in"><a href="/en/">SortUp</a><a href="/en/docs/">Guide</a><a href="/en/impressum.html">Legal notice</a><a href="/en/datenschutz.html">Privacy</a><a href="/en/agb.html">Terms</a><a href="mailto:support@sortup.ch">support@sortup.ch</a><span class="disc">SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon of Nintendo, Creatures and GAME FREAK; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.</span></div></footer>
+<footer class="dfoot"><div class="in"><a href="/en/">SortUp</a><a href="/en/docs/">Guide</a><a href="/en/impressum.html">Legal notice</a><a href="/en/datenschutz.html">Privacy</a><a href="/en/agb.html">Terms</a><a href="mailto:support@sortup.ch">support@sortup.ch</a><span class="disc">SortUp is an independent tool. Yu-Gi-Oh! is a trademark of Konami, Pokémon is a trademark of Nintendo, Creatures, GAME FREAK and The Pokémon Company; not affiliated with these companies. Screens in this guide are mockups with made-up card names. Prices without guarantee.</span></div></footer>
 <script>window.DOCS_UI = {"pokes": ["Hi! I’m Hortli.", "Dragons sort their hoard by value. So do I.", "Another box? I’m ready!", "Psst: the / key opens search.", "Green means: into the binder!", "I guard card hoards, not your data."], "nohit": "I can’t find anything for that. Try another word, e.g. «rarity» or «export».", "point": "Point"};</script>
 <script src="/assets/kit.js"></script>
 <script src="/assets/docs.js"></script>

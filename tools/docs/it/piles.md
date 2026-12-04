@@ -4,97 +4,99 @@ nav: Pile e prezzi
 icon: kartenfaecher
 mood: thinking
 mood2: happy
-card: Bulk, Lotto, Singola – come valuta SortUp, rarity tap, valute e aggiornamenti dei prezzi.
-desc: Come SortUp valuta le carte collezionabili: le pile Bulk, Lotto e Singola, le soglie, la formula di prezzo dai dati Cardmarket, il rarity tap, «guarda meglio», CHF/EUR/USD e gli aggiornamenti dei prezzi.
-lead: Tre pile, una regola: conta solo il prezzo di mercato. Ti spiego da dove vengono i prezzi, come regolare le soglie e a cosa fare attenzione con le stampe rare.
+card: Bulk, Lotto, Singola: come valuta SortUp, Rarity tap, valute e aggiornamenti dei prezzi.
+desc: Come SortUp valuta le carte collezionabili: pile Bulk, Lotto e Singola, soglie delle pile, prezzi da dati pubblici di Cardmarket, Rarity tap, «Guarda meglio», CHF, EUR, USD e aggiornamenti dei prezzi.
+lead: Tre pile, una regola: conta il prezzo di mercato. Qui trovi da dove vengono i prezzi, come regolare le soglie e a cosa fare attenzione con le stampe rare.
 ---
+
+**In breve**
+
+- La pila dipende solo dal prezzo di mercato, non dalla rarità.
+- SortUp valuta in modo piuttosto prudente. Il prezzo di vendita esatto di una carta [[g]] conviene ricontrollarlo.
+- **GUARDA MEGLIO** significa: un’altra versione della carta potrebbe valere molto di più.
+- **Da verificare** significa: la carta va su [[g]], perché quella pila la passi comunque in rassegna carta per carta. Però non conta in nessuna pila.
 
 ## Le tre pile
 
-| Pila | Colore | Soglia predefinita | Cosa ne fai |
-|---|---|---|---|
-| [[r]] | Rosso | sotto CHF 0.30 | Nella scatola del bulk, vendibile solo in un grande lotto |
-| [[y]] | Giallo | da CHF 0.30 a 0.99 | Vendere in lotto o come playset |
-| [[g]] | Verde | da CHF 1.00 | Vendere singolarmente o nel raccoglitore |
-| [[u]] | Grigio | nessun prezzo noto | Finisce nel bulk, ma segnata: controlla a mano |
+| Pila | Soglia predefinita | Cosa ne fai |
+|---|---|---|
+| [[r]] | sotto CHF {{red_below}} | Nella scatola del bulk, vendibile solo in un grande lotto |
+| [[y]] | da CHF {{red_below}} a {{lot_to}} | Da vendere in un lotto o come playset |
+| [[g]] | da CHF {{green_from}} | Da vendere singolarmente o nel raccoglitore |
+| [[u]] | scelta aperta o nessun prezzo noto | Mettila su [[g]] e controllala lì a mano. Conteggio a parte, in nessuna pila |
 
-La pila dipende **solo dal prezzo di mercato**, non dalla rarità. Una Secret Rare costosa finisce automaticamente in [[g]], perché lo dice il suo prezzo. Una vecchia Secret Rare con un basso valore di rivendita finisce in [[r]] o [[y]], ed è giusto così.
+Una Secret Rare costosa finisce su [[g]], perché lo dice il suo prezzo. Una vecchia Secret Rare con un basso valore di rivendita finisce su [[r]] o [[y]], ed è giusto anche così.
 
 ## Regolare le soglie
 
-In **Impostazioni › Soglie delle pile** decidi da quando una carta è rossa e da quando è verde. Tutto ciò che sta in mezzo è giallo.
+In **Impostazioni › Soglie delle pile** stabilisci da quale valore una carta va su [[r]] e da quale su [[g]]. Tutto quello che sta in mezzo è [[y]]. Se cambi valuta, SortUp converte le soglie.
 
 :::screen settings "Impostazioni: soglie delle pile, valuta e opzioni di scansione"
-- .srow.lim | **Rosso (bulk) sotto** questo valore. Predefinito CHF 0.30.
-- .srow.lim2 | **Verde (singola) da** questo valore. Predefinito CHF 1.00.
-- .srow.cur | **Valuta:** CHF, EUR o USD. Al cambio, SortUp converte le soglie.
-- .srow.rar | **Chiedi la rarità:** attiva o disattiva il rarity tap.
-- .srow.vib | **Vibrazione per pila:** 1×, 2× o 3×.
+- .srow.lim | **Bulk sotto** questo valore.
+- .srow.lim2 | **Singola da** questo valore.
+- .srow.cur | **Valuta:** CHF, EUR o USD.
+- .srow.rar | **Chiedi la rarità:** Rarity tap attivo o spento.
+- .srow.vib | **Vibrazione per pila.**
 - .srow.area | **Area di scansione:** stretta, normale o alta.
 :::
 
 :::say tip
-I negozianti spesso alzano la soglia verde, ad esempio a CHF 2.00, perché vendere singolarmente conviene solo da lì. Per la tua collezione il valore predefinito di solito va bene.
+I commercianti spesso alzano la soglia [[g]], per esempio a CHF 2.00, perché vendere carte singole conviene solo da lì.
 :::
 
 ## Da dove vengono i prezzi
 
-SortUp valuta **in modo piuttosto prudente**. Per la domanda «Bulk, Lotto o Singola?» basta e avanza. Il prezzo di vendita esatto di una carta verde conviene ricontrollarlo.
+SortUp usa solo dati pubblici. Il prezzo è la **media delle vendite degli ultimi 7 giorni** su Cardmarket, per una carta in buone condizioni. Un picco di prezzo passeggero non conta: se la settimana supera di oltre tre volte la media a 30 giorni, vale la media a 30 giorni. Se non ci sono vendite, SortUp prende l’offerta più economica e aggiunge «Prezzo incerto».
 
-- **Pokémon:** listino prezzi pubblico di Cardmarket, per stampa. Prezzo = (media delle vendite degli ultimi 7 giorni + offerta più economica) ÷ 2.
-- **Yu-Gi-Oh!:** la stessa formula dal listino Cardmarket, per la versione più economica della carta. Le rarità superiori con lo stesso codice del set ricevono il prezzo della loro rarità dai dati di YGOPRODeck, se è più alto.
-- **Senza prezzo:** se l’app non trova un prezzo, la carta finisce nel bulk, segnata in grigio.
+Nello scanner compare per esempio **≈ CHF 0.45 · da 0.03**: prima il prezzo usato per lo smistamento, poi l’offerta più economica.
 
-La fonte esatta è indicata nell’app in **Impostazioni › Come funziona la valutazione?**.
+- **Pokémon:** prezzo per stampa. Reverse Holo e stampe solo holo hanno un prezzo proprio.
+- **Yu-Gi-Oh!:** i dati pubblici conoscono la carta, non la stampa. Il prezzo Cardmarket della versione più economica vale quindi solo per la stampa più economica. Le stampe più care come Gold, Starlight o Secret Rare SortUp le valuta in base al prezzo USA proprio di quella stampa, convertito e ridotto con prudenza.
+- **Senza prezzo:** la carta viene segnata **da verificare** e va su [[g]].
 
 ## Rarity tap
 
-Alcuni codici del set esistono in più rarità con prezzi molto diversi, ad esempio Common, Ultra Rare e Starlight Rare. In quel caso ti chiedo brevemente quale hai davanti.
+Alcuni codici del set esistono in più rarità con prezzi molto diversi. Se i prezzi distano più di CHF {{rarity_diff}}, ti chiedo velocemente quale hai davanti.
 
-:::screen rarity "Rarity tap: più rarità con lo stesso codice"
-- .sheet .sh-t | SortUp chiede solo se i prezzi sono **distanti più di CHF 2.00**.
+:::screen rarity "Rarity tap: più rarità sotto un codice"
+- .sheet .sh-t | SortUp chiede solo se la differenza è abbastanza grande.
 - .sheet .opt.hot | Tocca la rarità che hai in mano. Conta il suo prezzo.
-- .sheet .opt.holo | Le versioni rare si riconoscono da rilievo, effetto olografico e simbolo di rarità.
-- c:.sheet .skip | **Continua senza scegliere:** conta la più economica. Puoi correggere più tardi nella sessione.
+- .sheet .opt.holo | Le versioni rare si riconoscono da rilievo, lamina e simbolo di rarità.
+- c:.sheet .skip | **Continua senza scegliere:** vedi sotto.
 :::
 
-Per i **Pokémon**, continuare senza scegliere non conta più in silenzio la più economica: la carta viene segnata **da verificare** così puoi guardarla nella sessione. Altro in [Scansione](../scanner/#pokemon-beta).
+Cosa succede senza scelta:
 
-Senza rarity tap conta sempre la rarità **più economica**. Così le carte rare non finiscono mai per errore in [[g]]. Se vuoi essere più veloce e preferisci controllare le carte rare alla fine, disattiva **Chiedi la rarità** e correggi nella sessione: tocca la voce, scegli la rarità vera.
+- **Yu-Gi-Oh!:** conta la rarità più economica. Così nessuna carta finisce per sbaglio troppo cara su [[g]]. Con 4 o più rarità sotto un codice (come Rarity Collection), SortUp mostra sempre un avviso.
+- **Pokémon:** la carta viene segnata **da verificare**, provvisoriamente con il prezzo più economico, e va su [[g]]. Se poi lo scanner la legge chiaramente, corregge la voce da solo. Altrimenti scegli quella giusta nella sessione.
+
+Vuoi andare più veloce? Disattiva **Chiedi la rarità** e correggi alla fine nella sessione: tocca la voce, scegli la rarità vera.
 
 ## «Guarda meglio»
 
-A volte un’altra stampa della stessa carta vale molto di più del prezzo assegnato: un vecchio set, una 1st Edition o un’altra rarità. SortUp segna allora la carta con **GUARDA MEGLIO** e mostra fino a quanto valgono le altre stampe. Controlla set, edizione, rarità e condizione.
-
-Da quale differenza di prezzo scatta l’avviso lo imposti nelle impostazioni (predefinito: CHF 10.00).
+Se un’altra stampa della stessa carta vale molto di più, per esempio un vecchio set, una 1st Edition o un’altra rarità, SortUp segna la carta con **GUARDA MEGLIO** e mostra quanto potrebbe valere. Controlla allora set, edizione, rarità e condizione. La differenza che fa scattare l’avviso la imposti nelle impostazioni (predefinito: CHF {{warn_span}}).
 
 ## Casi particolari
 
-- **Carte giapponesi e stampe speciali** vengono valutate correttamente se sono nella banca dati. Altrimenti grigie, «prezzo mancante».
-- **Pokémon reverse holo** non vengono riconosciuti separatamente. L’app mostra il prezzo standard, mentre le versioni reverse holo hanno spesso un altro valore. Controllale a mano.
-- **La condizione** (near mint, giocata …) l’app non la vede. I prezzi valgono per carte in buono stato.
+- **Carte giapponesi e stampe speciali** vengono valutate se sono nei dati delle carte. Altrimenti «Prezzo mancante» e **da verificare**.
+- **Reverse Holo, 1st Edition e varianti simili** la fotocamera non le vede. Conta il prezzo standard. Se la variante valesse [[g]], lo scanner ti avvisa. Nella sessione scegli la variante a mano.
+- **La condizione** (Near Mint, Played …) l’app non la vede. I prezzi valgono per carte in buono stato.
 
 ## Valuta e cambi
 
-SortUp calcola in **CHF** (predefinito), **EUR** o **USD**. I cambi vengono dalla Banca centrale europea e si aggiornano circa ogni 6 ore. Offline vale l’ultimo cambio noto.
+SortUp calcola in **CHF** (predefinito), **EUR** o **USD**, con i tassi della Banca centrale europea. Offline vale l’ultimo tasso noto.
 
 ## Dati delle carte e aggiornamenti
 
-| Dati | Dimensione | Fonte |
-|---|---|---|
-| Carte Yu-Gi-Oh!, codici del set e prezzi | circa 20 MB | YGOPRODeck, listino Cardmarket |
-| Catalogo Pokémon | incluso nell’app | TCGdex |
-| Prezzi Pokémon | scaricati | Listino Cardmarket |
-| Cambi | piccoli | Banca centrale europea |
+| Dati | Fonte |
+|---|---|
+| Carte Yu-Gi-Oh! e codici del set | YGOPRODeck |
+| Carte Pokémon | TCGdex |
+| Prezzi | dati pubblici di Cardmarket |
+| Tassi di cambio | Banca centrale europea |
 
-Ogni quanto l’app controlla lo imposti in **Impostazioni › Dati delle carte › Aggiorna automaticamente**:
-
-- **A ogni avvio** (predefinito): all’apertura SortUp controlla, al massimo ogni 30 minuti, se ci sono prezzi nuovi, e scarica solo in quel caso.
-- **Ogni giorno** o **Ogni settimana:** nuovo download quando i dati hanno più di 24 ore o 7 giorni.
-- **Solo manuale:** solo quando tocchi tu **Aggiorna**.
-
-Senza internet vale semplicemente l’ultimo stato, e l’app recupera alla prossima apertura con connessione.
+In **Impostazioni › Dati delle carte › Aggiorna automaticamente** scegli quando SortUp prende prezzi nuovi: **a ogni avvio** (predefinito), **ogni giorno**, **ogni settimana** o **solo manuale**. Senza internet vale l’ultimo stato.
 
 ## Rivalutare
 
-Il prezzo salvato è quello **del momento della scansione**. Per vedere una sessione più vecchia con i prezzi di oggi, tocca **Rivaluta (prezzi di oggi)** nella sessione. Le carte che oggi andrebbero in un’altra pila restano dove sono e vengono segnate, così puoi rismistarle in modo mirato.
+Viene salvato il prezzo **del momento della scansione**. Con **Rivaluta (prezzi di oggi)** nella sessione vedi una sessione vecchia ai prezzi di oggi. Le carte che oggi andrebbero in un’altra pila restano dove sono e vengono segnate. Così riordini in modo mirato.
