@@ -21,7 +21,7 @@ SortUp existe pour **iPhone** sur l’App Store et pour **Android** sur Google P
 ## Le premier lancement
 
 1. **Consentement** aux CG et à la politique de confidentialité. En haut à droite, tu changes la langue.
-2. **Déchire un pack.** Et voilà, c’est moi, Hortli. Si tu préfères travailler sans mascotte, choisis ici le **mode outil** (voir [Hortli & mode jeu](../game/#mode-outil)).
+2. **Déchire un pack.** Fais glisser ton doigt le long des dents en haut, petit à petit. Et voilà, c’est moi, Hortli. Si tu préfères travailler sans mascotte, choisis ici le **mode outil** (voir [Hortli & mode jeu](../game/#mode-outil)).
 3. **Ton nom**, il reste uniquement sur ton téléphone.
 4. **Ton objectif**, ensuite j’organise la page d’accueil.
 5. **Choisis ton objectif hebdo.**

@@ -22,7 +22,7 @@ SortUp gibt es für **iPhone** im App Store und für **Android** bei Google Play
 ## Der erste Start
 
 1. **Zustimmung** zu AGB und Datenschutzerklärung. Oben rechts wechselst du die Sprache.
-2. **Ein Pack aufreissen.** Raus komme ich, Hortli. Wer lieber ohne Maskottchen arbeitet, wählt hier den **Tool-Modus** (siehe [Hortli & Spielmodus](../game/#tool-modus)).
+2. **Ein Pack aufreissen.** Zieh den Finger über die Zacken oben, Stück für Stück. Raus komme ich, Hortli. Wer lieber ohne Maskottchen arbeitet, wählt hier den **Tool-Modus** (siehe [Hortli & Spielmodus](../game/#tool-modus)).
 3. **Dein Name**, er bleibt nur auf deinem Handy.
 4. **Dein Ziel**, danach richte ich die Startseite ein.
 5. **Wochenziel** wählen.

@@ -21,7 +21,7 @@ SortUp is available for **iPhone** in the App Store and for **Android** on Googl
 ## The first start
 
 1. **Consent** to the terms and the privacy policy. You can switch the language at the top right.
-2. **Tear open a pack.** Out I come, Hortli. If you’d rather work without a mascot, pick **tool mode** here (see [Hortli & game mode](../game/#tool-mode)).
+2. **Tear open a pack.** Drag your finger along the zigzag at the top, bit by bit. Out I come, Hortli. If you’d rather work without a mascot, pick **tool mode** here (see [Hortli & game mode](../game/#tool-mode)).
 3. **Your name**, it stays on your phone only.
 4. **Your goal**, then I set up the home screen.
 5. **Choose a weekly goal.**

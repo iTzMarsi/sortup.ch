@@ -21,7 +21,7 @@ SortUp è disponibile per **iPhone** sull’App Store e per **Android** su Googl
 ## Il primo avvio
 
 1. **Consenso** alle CG e all’informativa sulla privacy. In alto a destra cambi la lingua.
-2. **Apri una busta.** Ne esco io, Hortli. Se preferisci lavorare senza mascotte, scegli qui la **modalità strumento** (vedi [Hortli e modalità gioco](../game/#modalita-strumento)).
+2. **Apri una busta.** Trascina il dito lungo i dentini in alto, un pezzo alla volta. Ne esco io, Hortli. Se preferisci lavorare senza mascotte, scegli qui la **modalità strumento** (vedi [Hortli e modalità gioco](../game/#modalita-strumento)).
 3. **Il tuo nome**, resta solo sul tuo telefono.
 4. **Il tuo obiettivo**, poi preparo la pagina iniziale.
 5. **Scegli l’obiettivo settimanale.**
