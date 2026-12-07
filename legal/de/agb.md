@@ -1,19 +1,19 @@
 # Nutzungsbedingungen (AGB)
 
-Stand: 30. November 2026.
+Stand: 7. Dezember 2026.
 
 ## 1. Geltungsbereich und Anbieter
 
-Diese Nutzungsbedingungen gelten für die App SortUp für Android und iOS. Anbieter und dein Vertragspartner ist Sören Rechberger, Einzelunternehmer, Büelhofstrasse 44, 8405 Winterthur, Schweiz («wir»). Kontakt: <support@sortup.ch>. Mit der Bestätigung beim ersten Start akzeptierst du diese Bedingungen. Ändern sie sich wesentlich, bitten wir dich in der App erneut um deine Zustimmung. Du findest sie jederzeit in der App und auf [sortup.ch/agb](agb.html). Für den Kaufvorgang und die Zahlung gelten zusätzlich die Bedingungen von Google Play bzw. des Apple App Store.
+Diese Nutzungsbedingungen gelten für die App SortUp für Android und iOS. Anbieter und dein Vertragspartner ist Sören Rechberger, Einzelunternehmer, Büelhofstrasse 44, 8405 Winterthur, Schweiz («wir»). Kontakt: <support@sortup.ch>. Mit der aktiven Bestätigung beim ersten Start akzeptierst du diese Bedingungen. Die App speichert, welche Fassung du wann akzeptiert hast. Für Änderungen gilt Ziffer 15. Du findest sie jederzeit in der App und auf [sortup.ch/agb](agb.html). Für den Kaufvorgang und die Zahlung gelten zusätzlich die Bedingungen von Google Play bzw. des Apple App Store.
 
 ## 2. Was SortUp leistet
 
-SortUp erkennt Sammelkarten (Yu-Gi-Oh!, Pokémon international und japanisch) per Kamera, schätzt ihren Preis in CHF und sortiert sie in drei Stapel: Bulk, Lot und Einzeln. Die App funktioniert grundsätzlich offline. Für die Aktualisierung von Karten-, Preis- und Kursdaten braucht sie eine Internetverbindung.
+SortUp erkennt Sammelkarten (Yu-Gi-Oh!, Pokémon international und japanisch) per Kamera, schätzt ihren Preis in CHF (wahlweise in EUR oder USD) und sortiert sie in drei Stapel: Bulk, Lot und Einzeln. Die Preisgrenzen der Stapel kannst du anpassen. Scannen, Sortieren und deine gespeicherten Sitzungen funktionieren auch offline. Für aktuelle Karten-, Preis- und Kursdaten und für Käufe braucht die App eine Internetverbindung.
 
-- **Beta-Phase:** Die Beta läuft voraussichtlich bis 31. Dezember 2026. In der Beta gelten bereits die Grenzen der Gratis-Version. Pro und Business kannst du in der Beta noch nicht kaufen. Die App zeigt die geplanten Preise schon an, damit du weisst, was nach der Beta gilt. Diese Preise sind unverbindlich. Vor dem Ende der Beta informieren wir dich in der App. Ein kostenpflichtiges Abo entsteht nur, wenn du es danach selbst im Store abschliesst.
+- **Beta-Phase:** SortUp ist voraussichtlich bis 31. Dezember 2026 in einer Beta-Phase. In dieser Zeit kann die App noch Fehler enthalten, und einzelne Abläufe können sich ändern. Es gelten bereits die Grenzen der Gratis-Version. Pro und Business kannst du schon in der Beta kostenpflichtig abschliessen; dafür gelten die Ziffern 4 und 5.
 - **Gratis:** 100 Scans innerhalb von 7 Tagen und bis zu 2 Sitzungen. Nach 7 Tagen wird der Scan-Zähler zurückgesetzt. Wann das ist, zeigt dir die App. Sitzungen, die du schon vorher angelegt hast, kannst du weiter öffnen.
 - **Pro:** unbegrenzt scannen und unbegrenzte Sitzungen, Export als Text und CSV sowie Datensicherung als Datei.
-- **Business:** alles aus Pro, dazu ein Ankaufsmodus, der aus einer Sortierung ein Ankaufsangebot erstellt. Gedacht für Händler und Shops.
+- **Business:** alles aus Pro, dazu ein Ankaufsmodus, der aus einer Sortierung mit deinen eigenen Ankaufsquoten ein Ankaufsangebot erstellt. Gedacht für Händler und Shops.
 - Eine Sicherungsdatei wiederherstellen kannst du in jeder Version, auch ohne Abo.
 - Den Funktionsumfang können wir weiterentwickeln (siehe Ziffer 10).
 
@@ -25,21 +25,20 @@ Wir räumen dir ein einfaches, nicht übertragbares Recht ein, die App auf deine
 - Karten- oder Preisdaten automatisiert aus der App auszulesen und weiterzuverbreiten;
 - technische Schutz- oder Nutzungsbeschränkungen zu umgehen.
 
-Alle Rechte an der App bleiben bei uns.
+Deine eigenen Exporte und Sicherungsdateien darfst du für deine Zwecke verwenden. Alle Rechte an der App bleiben bei uns.
 
 ## 4. Abos und Käufe
 
-- Während der Beta-Phase gibt es nichts zu kaufen. Die folgenden Punkte gelten ab dem Ende der Beta.
 - Käufe laufen ausschliesslich über Google Play bzw. den App Store. Es gelten die dort angezeigten Preise in CHF.
 - Pro und Business gibt es als Abo mit wöchentlicher, monatlicher oder jährlicher Laufzeit. Für längere Laufzeiten können Rabatte gelten. Laufzeit, Preis, Zahlungsweise und allfällige Rabatte werden dir vor dem Abschluss im Store angezeigt und gelten wie dort angegeben.
-- Ein Abo verlängert sich automatisch um die gleiche Laufzeit, wenn du es nicht rechtzeitig vor Ablauf kündigst. Du kündigst in den Abo-Einstellungen deines Google- bzw. Apple-Kontos. Die Kündigungsfrist richtet sich nach den Regeln des jeweiligen Stores.
-- Probezeiträume können wir über Aktionscodes anbieten. Was nach Ablauf gilt, wird dir beim Einlösen im Store angezeigt.
+- Ein Abo verlängert sich automatisch um die gleiche Laufzeit, wenn du es nicht rechtzeitig vor Ablauf kündigst. Du kündigst in den Abo-Einstellungen deines Google- bzw. Apple-Kontos. Die Kündigungsfrist richtet sich nach den Regeln des jeweiligen Stores. Nach einer Kündigung kannst du das Abo bis zum Ende der bereits bezahlten Laufzeit weiter nutzen.
+- Probezeiträume können wir über Aktionscodes anbieten. Ein Abo, das du mit einem solchen Code startest, verlängert sich nach der Gratiszeit kostenpflichtig, wenn du es nicht vorher im Store kündigst. Was nach Ablauf gilt, wird dir beim Einlösen im Store angezeigt.
 - Preisänderungen für laufende Abos erfolgen nach dem Verfahren des jeweiligen Stores. Du wirst vorher informiert.
 - Ein Kauf gilt nur im Store, in dem du ihn getätigt hast. Ein Wechsel zwischen Android und iOS überträgt das Abo nicht. Auf neuen Geräten mit demselben Store-Konto kannst du Käufe wiederherstellen.
 
 ## 5. Rückerstattung
 
-Rückerstattungen laufen über Google bzw. Apple nach deren Richtlinien. Bei Google Play können wir in begründeten Fällen auch selbst eine Rückerstattung auslösen, bei Apple kann das nur Apple. In der Schweiz besteht für Online-Käufe kein gesetzliches Widerrufsrecht. Widerrufs- oder Erstattungsrechte, die dir die Stores einräumen, sowie zwingende gesetzliche Ansprüche bleiben vorbehalten.
+Rückerstattungen laufen über Google bzw. Apple nach deren Richtlinien. Bei Google Play können wir in begründeten Fällen auch selbst eine Rückerstattung auslösen, bei Apple kann das nur Apple. In der Schweiz besteht für Online-Käufe kein gesetzliches Widerrufsrecht. Widerrufs- oder Erstattungsrechte, die dir die Stores einräumen, die anteilige Erstattung nach Ziffer 10 sowie zwingende gesetzliche Ansprüche bleiben vorbehalten.
 
 ## 6. Alter und Minderjährige
 
@@ -51,12 +50,12 @@ Die Preise in SortUp sind automatisch berechnete Schätzungen. Sie sind eher vor
 
 **So entsteht die Schätzung**
 
-- Grundlage ist der öffentliche Price Guide von Cardmarket. Verwendet wird der Mittelwert aus dem Durchschnittspreis der letzten 7 Tage und dem Tiefstpreis.
-- Bei Pokémon gilt der Preis pro Druck.
-- Bei Yu-Gi-Oh! gilt grundsätzlich der Cardmarket-Preis. Hat ein Set-Code mehrere Raritäten, gilt jede Rarität als «höher», deren TCGplayer-Preis über dem der günstigsten Rarität desselben Codes liegt. Für eine solche Rarität nehmen wir den US-Preis von TCGplayer (über YGOPRODeck, umgerechnet aus USD), aber nur, wenn er über dem Cardmarket-Preis liegt. Für die günstigste Rarität und für Karten mit nur einer Rarität gilt immer der Cardmarket-Preis. Wählst du keine Rarität, zählt die günstigste Rarität mit Preis.
-- Hat eine Karte keinen Preis, kommt sie in den Stapel Bulk. Im Scanner und im CSV-Export steht dann der Hinweis «Preis fehlt – auf Cardmarket prüfen».
-- In CHF umgerechnet wird mit Referenzkursen der Europäischen Zentralbank, die an Arbeitstagen einmal täglich veröffentlicht werden. Sind keine neuen Kurse erhältlich, gilt der zuletzt gespeicherte Kurs.
+- Grundlage sind vor allem die Verkaufsdurchschnitte aus dem öffentlichen Price Guide von Cardmarket. Fehlen Verkaufswerte, kann die App auf günstigste Angebote ausweichen und markiert den Preis dann als unsicher.
+- Bei Yu-Gi-Oh! enthält der Price Guide keine Angaben zu Set und Rarität. Für einzelne Drucke und Raritäten zieht die App deshalb zusätzlich US-Preise von TCGplayer (über YGOPRODeck) heran.
+- Hat eine Karte keinen Preis, markiert die App sie zum Prüfen.
+- In CHF umgerechnet wird mit Referenzkursen der Europäischen Zentralbank. Sind keine neuen Kurse erhältlich, gilt der zuletzt gespeicherte Kurs.
 - Die Preise sind nur so aktuell wie das letzte Daten-Update in der App.
+- Wir können die Berechnung jederzeit anpassen, um die Schätzungen zu verbessern.
 
 **Warum der tatsächliche Wert abweichen kann**
 
@@ -130,7 +129,7 @@ Wie wir mit Personendaten umgehen, steht in der Datenschutzerklärung auf [sortu
 
 ## 15. Änderungen dieser Bedingungen
 
-Wir können diese Bedingungen ändern, etwa bei neuen Funktionen oder geändertem Recht. Änderungen teilen wir in der App oder auf sortup.ch mit. Für laufende Abos gelten sie erst ab der nächsten Verlängerung. Bist du nicht einverstanden, kannst du dein Abo vorher kündigen.
+Wir können diese Bedingungen aus sachlichen Gründen ändern, etwa bei neuen Funktionen oder geändertem Recht. Wesentliche Änderungen zeigen wir dir in der App an. Die App kannst du danach erst weiter nutzen, wenn du der neuen Fassung zugestimmt hast. Für ein laufendes Abo gilt die neue Fassung ab der nächsten Verlängerung. Bist du nicht einverstanden, kannst du das Abo vorher kündigen und bis zum Ende der bezahlten Laufzeit zu den bisherigen Bedingungen nutzen.
 
 ## 16. Anwendbares Recht und Gerichtsstand
 

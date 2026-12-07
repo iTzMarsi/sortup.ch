@@ -1,19 +1,19 @@
 # Conditions d’utilisation (CG)
 
-État : 30 novembre 2026.
+État : 7 décembre 2026.
 
 ## 1. Champ d’application et fournisseur
 
-Les présentes conditions d’utilisation s’appliquent à l’app SortUp pour Android et iOS. Le fournisseur et ton partenaire contractuel est Sören Rechberger, entreprise individuelle, Büelhofstrasse 44, 8405 Winterthour, Suisse (« nous »). Contact : <support@sortup.ch>. En confirmant lors du premier lancement, tu acceptes ces conditions. Si elles changent de manière importante, nous te demandons à nouveau ton accord dans l’app. Tu les trouves à tout moment dans l’app et sur [sortup.ch/agb](agb.html). Pour l’achat et le paiement, les conditions de Google Play ou de l’App Store d’Apple s’appliquent en outre.
+Les présentes conditions d’utilisation s’appliquent à l’app SortUp pour Android et iOS. Le fournisseur et ton partenaire contractuel est Sören Rechberger, entreprise individuelle, Büelhofstrasse 44, 8405 Winterthour, Suisse (« nous »). Contact : <support@sortup.ch>. En confirmant activement lors du premier lancement, tu acceptes ces conditions. L’app enregistre quelle version tu as acceptée et quand. Le chiffre 15 s’applique aux modifications. Tu les trouves à tout moment dans l’app et sur [sortup.ch/agb](agb.html). Pour l’achat et le paiement, les conditions de Google Play ou de l’App Store d’Apple s’appliquent en outre.
 
 ## 2. Ce que fait SortUp
 
-SortUp reconnaît des cartes à collectionner (Yu-Gi-Oh!, Pokémon internationales et japonaises) avec la caméra, estime leur prix en CHF et les trie en trois piles : Bulk, Lot et Unité. L’app fonctionne en principe hors ligne. Pour mettre à jour les données de cartes, de prix et de taux de change, elle a besoin d’une connexion Internet.
+SortUp reconnaît des cartes à collectionner (Yu-Gi-Oh!, Pokémon internationales et japonaises) avec la caméra, estime leur prix en CHF (au choix en EUR ou en USD) et les trie en trois piles : Bulk, Lot et Unité. Tu peux ajuster les seuils de prix des piles. Le scan, le tri et tes sessions enregistrées fonctionnent aussi hors ligne. Pour des données de cartes, de prix et de taux de change à jour ainsi que pour les achats, l’app a besoin d’une connexion Internet.
 
-- **Phase bêta :** la bêta dure en principe jusqu’au 31 décembre 2026. Pendant la bêta, les limites de la version gratuite s’appliquent déjà. Tu ne peux pas encore acheter Pro ni Business pendant la bêta. L’app affiche déjà les prix prévus pour que tu saches ce qui s’appliquera après la bêta. Ces prix sont indicatifs. Avant la fin de la bêta, nous t’informons dans l’app. Un abonnement payant n’est conclu que si tu le souscris ensuite toi-même dans le store.
+- **Phase bêta :** SortUp est en principe en phase bêta jusqu’au 31 décembre 2026. Pendant cette période, l’app peut encore contenir des erreurs et certains processus peuvent changer. Les limites de la version gratuite s’appliquent déjà. Tu peux déjà souscrire Pro et Business à titre payant pendant la bêta ; les chiffres 4 et 5 s’appliquent alors.
 - **Gratuit :** 100 scans en 7 jours et jusqu’à 2 sessions. Après 7 jours, le compteur de scans est remis à zéro. L’app t’indique quand. Tu peux continuer à ouvrir les sessions que tu as créées auparavant.
 - **Pro :** scans et sessions illimités, export en texte et en CSV ainsi que sauvegarde sous forme de fichier.
-- **Business :** tout ce que contient Pro, plus un mode rachat qui transforme un tri en offre de rachat. Conçu pour les marchands et les boutiques.
+- **Business :** tout ce que contient Pro, plus un mode rachat qui transforme un tri en offre de rachat selon tes propres taux de rachat. Conçu pour les marchands et les boutiques.
 - Tu peux restaurer un fichier de sauvegarde dans toutes les versions, même sans abonnement.
 - Nous pouvons faire évoluer les fonctionnalités (voir chiffre 10).
 
@@ -25,21 +25,20 @@ Nous t’accordons un droit simple et non transférable d’utiliser l’app sur
 - d’extraire de l’app des données de cartes ou de prix de manière automatisée et de les diffuser ;
 - de contourner des mesures techniques de protection ou des restrictions d’utilisation.
 
-Tous les droits sur l’app nous restent acquis.
+Tu peux utiliser tes propres exports et fichiers de sauvegarde pour tes besoins. Tous les droits sur l’app nous restent acquis.
 
 ## 4. Abonnements et achats
 
-- Pendant la phase bêta, il n’y a rien à acheter. Les points suivants s’appliquent à partir de la fin de la bêta.
 - Les achats se font exclusivement via Google Play ou l’App Store. Les prix en CHF qui y sont affichés s’appliquent.
 - Pro et Business sont proposés sous forme d’abonnement d’une durée hebdomadaire, mensuelle ou annuelle. Des rabais peuvent s’appliquer aux durées plus longues. La durée, le prix, le mode de paiement et les éventuels rabais te sont indiqués dans le store avant la souscription et s’appliquent tels qu’indiqués.
-- Un abonnement se renouvelle automatiquement pour la même durée si tu ne le résilies pas à temps avant son échéance. Tu le résilies dans les réglages d’abonnement de ton compte Google ou Apple. Le délai de résiliation est régi par les règles du store concerné.
-- Nous pouvons proposer des périodes d’essai via des codes promotionnels. Ce qui s’applique à leur échéance t’est indiqué dans le store lors de l’utilisation du code.
+- Un abonnement se renouvelle automatiquement pour la même durée si tu ne le résilies pas à temps avant son échéance. Tu le résilies dans les réglages d’abonnement de ton compte Google ou Apple. Le délai de résiliation est régi par les règles du store concerné. Après une résiliation, tu peux continuer à utiliser l’abonnement jusqu’à la fin de la période déjà payée.
+- Nous pouvons proposer des périodes d’essai via des codes promotionnels. Un abonnement que tu démarres avec un tel code se renouvelle à titre payant après la période gratuite si tu ne le résilies pas avant dans le store. Ce qui s’applique à leur échéance t’est indiqué dans le store lors de l’utilisation du code.
 - Les modifications de prix des abonnements en cours suivent la procédure du store concerné. Tu en es informé·e au préalable.
 - Un achat n’est valable que dans le store où tu l’as effectué. Passer d’Android à iOS ou inversement ne transfère pas l’abonnement. Sur de nouveaux appareils avec le même compte store, tu peux restaurer tes achats.
 
 ## 5. Remboursement
 
-Les remboursements passent par Google ou Apple selon leurs directives. Sur Google Play, nous pouvons aussi déclencher nous-mêmes un remboursement dans les cas justifiés ; chez Apple, seul Apple peut le faire. En Suisse, il n’existe pas de droit légal de révocation pour les achats en ligne. Les droits de révocation ou de remboursement que t’accordent les stores ainsi que les prétentions légales impératives demeurent réservés.
+Les remboursements passent par Google ou Apple selon leurs directives. Sur Google Play, nous pouvons aussi déclencher nous-mêmes un remboursement dans les cas justifiés ; chez Apple, seul Apple peut le faire. En Suisse, il n’existe pas de droit légal de révocation pour les achats en ligne. Les droits de révocation ou de remboursement que t’accordent les stores, le remboursement au prorata selon le chiffre 10 ainsi que les prétentions légales impératives demeurent réservés.
 
 ## 6. Âge et mineurs
 
@@ -51,12 +50,12 @@ Les prix dans SortUp sont des estimations calculées automatiquement. Ils sont p
 
 **Comment l’estimation est calculée**
 
-- La base est le Price Guide public de Cardmarket. On utilise la moyenne entre le prix moyen des 7 derniers jours et le prix le plus bas.
-- Pour Pokémon, le prix par impression s’applique.
-- Pour Yu-Gi-Oh!, c’est en principe le prix Cardmarket qui s’applique. Si un code de set comporte plusieurs raretés, toute rareté dont le prix TCGplayer est supérieur à celui de la rareté la moins chère du même code est considérée comme « supérieure ». Pour une telle rareté, nous prenons le prix américain de TCGplayer (via YGOPRODeck, converti depuis l’USD), mais seulement s’il est supérieur au prix Cardmarket. Pour la rareté la moins chère et pour les cartes n’ayant qu’une seule rareté, c’est toujours le prix Cardmarket qui s’applique. Si tu ne choisis pas de rareté, c’est la rareté la moins chère avec un prix qui compte.
-- Si une carte n’a pas de prix, elle va dans la pile Bulk. Le scanner et l’export CSV affichent alors la mention « Prix manquant – vérifier sur Cardmarket ».
-- La conversion en CHF se fait avec les cours de référence de la Banque centrale européenne, publiés une fois par jour les jours ouvrables. Si aucun nouveau cours n’est disponible, le dernier cours enregistré s’applique.
+- La base est principalement constituée des moyennes de vente du Price Guide public de Cardmarket. S’il manque des valeurs de vente, l’app peut se rabattre sur les offres les moins chères et marque alors le prix comme incertain.
+- Pour Yu-Gi-Oh!, le Price Guide ne contient pas d’indications sur le set et la rareté. Pour certaines impressions et raretés, l’app utilise donc en plus les prix américains de TCGplayer (via YGOPRODeck).
+- Si une carte n’a pas de prix, l’app la marque à vérifier.
+- La conversion en CHF se fait avec les cours de référence de la Banque centrale européenne. Si aucun nouveau cours n’est disponible, le dernier cours enregistré s’applique.
 - Les prix ne sont jamais plus récents que la dernière mise à jour des données dans l’app.
+- Nous pouvons adapter le calcul à tout moment pour améliorer les estimations.
 
 **Pourquoi la valeur réelle peut différer**
 
@@ -130,7 +129,7 @@ La manière dont nous traitons les données personnelles est décrite dans la po
 
 ## 15. Modifications des présentes conditions
 
-Nous pouvons modifier ces conditions, par exemple en cas de nouvelles fonctions ou de modification du droit. Nous communiquons les modifications dans l’app ou sur sortup.ch. Pour les abonnements en cours, elles ne s’appliquent qu’à partir du prochain renouvellement. Si tu n’es pas d’accord, tu peux résilier ton abonnement avant.
+Nous pouvons modifier ces conditions pour des raisons objectives, par exemple en cas de nouvelles fonctions ou de modification du droit. Nous t’affichons les modifications importantes dans l’app. Tu ne peux ensuite continuer à utiliser l’app qu’après avoir accepté la nouvelle version. Pour un abonnement en cours, la nouvelle version s’applique à partir du prochain renouvellement. Si tu n’es pas d’accord, tu peux résilier l’abonnement avant et l’utiliser aux conditions précédentes jusqu’à la fin de la période payée.
 
 ## 16. Droit applicable et for
 

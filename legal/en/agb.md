@@ -1,19 +1,19 @@
 # Terms of Use
 
-Last updated: 30 November 2026.
+Last updated: 7 December 2026.
 
 ## 1. Scope and provider
 
-These terms of use apply to the SortUp app for Android and iOS. The provider and your contractual partner is Sören Rechberger, sole proprietor, Büelhofstrasse 44, 8405 Winterthur, Switzerland ("we"). Contact: <support@sortup.ch>. By confirming when you first start the app, you accept these terms. If they change materially, we will ask for your consent again in the app. You can find them at any time in the app and at [sortup.ch/agb](agb.html). The terms of Google Play or the Apple App Store also apply to the purchase process and payment.
+These terms of use apply to the SortUp app for Android and iOS. The provider and your contractual partner is Sören Rechberger, sole proprietor, Büelhofstrasse 44, 8405 Winterthur, Switzerland ("we"). Contact: <support@sortup.ch>. By actively confirming when you first start the app, you accept these terms. The app stores which version you accepted and when. Section 15 applies to changes. You can find them at any time in the app and at [sortup.ch/agb](agb.html). The terms of Google Play or the Apple App Store also apply to the purchase process and payment.
 
 ## 2. What SortUp does
 
-SortUp recognises trading cards (Yu-Gi-Oh!, Pokémon international and Japanese) using the camera, estimates their price in CHF and sorts them into three piles: Bulk, Lot and Single. The app basically works offline. It needs an internet connection to update card, price and exchange-rate data.
+SortUp recognises trading cards (Yu-Gi-Oh!, Pokémon international and Japanese) using the camera, estimates their price in CHF (optionally in EUR or USD) and sorts them into three piles: Bulk, Lot and Single. You can adjust the price limits of the piles. Scanning, sorting and your saved sessions also work offline. The app needs an internet connection for current card, price and exchange-rate data and for purchases.
 
-- **Beta phase:** The beta is expected to run until 31 December 2026. The limits of the free version already apply during the beta. You cannot buy Pro or Business during the beta yet. The app already shows the planned prices so that you know what will apply after the beta. These prices are non-binding. We will inform you in the app before the beta ends. A paid subscription only comes about if you take one out yourself in the store afterwards.
+- **Beta phase:** SortUp is expected to be in a beta phase until 31 December 2026. During this time the app may still contain errors, and individual processes may change. The limits of the free version already apply. You can already take out paid Pro and Business subscriptions during the beta; sections 4 and 5 apply to them.
 - **Free:** 100 scans within 7 days and up to 2 sessions. After 7 days the scan counter is reset. The app shows you when that is. You can keep opening sessions you created earlier.
 - **Pro:** unlimited scanning and unlimited sessions, export as text and CSV, and backup as a file.
-- **Business:** everything in Pro, plus a buying mode that turns a sorting into a purchase offer. Intended for dealers and shops.
+- **Business:** everything in Pro, plus a buying mode that turns a sorting into a purchase offer using your own buying rates. Intended for dealers and shops.
 - You can restore a backup file in every version, even without a subscription.
 - We may further develop the range of functions (see section 10).
 
@@ -25,21 +25,20 @@ We grant you a simple, non-transferable right to use the app on your devices for
 - read out card or price data from the app by automated means and redistribute it;
 - circumvent technical protection or usage restrictions.
 
-All rights to the app remain with us.
+You may use your own exports and backup files for your purposes. All rights to the app remain with us.
 
 ## 4. Subscriptions and purchases
 
-- There is nothing to buy during the beta phase. The following points apply from the end of the beta.
 - Purchases are made exclusively via Google Play or the App Store. The prices in CHF shown there apply.
 - Pro and Business are available as subscriptions with a weekly, monthly or yearly term. Discounts may apply to longer terms. The term, price, payment method and any discounts are shown to you in the store before you subscribe and apply as stated there.
-- A subscription renews automatically for the same term unless you cancel it in good time before it expires. You cancel in the subscription settings of your Google or Apple account. The notice period is governed by the rules of the respective store.
-- We may offer trial periods via promo codes. What applies after they expire is shown to you in the store when you redeem them.
+- A subscription renews automatically for the same term unless you cancel it in good time before it expires. You cancel in the subscription settings of your Google or Apple account. The notice period is governed by the rules of the respective store. After cancelling, you can keep using the subscription until the end of the term already paid for.
+- We may offer trial periods via promo codes. A subscription you start with such a code renews at a charge after the free period unless you cancel it in the store beforehand. What applies after they expire is shown to you in the store when you redeem them.
 - Price changes for running subscriptions follow the procedure of the respective store. You will be informed beforehand.
 - A purchase only applies in the store where you made it. Switching between Android and iOS does not transfer the subscription. You can restore purchases on new devices with the same store account.
 
 ## 5. Refunds
 
-Refunds are handled by Google or Apple in accordance with their policies. On Google Play we can also issue a refund ourselves in justified cases; with Apple only Apple can do so. In Switzerland there is no statutory right of withdrawal for online purchases. Rights of withdrawal or refund granted to you by the stores, as well as mandatory statutory claims, remain reserved.
+Refunds are handled by Google or Apple in accordance with their policies. On Google Play we can also issue a refund ourselves in justified cases; with Apple only Apple can do so. In Switzerland there is no statutory right of withdrawal for online purchases. Rights of withdrawal or refund granted to you by the stores, the pro rata refund under section 10 and mandatory statutory claims, remain reserved.
 
 ## 6. Age and minors
 
@@ -51,12 +50,12 @@ The prices in SortUp are automatically calculated estimates. They are set rather
 
 **How the estimate is made**
 
-- The basis is the public Cardmarket Price Guide. We use the mean of the average price of the last 7 days and the lowest price.
-- For Pokémon, the price per print applies.
-- For Yu-Gi-Oh!, the Cardmarket price generally applies. If a set code has several rarities, every rarity whose TCGplayer price is above that of the cheapest rarity of the same code counts as "higher". For such a rarity we use the US price from TCGplayer (via YGOPRODeck, converted from USD), but only if it is above the Cardmarket price. For the cheapest rarity and for cards with only one rarity, the Cardmarket price always applies. If you do not choose a rarity, the cheapest rarity with a price counts.
-- If a card has no price, it goes into the Bulk pile. The scanner and the CSV export then show the note "Price missing – check on Cardmarket".
-- Conversion into CHF uses reference rates of the European Central Bank, which are published once a day on working days. If no new rates are available, the last stored rate applies.
+- The basis is mainly the sales averages from the public Cardmarket Price Guide. If sales values are missing, the app may fall back on the lowest offers and then marks the price as uncertain.
+- For Yu-Gi-Oh!, the Price Guide contains no information on set and rarity. For individual prints and rarities the app therefore also uses US prices from TCGplayer (via YGOPRODeck).
+- If a card has no price, the app marks it for checking.
+- Conversion into CHF uses reference rates of the European Central Bank. If no new rates are available, the last stored rate applies.
 - The prices are only as current as the last data update in the app.
+- We may adjust the calculation at any time to improve the estimates.
 
 **Why the actual value may differ**
 
@@ -130,7 +129,7 @@ How we handle personal data is set out in the privacy policy at [sortup.ch/daten
 
 ## 15. Changes to these terms
 
-We may change these terms, for example in the case of new functions or changes in the law. We will announce changes in the app or on sortup.ch. For running subscriptions they only apply from the next renewal. If you do not agree, you can cancel your subscription beforehand.
+We may change these terms for objective reasons, for example in the case of new functions or changes in the law. We will show you material changes in the app. You can then only continue using the app once you have agreed to the new version. For a running subscription, the new version applies from the next renewal. If you do not agree, you can cancel the subscription beforehand and use it under the previous terms until the end of the paid term.
 
 ## 16. Applicable law and place of jurisdiction
 
