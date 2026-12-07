@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Gilt für die App SortUp und die Website sortup.ch. Stand: 30. November 2026.
+Gilt für die App SortUp und die Website sortup.ch. Stand: 7. Dezember 2026.
 
 ## 1. Wer ist verantwortlich?
 
@@ -26,7 +26,7 @@ Wir bearbeiten Personendaten nach dem Schweizer Datenschutzgesetz (DSG).
 
 ### Kamera und Scans
 
-Die App fragt beim ersten Scan nach der Kameraberechtigung. Sie verarbeitet die Einzelbilder der Kamera während des Scans vorübergehend im Arbeitsspeicher deines Geräts. Dabei werden keine Foto- oder Videodateien erstellt, gespeichert oder hochgeladen. Die Ergebnisse (erkannte Karten, geschätzte Preise, Stapel, Sitzungen, Einstellungen) speichert die App lokal auf deinem Gerät. Ebenfalls lokal speichert sie, wann du den Nutzungsbedingungen und der Datenschutzerklärung zugestimmt hast. Du löschst diese Daten in der App oder indem du die App deinstallierst. Was in Backups landet, steht weiter unten unter [«Backups, Sicherungsdatei und Teilen»](#backups-und-teilen).
+Die App fragt beim ersten Scan nach der Kameraberechtigung. Sie verarbeitet die Einzelbilder der Kamera während des Scans vorübergehend im Arbeitsspeicher deines Geräts. Dabei werden keine Foto- oder Videodateien erstellt, gespeichert oder hochgeladen. Die Ergebnisse (erkannte Karten, geschätzte Preise, Stapel, Sitzungen, Einstellungen) speichert die App lokal auf deinem Gerät. Ebenfalls lokal speichert sie, wann du die Nutzungsbedingungen akzeptiert und die Datenschutzerklärung zur Kenntnis genommen hast. Du löschst diese Daten in der App oder indem du die App deinstallierst. Was in Backups landet, steht weiter unten unter [«Backups, Sicherungsdatei und Teilen»](#backups-und-teilen).
 
 ### Gratis-Scan-Zähler {#zaehler-gratis-scans}
 
@@ -40,8 +40,9 @@ Die App lädt diese Daten direkt bei den unten genannten Anbietern herunter. Dab
 | --- | --- | --- |
 | [YGOPRODeck](https://ygoprodeck.com/privacy-policy/) | Yu-Gi-Oh!-Kartendaten, US-Preise (TCGplayer) | Staat nicht bekannt, siehe Ziffer 4 |
 | Cardmarket | Öffentlicher Price Guide (Yu-Gi-Oh! und Pokémon) | Sammelkartenmarkt GmbH & Co. KG, Berlin, Deutschland |
-| [TCGdex](https://www.tcgdex.net/privacy-policy) | Pokémon-Kartendaten | Florian Bouillon, Bearbeitung in der EU (laut eigener Angabe) |
 | [Frankfurter](https://frankfurter.dev/) | Wechselkurse der Europäischen Zentralbank | Open-Source-Projekt, Auslieferung über Cloudflare. Erhebt nach eigenen Angaben keine Personendaten. |
+
+Der Pokémon-Kartenkatalog stammt von [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT-Lizenz) und ist in der App enthalten. Dafür baut die App keine Verbindung zu TCGdex auf.
 
 ### Texterkennung mit Google ML Kit
 
@@ -49,13 +50,15 @@ Für die Texterkennung nutzt die App ML Kit von Google. Die Erkennung läuft auf
 
 ### Käufe und Abos
 
-Käufe laufen über Google Play bzw. den App Store. Google und Apple bearbeiten deine Konto- und Zahlungsdaten in eigener Verantwortung. Die App fragt deinen Abo-Status direkt beim Store ab und speichert ihn lokal (bis 7 Tage ohne Internet gültig). Über die Entwicklerkonsolen erhalten wir Angaben zu den Käufen, etwa Bestellnummer, Produkt, Zeitpunkt, Land, Betrag und Status, aber keine Zahlungsdaten. Diese Angaben brauchen wir für die Buchhaltung.
+Käufe laufen über Google Play bzw. den App Store. Google und Apple bearbeiten deine Konto- und Zahlungsdaten in eigener Verantwortung. Die App fragt deinen Abo-Status direkt beim Store ab und speichert ihn lokal (bis 7 Tage ohne Internet gültig). Über die Entwicklerkonsolen erhalten wir Angaben zu den Käufen, etwa Bestellnummer, Produkt, Zeitpunkt, Land, Betrag und Status, aber keine Zahlungsdaten. Wir nutzen diese Angaben, um Käufe und Abos zu verwalten, Anfragen dazu zu beantworten und unsere Buchhaltung zu führen.
 
 ### Feedback
 
 Nach einer Scan-Runde ab 5 Karten kannst du uns freiwillig Feedback geben. Die App schickt nur deine Sterne-Bewertung (1–5) und deinen Text (höchstens 300 Zeichen) an eine Cloud-Funktion bei Google Cloud in Zürich (Schweiz). App-Version, Gerät, Betriebssystem und Abo-Stufe gehen dabei nicht mit. Die Funktion leitet das Feedback über unseren E-Mail-Dienst Hostpoint an support@sortup.ch weiter und speichert es selbst nicht. Technisch bedingt sieht Google Cloud deine IP-Adresse und löscht die Zugriffsprotokolle nach höchstens 30 Tagen. Betrieb und Wartung der Cloud-Funktionen übernimmt ein von uns beauftragter IT-Dienstleister in der Schweiz als Auftragsbearbeiter. Er darf die Daten nur in unserem Auftrag bearbeiten.
 
 Klappt der direkte Versand nicht, zum Beispiel ohne Internetverbindung, öffnet sich deine Mail-App mit einer vorbereiteten Nachricht. Diese enthält zusätzlich App-Version, Betriebssystem (iOS oder Android) und Abo-Stufe. Du siehst vor dem Senden, was drinsteht. Weil die Nachricht aus deinem eigenen Postfach kommt, erhalten wir dann auch deine E-Mail-Adresse. Wir nutzen das Feedback, um die App zu verbessern und dir allenfalls zu antworten.
+
+Gibst du 4 oder 5 Sterne, bietet dir die App an, SortUp im App Store bzw. bei Google Play zu bewerten. Diese Bewertung läuft vollständig über Apple bzw. Google, wir erhalten dabei keine Daten von dir.
 
 ### Kontakt per E-Mail
 
@@ -69,7 +72,9 @@ Je nach Einstellung deines Geräts kommen deine Sammlung (die Sitzungen mit den 
 - **Android:** Installierst du SortUp neu aus dem Play Store, kommen deine Sitzungen nur zurück, wenn die Google-Sicherung aktiv ist. Sie läuft etwa einmal pro Tag, Änderungen der letzten Stunden können deshalb fehlen. Installierst du die App aus einer heruntergeladenen Datei (APK), sind die Sitzungen weg.
 - **Beide:** Setzt du dein Handy zurück oder wechselst du ohne Backup auf ein neues, sind deine Sitzungen weg.
 
-Sicher vor all diesen Fällen bist du nur mit einer Sicherungsdatei. Mit Pro kannst du sie unter Einstellungen › Datensicherung erstellen. Für verlorene Sitzungen haften wir im Rahmen der Nutzungsbedingungen nicht (Ziffern 11 und 12 der [AGB](agb.html#deine-verantwortung)). Sie entsteht nur, wenn du das selbst auslöst, und liegt dort, wo du sie speicherst. Wir erhalten sie nicht. Eine Sicherungsdatei wiederherstellen kannst du auch ohne Abo. Den Export als Text oder CSV und das Scan-Protokoll teilst du ebenfalls nur, wenn du das selbst auslöst. Für die gewählte Ziel-App gelten deren Datenschutzbestimmungen.
+Sicher vor all diesen Fällen bist du nur mit einer Sicherungsdatei. Mit Pro kannst du sie unter Einstellungen › Datensicherung erstellen. Sie enthält deine Sitzungen und Vorlagen, entsteht nur, wenn du das selbst auslöst, und liegt dort, wo du sie speicherst. Wir erhalten sie nicht. Wo du die Datei speicherst und mit wem du sie teilst, liegt bei dir. Eine Sicherungsdatei wiederherstellen kannst du auch ohne Abo. Für verlorene Sitzungen haften wir im Rahmen der Nutzungsbedingungen nicht (Ziffern 11 und 12 der [AGB](agb.html#deine-verantwortung)).
+
+Den Export als Text oder CSV und das Scan-Protokoll teilst du nur, wenn du das selbst auslöst. Für die gewählte Ziel-App gelten deren Datenschutzbestimmungen.
 
 ### Website sortup.ch {#webseite}
 
@@ -77,15 +82,15 @@ Die Website wird bei GitHub Pages gehostet (GitHub, Inc., USA, ein Unternehmen v
 
 ### Warteliste
 
-Auf sortup.ch kannst du dich für die Beta-Warteliste eintragen. Das Formular schickt deine E-Mail-Adresse und freiwillig deinen Handy-Typ (iPhone oder Android) an eine Cloud-Funktion bei Google Cloud in Zürich. Sie leitet die Angaben über unseren E-Mail-Dienst Hostpoint an support@sortup.ch weiter und speichert selbst nichts. Für Zugriffsprotokolle und den Betrieb gilt dasselbe wie beim Feedback. Ein verstecktes Feld dient nur dem Schutz vor Spam-Bots und bleibt bei dir leer. Klappt der Versand nicht, bietet dir die Seite an, dieselben Angaben per E-Mail zu senden. Wir nutzen deine Angaben nur, um dich über die Beta und den Start von SortUp zu informieren. Du kannst dich jederzeit per E-Mail an <support@sortup.ch> wieder austragen.
+Auf sortup.ch kannst du dich in die Warteliste für den Start von SortUp eintragen. Das Formular schickt deine E-Mail-Adresse und freiwillig deinen Handy-Typ (iPhone oder Android) an eine Cloud-Funktion bei Google Cloud in Zürich. Sie leitet die Angaben über unseren E-Mail-Dienst Hostpoint an support@sortup.ch weiter und speichert selbst nichts. Für Zugriffsprotokolle und den Betrieb gilt dasselbe wie beim Feedback. Ein verstecktes Feld dient nur dem Schutz vor Spam-Bots und bleibt bei dir leer. Klappt der Versand nicht, bietet dir die Seite an, dieselben Angaben per E-Mail zu senden. Wir nutzen deine Angaben nur, um dich über den Start von SortUp zu informieren, also darüber, wann die App im App Store und bei Google Play bereitsteht. Den Handy-Typ brauchen wir, um dir gleich den passenden Store-Link zu schicken. Jede dieser Mails enthält einen Hinweis, wie du dich abmeldest. Du kannst dich jederzeit per E-Mail an <support@sortup.ch> wieder austragen. Spätestens 3 Monate nach dem offiziellen Start von SortUp löschen wir die Warteliste.
 
 ## 4. Bekanntgabe ins Ausland
 
 Einige der genannten Empfänger sitzen ausserhalb der Schweiz:
 
 - **Schweiz:** Die Cloud-Funktionen für Feedback und Warteliste laufen in der Google-Cloud-Region Zürich. E-Mail und Domain liegen bei Hostpoint in der Schweiz.
-- **EU/EWR (Deutschland für Cardmarket, EU für TCGdex):** Diese Staaten bieten laut Anhang 1 der Datenschutzverordnung (DSV) einen angemessenen Datenschutz.
-- **USA:** Google (ML Kit, Google Cloud) und GitHub (Website) haben ihren Sitz in den USA. US-Unternehmen, die nach dem Swiss-U.S. Data Privacy Framework zertifiziert sind, gelten als angemessen geschützt. GitHub beruft sich in seinem Privacy Statement auf dieses Framework.
+- **EU/EWR (Deutschland für Cardmarket):** Diese Staaten bieten laut Anhang 1 der Datenschutzverordnung (DSV) einen angemessenen Datenschutz.
+- **USA:** Google (ML Kit, Google Cloud) und GitHub (Website) haben ihren Sitz in den USA. US-Unternehmen, die nach dem Swiss-U.S. Data Privacy Framework zertifiziert sind, gelten als angemessen geschützt. Google LLC ist danach zertifiziert, GitHub beruft sich in seinem Privacy Statement ebenfalls auf dieses Framework. Die Bekanntgabe an Google und GitHub stützen wir darauf.
 - **Andere oder unbekannte Staaten:** YGOPRODeck gibt Betreiber und Serverstandort nicht eindeutig an. Datenquellen können ihre Daten zudem über Content-Delivery-Netzwerke (z. B. Cloudflare) weltweit ausliefern. Deine Anfrage kann deshalb auch in Staaten ohne angemessenen Datenschutz bearbeitet werden. Diese Bekanntgabe stützen wir auf Art. 17 Abs. 1 lit. b Ziff. 1 DSG: Sie steht in unmittelbarem Zusammenhang mit der Abwicklung des Nutzungsvertrags mit dir, weil die App ohne diese Abrufe keine Karten-, Preis- und Kursdaten laden kann.
 
 ## 5. Wie lange Daten gespeichert werden
@@ -94,15 +99,15 @@ Einige der genannten Empfänger sitzen ausserhalb der Schweiz:
 - Gratis-Scan-Zähler: wird alle 7 Tage zurückgesetzt und kann im Speicher des Betriebssystems auch nach dem Löschen der App bestehen bleiben.
 - Sicherungsdateien: liegen bei dir, bis du sie selbst löschst.
 - E-Mails und Feedback: bis dein Anliegen erledigt ist, danach höchstens 24 Monate.
-- Warteliste (einschliesslich der weitergeleiteten E-Mails): bis du dich austrägst oder wir die Warteliste nach dem Start auflösen.
+- Warteliste (einschliesslich der weitergeleiteten E-Mails): bis du dich austrägst, spätestens 3 Monate nach dem offiziellen Start von SortUp.
 - Protokolle der Cloud-Funktionen (mit IP-Adresse): höchstens 30 Tage.
 - Server-Protokolle der Website: legt GitHub fest.
-- Kaufangaben: 10 Jahre, wegen der gesetzlichen Aufbewahrungspflicht für Buchhaltungsunterlagen (Art. 958f OR).
+- Kaufangaben: Was für die Buchhaltung nötig ist, 10 Jahre (gesetzliche Aufbewahrungspflicht, Art. 958f OR). Weitere Angaben, sobald sie für die Verwaltung des Abos nicht mehr nötig sind.
 - Bei den anderen Drittanbietern gelten deren eigene Fristen.
 
 ## 6. Datensicherheit
 
-App, Website und Cloud-Funktionen übertragen Daten nur verschlüsselt (HTTPS). Lokale Daten liegen im geschützten App-Speicher deines Geräts. Da es keine Konten gibt, bearbeiten wir so wenige Personendaten wie möglich.
+App, Website und Cloud-Funktionen übertragen Daten nur verschlüsselt (HTTPS). Lokale Daten liegen im geschützten App-Speicher deines Geräts. Da es keine Konten gibt, bearbeiten wir so wenige Personendaten wie möglich. Für die Daten, die wir bearbeiten, treffen wir angemessene technische und organisatorische Schutzmassnahmen. Eine absolute Sicherheit gibt es bei Datenübertragung und Speicherung aber nicht.
 
 ## 7. Keine automatisierten Einzelentscheidungen
 
@@ -110,13 +115,13 @@ SortUp trifft keine automatisierten Einzelentscheidungen im Sinne von Art. 21 DS
 
 ## 8. Deine Rechte
 
-Du hast die Rechte nach dem Schweizer Datenschutzgesetz. Dazu gehören insbesondere Auskunft über deine Daten (Art. 25 DSG) und, soweit gesetzlich vorgesehen, ihre Herausgabe oder Übertragung (Art. 28 DSG), Berichtigung und Löschung. Du kannst einer Bearbeitung zudem ausdrücklich widersprechen (Art. 30 Abs. 2 lit. b DSG). Schreib dazu an <support@sortup.ch>. Wir können einen Identitätsnachweis verlangen. Daten auf deinem Gerät, in deinen Backups und in deinen Sicherungsdateien kennen wir nicht. Diese löschst du selbst. Für Daten bei Google, Apple, GitHub und den Datenquellen wendest du dich direkt an diese Anbieter.
+Du hast die Rechte nach dem Schweizer Datenschutzgesetz. Dazu gehören insbesondere Auskunft über deine Daten (Art. 25 DSG) und, soweit gesetzlich vorgesehen, ihre Herausgabe oder Übertragung (Art. 28 DSG), Berichtigung und Löschung. Du kannst einer Bearbeitung zudem ausdrücklich widersprechen (Art. 30 Abs. 2 lit. b DSG). Schreib dazu an <support@sortup.ch>. Wir können einen Identitätsnachweis verlangen. Daten auf deinem Gerät, in deinen Backups und in deinen Sicherungsdateien kennen wir nicht. Diese löschst du selbst. Deine Rechte für die von uns verantworteten Bearbeitungen kannst du immer bei uns geltend machen. Für Bearbeitungen, die Google, Apple, GitHub oder die Datenquellen in eigener Verantwortung durchführen, kannst du dich zusätzlich direkt an diese Anbieter wenden.
 
 Du kannst dich ausserdem mit einer Anzeige an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten wenden (EDÖB, Feldeggweg 1, 3003 Bern, [www.edoeb.admin.ch](https://www.edoeb.admin.ch)).
 
 ## 9. Alter
 
-SortUp richtet sich an Personen ab 16 Jahren und ist nicht für Kinder bestimmt.
+SortUp richtet sich an Personen ab 16 Jahren und ist nicht für jüngere Personen bestimmt.
 
 ## 10. Änderungen
 

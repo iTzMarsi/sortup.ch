@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Applies to the SortUp app and the sortup.ch website. Last updated: 30 November 2026.
+Applies to the SortUp app and the sortup.ch website. Last updated: 7 December 2026.
 
 ## 1. Who is responsible?
 
@@ -26,7 +26,7 @@ We process personal data in accordance with the Swiss Federal Act on Data Protec
 
 ### Camera and scans
 
-The app asks for camera permission at the first scan. During the scan, it processes the individual camera frames temporarily in your device's memory. No photo or video files are created, stored or uploaded. The app stores the results (recognised cards, estimated prices, piles, sessions, settings) locally on your device. It also stores locally when you agreed to the terms of use and the privacy policy. You delete these data in the app or by uninstalling the app. What ends up in backups is described below under ["Backups, backup file and sharing"](#backups-und-teilen).
+The app asks for camera permission at the first scan. During the scan, it processes the individual camera frames temporarily in your device's memory. No photo or video files are created, stored or uploaded. The app stores the results (recognised cards, estimated prices, piles, sessions, settings) locally on your device. It also stores locally when you accepted the terms of use and acknowledged the privacy policy. You delete these data in the app or by uninstalling the app. What ends up in backups is described below under ["Backups, backup file and sharing"](#backups-und-teilen).
 
 ### Free scan counter
 
@@ -40,8 +40,9 @@ The app downloads these data directly from the providers listed below. In doing 
 | --- | --- | --- |
 | [YGOPRODeck](https://ygoprodeck.com/privacy-policy/) | Yu-Gi-Oh! card data, US prices (TCGplayer) | Country unknown, see section 4 |
 | Cardmarket | Public Price Guide (Yu-Gi-Oh! and Pokémon) | Sammelkartenmarkt GmbH & Co. KG, Berlin, Germany |
-| [TCGdex](https://www.tcgdex.net/privacy-policy) | Pokémon card data | Florian Bouillon, processing in the EU (according to the provider) |
 | [Frankfurter](https://frankfurter.dev/) | Exchange rates of the European Central Bank | Open-source project, delivered via Cloudflare. According to the provider, it collects no personal data. |
+
+The Pokémon card catalogue comes from [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT licence) and is included in the app. The app does not connect to TCGdex for this.
 
 ### Text recognition with Google ML Kit
 
@@ -49,13 +50,15 @@ For text recognition, the app uses Google's ML Kit. Recognition runs on the devi
 
 ### Purchases and subscriptions
 
-Purchases are made via Google Play or the App Store. Google and Apple process your account and payment data under their own responsibility. The app queries your subscription status directly from the store and stores it locally (valid for up to 7 days without internet). Through the developer consoles we receive information about purchases, such as order number, product, time, country, amount and status, but no payment data. We need this information for our accounting.
+Purchases are made via Google Play or the App Store. Google and Apple process your account and payment data under their own responsibility. The app queries your subscription status directly from the store and stores it locally (valid for up to 7 days without internet). Through the developer consoles we receive information about purchases, such as order number, product, time, country, amount and status, but no payment data. We use this information to manage purchases and subscriptions, to answer enquiries about them and to keep our accounts.
 
 ### Feedback
 
 After a scan round of 5 or more cards, you can voluntarily give us feedback. The app only sends your star rating (1–5) and your text (at most 300 characters) to a cloud function at Google Cloud in Zurich (Switzerland). App version, device, operating system and subscription tier are not sent. The function forwards the feedback via our e-mail service Hostpoint to support@sortup.ch and does not store it itself. For technical reasons, Google Cloud sees your IP address and deletes the access logs after at most 30 days. Operation and maintenance of the cloud functions are handled by an IT service provider in Switzerland commissioned by us as a processor. It may only process the data on our behalf.
 
 If direct sending does not work, for example without an internet connection, your mail app opens with a prepared message. This also contains the app version, operating system (iOS or Android) and subscription tier. You see what it contains before sending. Because the message comes from your own mailbox, we then also receive your e-mail address. We use the feedback to improve the app and, where appropriate, to reply to you.
+
+If you give 4 or 5 stars, the app offers to let you rate SortUp in the App Store or on Google Play. This rating is handled entirely by Apple or Google; we receive no data from you.
 
 ### Contact by e-mail
 
@@ -69,7 +72,9 @@ Depending on your device settings, your collection (the sessions with the scanne
 - **Android:** If you reinstall SortUp from the Play Store, your sessions only come back if Google backup is active. It runs about once a day, so changes from the last few hours may be missing. If you install the app from a downloaded file (APK), the sessions are gone.
 - **Both:** If you reset your phone or switch to a new one without a backup, your sessions are gone.
 
-Only a backup file protects you against all of these cases. With Pro you can create one under Settings › Backup. We are not liable for lost sessions within the scope of the terms of use (sections 11 and 12 of the [terms](agb.html#deine-verantwortung)). The backup file is only created if you trigger it yourself, and it is stored wherever you save it. We do not receive it. You can restore a backup file even without a subscription. You likewise only share the export as text or CSV and the scan log if you trigger this yourself. The privacy policy of the target app you choose applies.
+Only a backup file protects you against all of these cases. With Pro you can create one under Settings › Backup. It contains your sessions and templates, is only created if you trigger it yourself, and is stored wherever you save it. We do not receive it. Where you store the file and who you share it with is up to you. You can restore a backup file even without a subscription. We are not liable for lost sessions within the scope of the terms of use (sections 11 and 12 of the [terms](agb.html#deine-verantwortung)).
+
+You only share the export as text or CSV and the scan log if you trigger this yourself. The privacy policy of the target app you choose applies.
 
 ### Website sortup.ch
 
@@ -77,15 +82,15 @@ The website is hosted on GitHub Pages (GitHub, Inc., USA, a Microsoft company). 
 
 ### Waiting list
 
-On sortup.ch you can sign up for the beta waiting list. The form sends your e-mail address and, voluntarily, your phone type (iPhone or Android) to a cloud function at Google Cloud in Zurich. It forwards the information via our e-mail service Hostpoint to support@sortup.ch and stores nothing itself. The same applies to access logs and operation as for feedback. A hidden field only serves to protect against spam bots and stays empty for you. If sending fails, the page offers to send the same information by e-mail. We only use your information to inform you about the beta and the launch of SortUp. You can unsubscribe at any time by e-mail to <support@sortup.ch>.
+On sortup.ch you can sign up for the waiting list for the launch of SortUp. The form sends your e-mail address and, voluntarily, your phone type (iPhone or Android) to a cloud function at Google Cloud in Zurich. It forwards the information via our e-mail service Hostpoint to support@sortup.ch and stores nothing itself. The same applies to access logs and operation as for feedback. A hidden field only serves to protect against spam bots and stays empty for you. If sending fails, the page offers to send the same information by e-mail. We only use your information to inform you about the launch of SortUp, i.e. when the app is available in the App Store and on Google Play. We need the phone type so we can send you the right store link straight away. Each of these e-mails explains how to unsubscribe. You can unsubscribe at any time by e-mail to <support@sortup.ch>. We delete the waiting list no later than 3 months after the official launch of SortUp.
 
 ## 4. Disclosure abroad
 
 Some of the recipients mentioned are located outside Switzerland:
 
 - **Switzerland:** The cloud functions for feedback and the waiting list run in the Google Cloud region Zurich. E-mail and domain are with Hostpoint in Switzerland.
-- **EU/EEA (Germany for Cardmarket, EU for TCGdex):** According to Annex 1 of the Data Protection Ordinance (DPO), these countries provide an adequate level of data protection.
-- **USA:** Google (ML Kit, Google Cloud) and GitHub (website) are based in the USA. US companies certified under the Swiss-U.S. Data Privacy Framework are considered adequately protected. GitHub refers to this framework in its Privacy Statement.
+- **EU/EEA (Germany for Cardmarket):** According to Annex 1 of the Data Protection Ordinance (DPO), these countries provide an adequate level of data protection.
+- **USA:** Google (ML Kit, Google Cloud) and GitHub (website) are based in the USA. US companies certified under the Swiss-U.S. Data Privacy Framework are considered adequately protected. Google LLC is certified under it, and GitHub also refers to this framework in its Privacy Statement. We base the disclosure to Google and GitHub on this.
 - **Other or unknown countries:** YGOPRODeck does not clearly state its operator and server location. In addition, data sources may deliver their data worldwide via content delivery networks (e.g. Cloudflare). Your request may therefore also be processed in countries without adequate data protection. We base this disclosure on Art. 17 para. 1 let. b no. 1 FADP: it is directly connected with the performance of the user agreement with you, because without these requests the app cannot load any card, price and exchange-rate data.
 
 ## 5. How long data are stored
@@ -94,15 +99,15 @@ Some of the recipients mentioned are located outside Switzerland:
 - Free scan counter: reset every 7 days and may persist in the operating system's storage even after the app is deleted.
 - Backup files: stay with you until you delete them yourself.
 - E-mails and feedback: until your request has been dealt with, thereafter at most 24 months.
-- Waiting list (including the forwarded e-mails): until you unsubscribe or we close the waiting list after the launch.
+- Waiting list (including the forwarded e-mails): until you unsubscribe, at the latest 3 months after the official launch of SortUp.
 - Logs of the cloud functions (with IP address): at most 30 days.
 - Website server logs: determined by GitHub.
-- Purchase information: 10 years, due to the statutory retention obligation for accounting records (Art. 958f Swiss Code of Obligations).
+- Purchase information: what is needed for accounting, 10 years (statutory retention obligation, Art. 958f Swiss Code of Obligations). Other information as soon as it is no longer needed to manage the subscription.
 - For the other third-party providers, their own retention periods apply.
 
 ## 6. Data security
 
-The app, website and cloud functions only transmit data in encrypted form (HTTPS). Local data are stored in the protected app storage of your device. Since there are no accounts, we process as little personal data as possible.
+The app, website and cloud functions only transmit data in encrypted form (HTTPS). Local data are stored in the protected app storage of your device. Since there are no accounts, we process as little personal data as possible. For the data we do process, we take appropriate technical and organisational protective measures. However, there is no absolute security in data transmission and storage.
 
 ## 7. No automated individual decisions
 
@@ -110,13 +115,13 @@ SortUp does not make any automated individual decisions within the meaning of Ar
 
 ## 8. Your rights
 
-You have the rights under the Swiss Federal Act on Data Protection. These include in particular access to your data (Art. 25 FADP) and, where provided by law, their release or transfer (Art. 28 FADP), rectification and erasure. You can also expressly object to processing (Art. 30 para. 2 let. b FADP). To do so, write to <support@sortup.ch>. We may ask for proof of identity. We do not know the data on your device, in your backups and in your backup files. You delete these yourself. For data held by Google, Apple, GitHub and the data sources, please contact these providers directly.
+You have the rights under the Swiss Federal Act on Data Protection. These include in particular access to your data (Art. 25 FADP) and, where provided by law, their release or transfer (Art. 28 FADP), rectification and erasure. You can also expressly object to processing (Art. 30 para. 2 let. b FADP). To do so, write to <support@sortup.ch>. We may ask for proof of identity. We do not know the data on your device, in your backups and in your backup files. You delete these yourself. You can always assert your rights for the processing we are responsible for with us. For processing that Google, Apple, GitHub or the data sources carry out under their own responsibility, you can also contact these providers directly.
 
 You can also file a report with the Federal Data Protection and Information Commissioner (FDPIC, Feldeggweg 1, 3003 Bern, [www.edoeb.admin.ch](https://www.edoeb.admin.ch)).
 
 ## 9. Age
 
-SortUp is intended for people aged 16 and over and is not meant for children.
+SortUp is intended for people aged 16 and over and is not intended for younger people.
 
 ## 10. Changes
 
