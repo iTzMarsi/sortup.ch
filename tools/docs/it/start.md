@@ -66,6 +66,6 @@ Perché SortUp conosca i prezzi offline, l’app carica una volta i dati delle c
 In **Impostazioni › Giochi** attivi i giochi di carte:
 
 - **Yu-Gi-Oh!**: codice del set come `LOB-IT001`
-- **Pokémon incl. JP**: numero in basso a sinistra come `SVI IT 081/198`, anche carte giapponesi come `SV2a 201/165`
+- **Pokémon**: numero in basso a sinistra come `SVI IT 081/198`. Carte giapponesi come `SV2a 201/165` con **Carte giapponesi (sperimentale)**; altre lingue asiatiche non sono supportate
 
 Con entrambi attivi, nello scanner cambi con un tocco sul nome del gioco in alto.

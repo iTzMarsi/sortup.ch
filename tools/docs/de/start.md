@@ -67,6 +67,6 @@ Damit SortUp offline Preise kennt, lädt die App einmal die Kartendaten mit Prei
 Unter **Einstellungen › Spiele** schaltest du die Kartenspiele ein:
 
 - **Yu-Gi-Oh!**: Set-Code wie `LOB-DE001`
-- **Pokémon inkl. JP**: Nummer unten links wie `SVI EN 081/198`, auch japanische Karten wie `SV2a 201/165`
+- **Pokémon**: Nummer unten links wie `SVI EN 081/198`. Japanische Karten wie `SV2a 201/165` mit **Japanische Karten (experimentell)**, andere asiatische Sprachen werden nicht unterstützt
 
 Sind beide aktiv, wechselst du im Scanner mit einem Tipp auf den Spielnamen oben.

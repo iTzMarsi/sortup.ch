@@ -48,7 +48,7 @@ Les cartes sombres (Xyz, Link, pièges), SortUp les relit une deuxième fois ave
 
 ### Pokémon
 
-SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV2a 201/165` sur les cartes japonaises. Les cartes plus anciennes sans code de set lisible sont reconnues par le nom, les PV et l’attaque. Pour cela, **toute la carte doit être dans le cadre**.
+SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV2a 201/165` sur les cartes japonaises (mode expérimental, Réglages › Jeux). Les cartes plus anciennes sans code de set lisible sont reconnues par le nom, les PV et l’attaque. Pour cela, **toute la carte doit être dans le cadre**.
 
 Si plusieurs cartes correspondent et qu’elles vont dans des piles différentes, un **choix** apparaît en bas avec numéro, set et indications comme « Full Art » ou « Reverse ». Si le scanner lit quand même le numéro, il choisit tout seul. Avec **Vérifier plus tard**, la carte est marquée « à vérifier », avec l’option la moins chère comme valeur provisoire. Pose-la sur [[g]]. Si le scanner lit ensuite la carte clairement, il remplace l’entrée jusqu’à ce que tu retires la carte.
 

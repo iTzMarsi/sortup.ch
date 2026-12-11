@@ -48,7 +48,7 @@ Dark cards (Xyz, Link, traps) are read a second time with more contrast and ligh
 
 ### Pokémon
 
-SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or `SV2a 201/165` on Japanese cards. Older cards without a readable set code are recognised by name, HP and attack. For that, the **whole card has to be in the frame**.
+SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or `SV2a 201/165` on Japanese cards (experimental mode, Settings › Games). Older cards without a readable set code are recognised by name, HP and attack. For that, the **whole card has to be in the frame**.
 
 If several cards match and they belong to different piles, a **choice** appears at the bottom with number, set and hints like «Full Art» or «Reverse». If the scanner still reads the number, it picks by itself. Tap **Check later** and the card is marked «check», with the cheapest option as a provisional value. Put it on [[g]]. If the scanner then reads the card clearly, it replaces the entry until you take the card away.
 

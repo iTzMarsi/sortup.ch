@@ -71,7 +71,7 @@ Il valore dipende dalla stampa esatta: set, rarità, edizione e condizione. A ma
 
 ### Le carte Pokémon giapponesi valgono di più?
 
-Non automaticamente. Molte carte giapponesi costano meno della versione occidentale, mentre alcune stampe come illustrazioni speciali o promo sono molto richieste. Conta il prezzo proprio di quella stampa. SortUp riconosce le carte giapponesi dal codice in basso a sinistra.
+Non automaticamente. Molte carte giapponesi costano meno della versione occidentale, mentre alcune stampe come illustrazioni speciali o promo sono molto richieste. Conta il prezzo proprio di quella stampa. SortUp riconosce le carte giapponesi dal codice in basso a sinistra non appena attivi la modalità giapponese sperimentale in Impostazioni › Giochi. Altre lingue asiatiche (ad es. cinese, coreano) non sono supportate.
 
 ### Conviene vendere il bulk?
 

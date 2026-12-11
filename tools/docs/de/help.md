@@ -70,7 +70,7 @@ Der Wert hängt am genauen Druck: Set, Rarität, Edition und Zustand. Von Hand s
 
 ### Sind japanische Pokémon-Karten mehr wert?
 
-Nicht automatisch. Viele japanische Karten sind günstiger als die westliche Fassung, einzelne Drucke wie besondere Illustrationen oder Promos sind dagegen sehr gefragt. Es zählt der Preis genau dieses Drucks. SortUp erkennt japanische Karten am Code unten links.
+Nicht automatisch. Viele japanische Karten sind günstiger als die westliche Fassung, einzelne Drucke wie besondere Illustrationen oder Promos sind dagegen sehr gefragt. Es zählt der Preis genau dieses Drucks. SortUp erkennt japanische Karten am Code unten links, sobald du unter Einstellungen › Spiele den experimentellen japanischen Modus einschaltest. Andere asiatische Sprachen (z. B. Chinesisch, Koreanisch) unterstützt SortUp nicht.
 
 ### Lohnt es sich, Bulk zu verkaufen?
 

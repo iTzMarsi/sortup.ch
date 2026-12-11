@@ -66,6 +66,6 @@ So that SortUp knows prices offline, the app loads the card data with prices and
 Under **Settings › Games** you switch on the card games:
 
 - **Yu-Gi-Oh!**: set code like `LOB-EN001`
-- **Pokémon incl. JP**: number at the bottom left like `SVI EN 081/198`, Japanese cards too, like `SV2a 201/165`
+- **Pokémon**: number at the bottom left like `SVI EN 081/198`. Japanese cards like `SV2a 201/165` with **Japanese cards (experimental)**; other Asian languages are not supported
 
 With both on, you switch in the scanner with a tap on the game name at the top.

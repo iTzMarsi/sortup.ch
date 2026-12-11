@@ -66,6 +66,6 @@ Pour que SortUp connaisse les prix hors ligne, l’app charge une fois les donn�
 Sous **Réglages › Jeux**, tu actives les jeux de cartes :
 
 - **Yu-Gi-Oh!** : code de set comme `LOB-FR001`
-- **Pokémon avec JP** : numéro en bas à gauche comme `SVI FR 081/198`, aussi les cartes japonaises comme `SV2a 201/165`
+- **Pokémon** : numéro en bas à gauche comme `SVI FR 081/198`. Cartes japonaises comme `SV2a 201/165` avec **Cartes japonaises (expérimental)** ; les autres langues asiatiques ne sont pas prises en charge
 
 Si les deux sont actifs, tu changes dans le scanner d’un geste sur le nom du jeu en haut.

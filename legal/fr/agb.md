@@ -1,6 +1,6 @@
 # Conditions d’utilisation (CG)
 
-État : 7 décembre 2026.
+État : 11 décembre 2026.
 
 ## 1. Champ d’application et fournisseur
 
@@ -8,7 +8,7 @@ Les présentes conditions d’utilisation s’appliquent à l’app SortUp pour 
 
 ## 2. Ce que fait SortUp
 
-SortUp reconnaît des cartes à collectionner (Yu-Gi-Oh!, Pokémon internationales et japonaises) avec la caméra, estime leur prix en CHF (au choix en EUR ou en USD) et les trie en trois piles : Bulk, Lot et Unité. Tu peux ajuster les seuils de prix des piles. Le scan, le tri et tes sessions enregistrées fonctionnent aussi hors ligne. Pour des données de cartes, de prix et de taux de change à jour ainsi que pour les achats, l’app a besoin d’une connexion Internet.
+SortUp reconnaît des cartes à collectionner (Yu-Gi-Oh! et Pokémon ; cartes Pokémon japonaises dans un mode expérimental, les autres langues asiatiques ne sont pas prises en charge) avec la caméra, estime leur prix en CHF (au choix en EUR ou en USD) et les trie en trois piles : Bulk, Lot et Unité. Tu peux ajuster les seuils de prix des piles. Le scan, le tri et tes sessions enregistrées fonctionnent aussi hors ligne. Pour des données de cartes, de prix et de taux de change à jour ainsi que pour les achats, l’app a besoin d’une connexion Internet.
 
 - **Phase bêta :** SortUp est en principe en phase bêta jusqu’au 31 décembre 2026. Pendant cette période, l’app peut encore contenir des erreurs et certains processus peuvent changer. Les limites de la version gratuite s’appliquent déjà. Tu peux déjà souscrire Pro et Business à titre payant pendant la bêta ; les chiffres 4 et 5 s’appliquent alors.
 - **Gratuit :** 100 scans en 7 jours et jusqu’à 2 sessions. Après 7 jours, le compteur de scans est remis à zéro. L’app t’indique quand. Tu peux continuer à ouvrir les sessions que tu as créées auparavant.

@@ -48,7 +48,7 @@ Le carte scure (Xyz, Link, trappole) SortUp le rilegge una seconda volta con pi�
 
 ### Pokémon
 
-SortUp legge il **numero in basso a sinistra**, per esempio `SVI IT 081/198`, o `SV2a 201/165` sulle carte giapponesi. Le carte più vecchie senza codice del set leggibile vengono riconosciute da nome, PS e attacco. Per questo **tutta la carta deve stare nella cornice**.
+SortUp legge il **numero in basso a sinistra**, per esempio `SVI IT 081/198`, o `SV2a 201/165` sulle carte giapponesi (modalità sperimentale, Impostazioni › Giochi). Le carte più vecchie senza codice del set leggibile vengono riconosciute da nome, PS e attacco. Per questo **tutta la carta deve stare nella cornice**.
 
 Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelta** con numero, set e indicazioni come «Full Art» o «Reverse». Se lo scanner legge comunque il numero, sceglie da solo. Con **Verifica dopo** la carta viene segnata «da verificare», con l’opzione più economica come valore provvisorio. Mettila su [[g]]. Se poi lo scanner legge la carta chiaramente, sostituisce la voce finché non togli la carta.
 

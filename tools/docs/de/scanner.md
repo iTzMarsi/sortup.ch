@@ -49,7 +49,7 @@ Dunkle Karten (Xyz, Link, Fallen) liest SortUp ein zweites Mal mit mehr Kontrast
 
 ### Pokémon
 
-SortUp liest die **Nummer unten links**, zum Beispiel `SVI EN 081/198`, bei japanischen Karten `SV2a 201/165`. Ältere Karten ohne lesbaren Set-Code erkennt die App über Name, KP und Attacke. Dafür muss die **ganze Karte in den Rahmen**.
+SortUp liest die **Nummer unten links**, zum Beispiel `SVI EN 081/198`, bei japanischen Karten `SV2a 201/165` (experimenteller Modus, Einstellungen › Spiele). Ältere Karten ohne lesbaren Set-Code erkennt die App über Name, KP und Attacke. Dafür muss die **ganze Karte in den Rahmen**.
 
 Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten eine **Auswahl** mit Nummer, Set und Hinweisen wie «Full Art» oder «Reverse». Liest der Scanner die Nummer doch noch, wählt er selbst. Tippst du auf **Später prüfen**, wird die Karte als «prüfen» markiert, mit der günstigsten Möglichkeit als vorläufigem Wert. Leg sie auf [[g]]. Liest der Scanner die Karte danach eindeutig, ersetzt er den Eintrag, bis du die Karte wegnimmst.
 

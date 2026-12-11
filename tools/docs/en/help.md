@@ -71,7 +71,7 @@ The value depends on the exact print: set, rarity, edition and condition. By han
 
 ### Are Japanese Pokémon cards worth more?
 
-Not automatically. Many Japanese cards are cheaper than the Western version, while some prints such as special illustrations or promos are in high demand. What counts is the price of exactly that print. SortUp recognises Japanese cards by the code at the bottom left.
+Not automatically. Many Japanese cards are cheaper than the Western version, while some prints such as special illustrations or promos are in high demand. What counts is the price of exactly that print. SortUp recognises Japanese cards by the code at the bottom left once you switch on the experimental Japanese mode under Settings › Games. Other Asian languages (e.g. Chinese, Korean) are not supported.
 
 ### Is it worth selling bulk?
 
