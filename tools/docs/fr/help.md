@@ -17,7 +17,7 @@ lead: Quelque chose coince ? Pas de souci, la plupart des problèmes se règlent
 
 ## La carte n’est pas reconnue
 
-- **Code dans le champ lumineux :** pour Yu-Gi-Oh! à droite sous l’illustration, pour Pokémon en bas à gauche.
+- **Code dans le champ lumineux :** pour Yu-Gi-Oh! à droite sous l’illustration. Pour Pokémon, toute la carte dans le cadre ; le code est en bas à gauche.
 - **Plus de lumière :** la lampe du scanner aide quand il fait sombre. Si la carte reflète, incline légèrement le téléphone.
 - **Distance :** la carte doit remplir le cadre. Si l’image est floue, monte un peu.
 - **Vérifier le jeu :** le scanner affiche-t-il le bon jeu en haut ? Un geste dessus passe de Yu-Gi-Oh! à Pokémon. Pokémon doit être activé dans les réglages.

@@ -31,7 +31,8 @@ Apri lo scanner con **Scansiona** nella pagina iniziale o con il pulsante rotond
 ## Come tenere il telefono
 
 - Tieni il telefono **piatto sopra la carta**, così che riempia bene la cornice. Troppo vicino diventa sfocato.
-- Il **codice deve stare nel campo luminoso**: per Yu-Gi-Oh! a destra sotto l’immagine, per Pokémon in basso a sinistra.
+- Yu-Gi-Oh!: il **codice deve stare nel campo luminoso**, a destra sotto l’immagine.
+- Pokémon: metti **tutta la carta nella cornice**. Qualche millimetro che sporge viene letto lo stesso. Il testo delle carte vicine, per esempio in un raccoglitore, viene ignorato.
 - Una volta riconosciuta la carta, lo scanner mostra il risultato e la conta. Via la carta, sotto la prossima.
 
 :::say tip "Il mio trucco per le scatole grandi"
@@ -69,7 +70,7 @@ Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelt
 
 ## La stessa carta più volte
 
-Con più carte uguali davanti, togli la carta **un attimo** e metti la successiva. Oppure tocca il risultato: **tocco = stessa carta di nuovo (+1)**. Le quantità si possono cambiare anche dopo nella sessione.
+Con più carte uguali davanti, togli la carta **un attimo** e metti la successiva. In un raccoglitore, dove l’immagine non è mai del tutto vuota, la stessa carta conta di nuovo appena è rimasta fuori dall’immagine per circa **3 secondi**. Oppure tocca il risultato: **tocco = stessa carta di nuovo (+1)**. Le quantità si possono cambiare anche dopo nella sessione.
 
 ## Riscontro quando una carta viene contata
 
@@ -89,7 +90,7 @@ In **Impostazioni › Scansiona** puoi anche attivare (predefinito: spento):
 In **Impostazioni › Scansiona**:
 
 - **Area di scansione:** Stretto, Normale o Alto. «Alto» perdona una carta posata male, ma è un po’ più lento. Nello scanner sposti l’area con il dito.
-- **Scansiona l’immagine intera:** legge tutta la carta invece della sola area di mira. Più lento, ma utile con carte insolite.
+- **Scansiona l’immagine intera:** legge tutta l’immagine della fotocamera invece della sola area di mira (Yu-Gi-Oh!: la banda, Pokémon: la cornice). Più lento, ma utile con carte insolite.
 - **Orientamento dello scanner:** se il lato alto del telefono è rivolto verso di te, metti lo scanner **capovolto**. Il modo più rapido è **ruota lo schermo**, in modo permanente qui. **Automatico** lo gira da solo.
 - **Avvia direttamente nello scanner:** l’app apre subito la fotocamera.
 

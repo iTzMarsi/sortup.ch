@@ -32,7 +32,8 @@ Du öffnest den Scanner über **Scannen** auf der Startseite oder den runden Kno
 ## So hältst du das Handy
 
 - Halte das Handy **flach über die Karte**, so dass sie den Rahmen gut ausfüllt. Zu nah wird's unscharf.
-- Der **Code muss im leuchtenden Feld** liegen: bei Yu-Gi-Oh! rechts unter dem Bild, bei Pokémon unten links.
+- Yu-Gi-Oh!: Der **Code muss im leuchtenden Feld** liegen, rechts unter dem Bild.
+- Pokémon: Leg die **ganze Karte in den Rahmen**. Was ein paar Millimeter übersteht, wird trotzdem gelesen. Text von Nachbarkarten, etwa im Ordner, liest der Scanner nicht mit.
 - Ist die Karte erkannt, zeigt der Scanner das Ergebnis und zählt sie. Karte weg, nächste hin.
 
 :::say tip "Mein Trick für grosse Kisten"
@@ -70,7 +71,7 @@ Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten e
 
 ## Dieselbe Karte mehrmals
 
-Liegen mehrere gleiche Karten vor dir, nimm die Karte **kurz weg** und leg die nächste hin. Oder tipp aufs Ergebnis: **Antippen = gleiche Karte nochmal (+1)**. Mengen kannst du auch später in der Sitzung ändern.
+Liegen mehrere gleiche Karten vor dir, nimm die Karte **kurz weg** und leg die nächste hin. Im Ordner, wo das Bild nie ganz leer wird, zählt dieselbe Karte wieder, sobald sie rund **3 Sekunden** nicht mehr im Bild war. Oder tipp aufs Ergebnis: **Antippen = gleiche Karte nochmal (+1)**. Mengen kannst du auch später in der Sitzung ändern.
 
 ## Rückmeldung beim Zählen
 
@@ -90,7 +91,7 @@ Zusätzlich gibt es unter **Einstellungen › Scannen** (Standard: aus):
 Unter **Einstellungen › Scannen**:
 
 - **Scan-Bereich:** Schmal, Normal oder Hoch. «Hoch» verzeiht ungenaues Hinlegen, ist aber etwas langsamer. Im Scanner selbst verschiebst du den Bereich mit dem Finger.
-- **Ganzes Bild scannen:** liest die ganze Karte statt nur den Zielbereich. Langsamer, aber hilfreich bei ungewöhnlichen Karten.
+- **Ganzes Bild scannen:** liest das ganze Kamerabild statt nur den Zielbereich (Yu-Gi-Oh!: das Band, Pokémon: den Rahmen). Langsamer, aber hilfreich bei ungewöhnlichen Karten.
 - **Ausrichtung im Scanner:** Zeigt die Oberkante des Handys zu dir, stell den Scanner **auf den Kopf**. Schnell geht das mit **Bildschirm drehen**, dauerhaft hier. **Automatisch** dreht er sich selbst.
 - **Direkt im Scanner starten:** Die App öffnet sofort die Kamera.
 

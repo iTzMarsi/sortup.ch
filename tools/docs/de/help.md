@@ -18,7 +18,7 @@ moods: thinking, sad, thinking, sad, thinking, sleepy, sad, wow, happy
 
 ## Karte wird nicht erkannt
 
-- **Code ins leuchtende Feld:** Bei Yu-Gi-Oh! rechts unter dem Bild, bei Pokémon unten links.
+- **Code ins leuchtende Feld:** Bei Yu-Gi-Oh! rechts unter dem Bild. Bei Pokémon die ganze Karte in den Rahmen, der Code steht unten links.
 - **Mehr Licht:** Die Taschenlampe im Scanner hilft bei schummrigem Licht. Spiegelt die Karte, halte das Handy leicht schräg.
 - **Abstand:** Die Karte soll den Rahmen ausfüllen. Ist das Bild unscharf, geh etwas höher.
 - **Spiel prüfen:** Steht oben im Scanner das richtige Spiel? Ein Tipp darauf wechselt zwischen Yu-Gi-Oh! und Pokémon. Pokémon muss in den Einstellungen eingeschaltet sein.

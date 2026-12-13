@@ -31,7 +31,8 @@ You open the scanner with **Scan** on the home screen or the round button at the
 ## How to hold your phone
 
 - Hold the phone **flat over the card** so it fills the frame well. Too close gets blurry.
-- The **code must be in the glowing field**: for Yu-Gi-Oh! to the right under the picture, for Pokémon at the bottom left.
+- Yu-Gi-Oh!: the **code must be in the glowing field**, to the right under the picture.
+- Pokémon: put the **whole card inside the frame**. A few millimetres sticking out are still read. Text from neighbouring cards, for example in a binder, is ignored.
 - Once the card is recognised, the scanner shows the result and counts it. Card away, next one in.
 
 :::say tip "My trick for big boxes"
@@ -69,7 +70,7 @@ If several cards match and they belong to different piles, a **choice** appears 
 
 ## The same card several times
 
-With several identical cards in front of you, take the card **away briefly** and put the next one down. Or tap the result: **tap = same card again (+1)**. You can also change quantities later in the session.
+With several identical cards in front of you, take the card **away briefly** and put the next one down. In a binder, where the picture never goes fully empty, the same card counts again once it has been out of view for about **3 seconds**. Or tap the result: **tap = same card again (+1)**. You can also change quantities later in the session.
 
 ## Feedback when a card counts
 
@@ -89,7 +90,7 @@ Under **Settings › Scan** you can also switch on (default: off):
 Under **Settings › Scan**:
 
 - **Scan area:** Narrow, Normal or High. «High» forgives sloppy placing but is a little slower. In the scanner itself you move the area with your finger.
-- **Scan the whole image:** reads the whole card instead of only the target area. Slower, but helpful with unusual cards.
+- **Scan the whole image:** reads the whole camera picture instead of only the target area (Yu-Gi-Oh!: the strip, Pokémon: the frame). Slower, but helpful with unusual cards.
 - **Scanner orientation:** if the top of the phone points towards you, turn the scanner **upside down**. Quickest with **rotate screen**, permanently here. **Automatic** turns it by itself.
 - **Start directly in the scanner:** the app opens the camera right away.
 

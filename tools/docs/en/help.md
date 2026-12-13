@@ -17,7 +17,7 @@ lead: Something stuck? Don’t worry, most problems are solved in a minute. And 
 
 ## Card isn’t recognised
 
-- **Code into the glowing field:** for Yu-Gi-Oh! to the right below the artwork, for Pokémon at the bottom left.
+- **Code into the glowing field:** for Yu-Gi-Oh! to the right below the artwork. For Pokémon, put the whole card inside the frame; the code is at the bottom left.
 - **More light:** the light in the scanner helps in dim light. If the card reflects, tilt the phone slightly.
 - **Distance:** the card should fill the frame. If the image is blurry, move a little higher.
 - **Check the game:** does the scanner show the right game at the top? A tap on it switches between Yu-Gi-Oh! and Pokémon. Pokémon must be switched on in the settings.
