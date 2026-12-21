@@ -315,7 +315,6 @@ footer .wrap{max-width:760px}
    Einstellungen. Sobald SortUp im App Store ist: IOS_LIVE = true.
    ========================================================= */
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=ch.sortup.scanner';
-const PLAY_REDEEM = c => 'https://play.google.com/redeem?code=' + encodeURIComponent(c);
 const IOS_LIVE = false;
 const IOS_APP_ID = '6840055747';
 const IOS_URL = 'https://apps.apple.com/app/id' + IOS_APP_ID;
@@ -340,12 +339,12 @@ const T = {
   s1: ['Code kopieren', 'Copy the code', 'Copier le code', 'Copia il codice'],
   s2: ['SortUp laden', 'Get SortUp', 'Installer SortUp', 'Scarica SortUp'],
   s3: ['Im Store einlösen', 'Redeem in the store', 'Utiliser dans le store', 'Riscatta nello store'],
-  redeemPlay: ['Bei Google Play einlösen', 'Redeem on Google Play', 'Utiliser sur Google Play', 'Riscatta su Google Play'],
+  redeemPlay: ['In der App einlösen', 'Redeem in the app', 'Utiliser dans l’app', 'Riscatta nell’app'],
   getPlay: ['SortUp bei Google Play ansehen', 'View SortUp on Google Play', 'Voir SortUp sur Google Play', 'Vedi SortUp su Google Play'],
-  howPlay: ['Der Link setzt den Code direkt ein. Oder von Hand: <b>Play Store › Profilbild › Zahlungen & Abos › Code einlösen</b>.',
-    'The link fills in the code for you. Or by hand: <b>Play Store › profile picture › Payments & subscriptions › Redeem code</b>.',
-    'Le lien insère le code pour toi. Ou à la main : <b>Play Store › photo de profil › Paiements et abonnements › Utiliser un code</b>.',
-    'Il link inserisce il codice per te. Oppure a mano: <b>Play Store › immagine del profilo › Pagamenti e abbonamenti › Utilizza codice</b>.'],
+  howPlay: ['Google lässt diese Codes nur in der App einlösen. Der Code ist kopiert: SortUp öffnen › <b>Profil › Code einlösen</b> › einfügen. Danach startet Pro mit der Gratiswoche.',
+    'Google only lets you redeem these codes inside the app. The code is copied: open SortUp › <b>Profile › Redeem code</b> › paste. Pro then starts with the free week.',
+    'Google ne permet d’utiliser ces codes que dans l’app. Le code est copié : ouvre SortUp › <b>Profil › Utiliser un code</b> › colle-le. Pro démarre ensuite avec la semaine gratuite.',
+    'Google consente di riscattare questi codici solo nell’app. Il codice è copiato: apri SortUp › <b>Profilo › Riscatta codice</b> › incolla. Pro parte poi con la settimana gratuita.'],
   redeemIos: ['Im App Store einlösen', 'Redeem in the App Store', 'Utiliser dans l’App Store', 'Riscatta nell’App Store'],
   getIos: ['SortUp im App Store ansehen', 'View SortUp in the App Store', 'Voir SortUp dans l’App Store', 'Vedi SortUp nell’App Store'],
   howIos: ['Der Link öffnet den App Store mit deinem Code, du bestätigst nur noch.', 'The link opens the App Store with your code, you just confirm.', 'Le lien ouvre l’App Store avec ton code, tu n’as plus qu’à confirmer.', 'Il link apre l’App Store con il tuo codice, devi solo confermare.'],
@@ -543,7 +542,14 @@ function setupStores() {
     if (IS_IOS) { i.classList.add('mine'); a.parentNode.insertBefore(i, a); }
     else if (IS_ANDROID) a.classList.add('mine');
   } else { (STORE === 'ios' ? i : a).classList.add('mine'); document.getElementById('stores').style.gridTemplateColumns = '1fr'; }
-  document.getElementById('playRedeem').href = CODE ? PLAY_REDEEM(CODE) : PLAY_URL;
+  const pR = document.getElementById('playRedeem');
+  // Google: Custom Codes gehen nur in der App (nicht über play.google.com/redeem). Store-Seite öffnen
+  // (dort «Öffnen» bzw. «Installieren»), Code vorher in die Zwischenablage.
+  pR.href = PLAY_URL;
+  if (CODE && !pR.dataset.copy) {
+    pR.dataset.copy = '1';
+    pR.addEventListener('click', () => { try { navigator.clipboard.writeText(CODE); } catch (e) {} });
+  }
   document.getElementById('playStore').href = PLAY_URL;
   const iR = document.getElementById('iosRedeem'), iS = document.getElementById('iosStore');
   if (IOS_LIVE) {
