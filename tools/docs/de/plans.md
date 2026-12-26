@@ -56,7 +56,7 @@ Bezahlt wird über deinen **Apple-Account** bzw. dein **Google-Konto**. Abos ver
 
 ## Aktionscode einlösen
 
-An der Messe oder von uns bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einer Gratis-Woche und läuft danach kostenpflichtig weiter, ausser du kündigst vorher.
+An der Messe oder von uns bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einer Gratis-Woche und läuft danach kostenpflichtig weiter, ausser du kündigst vorher. Die Gratis-Woche kannst du nur einmal nutzen.
 
 Einlösen kannst du ihn unter **Profil › Code einlösen**. Bestätigt wird im Fenster von Apple bzw. Google.
 

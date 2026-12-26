@@ -55,7 +55,7 @@ Payment goes through your **Apple Account** or **Google account**. Subscriptions
 
 ## Redeem a promo code
 
-You may get a **promo code** at a fair or from us. It starts your subscription with a free week, after which it continues as a paid subscription unless you cancel before.
+You may get a **promo code** at a fair or from us. It starts your subscription with a free week, after which it continues as a paid subscription unless you cancel before. You can use the free week only once.
 
 Redeem it under **Profile › Redeem code**. You confirm in Apple’s or Google’s window.
 

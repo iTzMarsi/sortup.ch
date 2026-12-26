@@ -26,7 +26,7 @@ Nous traitons les données personnelles conformément à la loi fédérale suiss
 
 ### Caméra et scans
 
-L’app demande l’autorisation d’accès à la caméra lors du premier scan. Pendant le scan, elle traite temporairement les images de la caméra dans la mémoire vive de ton appareil. Aucun fichier photo ou vidéo n’est créé, enregistré ou téléversé. L’app enregistre les résultats (cartes reconnues, prix estimés, piles, sessions, réglages) localement sur ton appareil. Elle enregistre également localement la date à laquelle tu as accepté les conditions d’utilisation et pris connaissance de la politique de confidentialité. Tu supprimes ces données dans l’app ou en désinstallant l’app. Ce qui se retrouve dans les sauvegardes est décrit plus bas sous [« Sauvegardes, fichier de sauvegarde et partage »](#backups-und-teilen).
+L’app demande l’autorisation d’accès à la caméra lors du premier scan. Pendant le scan, elle traite temporairement les images de la caméra dans la mémoire vive de ton appareil. Aucun fichier photo ou vidéo n’est créé, enregistré ou téléversé. L’app enregistre les résultats (cartes reconnues, prix estimés, piles, sessions, réglages) localement sur ton appareil. Elle enregistre également localement la date à laquelle tu as accepté les conditions d’utilisation et pris connaissance de la politique de confidentialité, et si tu as déjà utilisé une semaine gratuite via un code promotionnel sur cet appareil. Tu supprimes ces données dans l’app ou en désinstallant l’app. Ce qui se retrouve dans les sauvegardes est décrit plus bas sous [« Sauvegardes, fichier de sauvegarde et partage »](#backups-und-teilen).
 
 ### Compteur de scans gratuits
 
@@ -44,13 +44,15 @@ L’app télécharge ces données directement auprès des fournisseurs mentionn�
 
 Le catalogue de cartes Pokémon provient de [TCGdex](https://www.tcgdex.net/privacy-policy) (licence MIT) et est inclus dans l’app. L’app n’établit pour cela aucune connexion avec TCGdex.
 
+Si tu touches un lien dans l’app, par exemple « Voir sur Cardmarket » pour une carte, la gestion de l’abonnement ou sortup.ch, la page s’ouvre dans ton navigateur ou dans l’app du store. Pour Cardmarket, l’app transmet alors le nom de la carte comme terme de recherche. À partir de là, les dispositions de protection des données du fournisseur concerné s’appliquent.
+
 ### Reconnaissance de texte avec Google ML Kit
 
 Pour la reconnaissance de texte, l’app utilise ML Kit de Google. La reconnaissance s’effectue sur l’appareil ; les images de la caméra et le texte reconnu ne sont pas transmis à Google. ML Kit envoie toutefois des données techniques de diagnostic et d’utilisation à Google : fabricant de l’appareil, modèle, version et build du système d’exploitation, nom et version de l’app, valeurs de performance comme la durée de traitement, la configuration technique (p. ex. format et résolution de l’image), événements et codes d’erreur ainsi qu’un identifiant par installation. Cet identifiant n’est pas destiné à t’identifier de manière univoque, ni ton appareil. Google transmet les données de manière chiffrée, les utilise pour le diagnostic et l’analyse de ML Kit et, selon ses propres indications, ne les transmet pas à des tiers. Cette transmission ne peut pas être désactivée dans ML Kit.
 
 ### Achats et abonnements
 
-Les achats passent par Google Play ou l’App Store. Google et Apple traitent tes données de compte et de paiement sous leur propre responsabilité. L’app interroge ton statut d’abonnement directement auprès du store et l’enregistre localement (valable jusqu’à 7 jours sans Internet). Via les consoles développeurs, nous recevons des informations sur les achats, comme le numéro de commande, le produit, la date, le pays, le montant et le statut, mais aucune donnée de paiement. Nous utilisons ces informations pour gérer les achats et les abonnements, répondre aux demandes à ce sujet et tenir notre comptabilité.
+Les achats passent par Google Play ou l’App Store. Google et Apple traitent tes données de compte et de paiement sous leur propre responsabilité. L’app interroge ton statut d’abonnement directement auprès du store et l’enregistre localement (valable jusqu’à 7 jours sans Internet). Via les consoles développeurs, nous recevons des informations sur les achats, comme le numéro de commande, le produit, la date, le pays, le montant et le statut, mais aucune donnée de paiement. Nous utilisons ces informations pour gérer les achats et les abonnements, répondre aux demandes à ce sujet et tenir notre comptabilité. Si tu utilises un code promotionnel dans l’app, l’app le vérifie sur ton appareil. Tu souscris ensuite la semaine gratuite dans le store ; la présente section s’applique également à cela.
 
 ### Feedback
 

@@ -55,7 +55,7 @@ Le paiement passe par ton **compte Apple** ou ton **compte Google**. Les abonnem
 
 ## Utiliser un code promo
 
-Au salon ou de notre part, tu reçois peut-être un **code promo**. Ton abonnement démarre alors avec une semaine gratuite, puis continue en payant, sauf si tu résilies avant.
+Au salon ou de notre part, tu reçois peut-être un **code promo**. Ton abonnement démarre alors avec une semaine gratuite, puis continue en payant, sauf si tu résilies avant. Tu ne peux utiliser la semaine gratuite qu’une seule fois.
 
 Tu l’utilises sous **Profil › Utiliser un code**. La confirmation se fait dans la fenêtre d’Apple ou de Google.
 

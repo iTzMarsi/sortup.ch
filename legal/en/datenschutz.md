@@ -26,7 +26,7 @@ We process personal data in accordance with the Swiss Federal Act on Data Protec
 
 ### Camera and scans
 
-The app asks for camera permission at the first scan. During the scan, it processes the individual camera frames temporarily in your device's memory. No photo or video files are created, stored or uploaded. The app stores the results (recognised cards, estimated prices, piles, sessions, settings) locally on your device. It also stores locally when you accepted the terms of use and acknowledged the privacy policy. You delete these data in the app or by uninstalling the app. What ends up in backups is described below under ["Backups, backup file and sharing"](#backups-und-teilen).
+The app asks for camera permission at the first scan. During the scan, it processes the individual camera frames temporarily in your device's memory. No photo or video files are created, stored or uploaded. The app stores the results (recognised cards, estimated prices, piles, sessions, settings) locally on your device. It also stores locally when you accepted the terms of use and acknowledged the privacy policy, and whether you have already used a free week via promo code on this device. You delete these data in the app or by uninstalling the app. What ends up in backups is described below under ["Backups, backup file and sharing"](#backups-und-teilen).
 
 ### Free scan counter
 
@@ -44,13 +44,15 @@ The app downloads these data directly from the providers listed below. In doing 
 
 The Pokémon card catalogue comes from [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT licence) and is included in the app. The app does not connect to TCGdex for this.
 
+If you tap a link in the app, for example "View on Cardmarket" on a card, subscription management or sortup.ch, the page opens in your browser or in the store app. In the case of Cardmarket, the app passes on the card name as a search term. From then on, the privacy policy of the respective provider applies.
+
 ### Text recognition with Google ML Kit
 
 For text recognition, the app uses Google's ML Kit. Recognition runs on the device; camera images and recognised text are not sent to Google. However, ML Kit sends technical diagnostic and usage data to Google: device manufacturer, model, operating system version and build, app name and app version, performance metrics such as processing time, the technical configuration (e.g. image format and resolution), events and error codes, and a per-installation identifier. This identifier is not intended to uniquely identify you or your device. Google transmits the data encrypted, uses them to diagnose and analyse ML Kit and, according to Google, does not pass them on to third parties. This transmission cannot be switched off in ML Kit.
 
 ### Purchases and subscriptions
 
-Purchases are made via Google Play or the App Store. Google and Apple process your account and payment data under their own responsibility. The app queries your subscription status directly from the store and stores it locally (valid for up to 7 days without internet). Through the developer consoles we receive information about purchases, such as order number, product, time, country, amount and status, but no payment data. We use this information to manage purchases and subscriptions, to answer enquiries about them and to keep our accounts.
+Purchases are made via Google Play or the App Store. Google and Apple process your account and payment data under their own responsibility. The app queries your subscription status directly from the store and stores it locally (valid for up to 7 days without internet). Through the developer consoles we receive information about purchases, such as order number, product, time, country, amount and status, but no payment data. We use this information to manage purchases and subscriptions, to answer enquiries about them and to keep our accounts. If you redeem a promo code in the app, the app checks it on your device. You then take out the free week in the store, to which this section also applies.
 
 ### Feedback
 

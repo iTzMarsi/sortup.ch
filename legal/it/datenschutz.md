@@ -26,7 +26,7 @@ Trattiamo i dati personali secondo la legge federale svizzera sulla protezione d
 
 ### Fotocamera e scansioni
 
-Alla prima scansione l’app chiede l’autorizzazione per la fotocamera. Durante la scansione elabora i singoli fotogrammi della fotocamera temporaneamente nella memoria di lavoro del tuo dispositivo. Non vengono creati, salvati o caricati file foto o video. L’app salva i risultati (carte riconosciute, prezzi stimati, pile, sessioni, impostazioni) localmente sul tuo dispositivo. Salva localmente anche quando hai accettato le condizioni d’uso e preso conoscenza dell’informativa sulla privacy. Elimini questi dati nell’app o disinstallando l’app. Cosa finisce nei backup è descritto più sotto in [«Backup, file di backup e condivisione»](#backups-und-teilen).
+Alla prima scansione l’app chiede l’autorizzazione per la fotocamera. Durante la scansione elabora i singoli fotogrammi della fotocamera temporaneamente nella memoria di lavoro del tuo dispositivo. Non vengono creati, salvati o caricati file foto o video. L’app salva i risultati (carte riconosciute, prezzi stimati, pile, sessioni, impostazioni) localmente sul tuo dispositivo. Salva localmente anche quando hai accettato le condizioni d’uso e preso conoscenza dell’informativa sulla privacy, e se hai già usato una settimana gratuita tramite codice promozionale su questo dispositivo. Elimini questi dati nell’app o disinstallando l’app. Cosa finisce nei backup è descritto più sotto in [«Backup, file di backup e condivisione»](#backups-und-teilen).
 
 ### Contatore delle scansioni gratuite
 
@@ -44,13 +44,15 @@ L’app scarica questi dati direttamente dai fornitori indicati di seguito. Per 
 
 Il catalogo delle carte Pokémon proviene da [TCGdex](https://www.tcgdex.net/privacy-policy) (licenza MIT) ed è incluso nell’app. Per questo l’app non stabilisce alcuna connessione con TCGdex.
 
+Se tocchi un link nell’app, ad esempio «Vedi su Cardmarket» per una carta, la gestione dell’abbonamento o sortup.ch, la pagina si apre nel tuo browser o nell’app dello store. Nel caso di Cardmarket l’app trasmette il nome della carta come termine di ricerca. Da quel momento valgono le disposizioni sulla protezione dei dati del rispettivo fornitore.
+
 ### Riconoscimento del testo con Google ML Kit
 
 Per il riconoscimento del testo l’app usa ML Kit di Google. Il riconoscimento avviene sul dispositivo; le immagini della fotocamera e il testo riconosciuto non vengono inviati a Google. ML Kit invia però a Google dati tecnici di diagnostica e di utilizzo: produttore del dispositivo, modello, versione e build del sistema operativo, nome e versione dell’app, valori di prestazione come la durata dell’elaborazione, la configurazione tecnica (p. es. formato e risoluzione dell’immagine), eventi e codici di errore, nonché un identificativo per installazione. Questo identificativo non è pensato per identificare in modo univoco te o il tuo dispositivo. Google trasmette i dati in forma cifrata, li usa per la diagnostica e l’analisi di ML Kit e, secondo le proprie indicazioni, non li trasmette a terzi. Questa trasmissione non può essere disattivata in ML Kit.
 
 ### Acquisti e abbonamenti
 
-Gli acquisti avvengono tramite Google Play o l’App Store. Google e Apple trattano i tuoi dati dell’account e di pagamento sotto la propria responsabilità. L’app interroga lo stato del tuo abbonamento direttamente presso lo store e lo salva localmente (valido fino a 7 giorni senza Internet). Tramite le console per sviluppatori riceviamo informazioni sugli acquisti, come numero d’ordine, prodotto, data e ora, Paese, importo e stato, ma nessun dato di pagamento. Usiamo queste informazioni per gestire acquisti e abbonamenti, rispondere alle relative richieste e tenere la nostra contabilità.
+Gli acquisti avvengono tramite Google Play o l’App Store. Google e Apple trattano i tuoi dati dell’account e di pagamento sotto la propria responsabilità. L’app interroga lo stato del tuo abbonamento direttamente presso lo store e lo salva localmente (valido fino a 7 giorni senza Internet). Tramite le console per sviluppatori riceviamo informazioni sugli acquisti, come numero d’ordine, prodotto, data e ora, Paese, importo e stato, ma nessun dato di pagamento. Usiamo queste informazioni per gestire acquisti e abbonamenti, rispondere alle relative richieste e tenere la nostra contabilità. Se riscatti un codice promozionale nell’app, l’app lo verifica sul tuo dispositivo. Attivi poi la settimana gratuita nello store; anche per questo vale la presente sezione.
 
 ### Feedback
 

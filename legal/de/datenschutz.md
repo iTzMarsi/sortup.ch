@@ -26,7 +26,7 @@ Wir bearbeiten Personendaten nach dem Schweizer Datenschutzgesetz (DSG).
 
 ### Kamera und Scans
 
-Die App fragt beim ersten Scan nach der Kameraberechtigung. Sie verarbeitet die Einzelbilder der Kamera während des Scans vorübergehend im Arbeitsspeicher deines Geräts. Dabei werden keine Foto- oder Videodateien erstellt, gespeichert oder hochgeladen. Die Ergebnisse (erkannte Karten, geschätzte Preise, Stapel, Sitzungen, Einstellungen) speichert die App lokal auf deinem Gerät. Ebenfalls lokal speichert sie, wann du die Nutzungsbedingungen akzeptiert und die Datenschutzerklärung zur Kenntnis genommen hast. Du löschst diese Daten in der App oder indem du die App deinstallierst. Was in Backups landet, steht weiter unten unter [«Backups, Sicherungsdatei und Teilen»](#backups-und-teilen).
+Die App fragt beim ersten Scan nach der Kameraberechtigung. Sie verarbeitet die Einzelbilder der Kamera während des Scans vorübergehend im Arbeitsspeicher deines Geräts. Dabei werden keine Foto- oder Videodateien erstellt, gespeichert oder hochgeladen. Die Ergebnisse (erkannte Karten, geschätzte Preise, Stapel, Sitzungen, Einstellungen) speichert die App lokal auf deinem Gerät. Ebenfalls lokal speichert sie, wann du die Nutzungsbedingungen akzeptiert und die Datenschutzerklärung zur Kenntnis genommen hast, und ob du auf diesem Gerät schon eine Gratiswoche per Aktionscode genutzt hast. Du löschst diese Daten in der App oder indem du die App deinstallierst. Was in Backups landet, steht weiter unten unter [«Backups, Sicherungsdatei und Teilen»](#backups-und-teilen).
 
 ### Gratis-Scan-Zähler {#zaehler-gratis-scans}
 
@@ -44,13 +44,15 @@ Die App lädt diese Daten direkt bei den unten genannten Anbietern herunter. Dab
 
 Der Pokémon-Kartenkatalog stammt von [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT-Lizenz) und ist in der App enthalten. Dafür baut die App keine Verbindung zu TCGdex auf.
 
+Tippst du in der App auf einen Link, zum Beispiel bei einer Karte auf «Auf Cardmarket ansehen», zur Abo-Verwaltung oder zu sortup.ch, öffnet sich die Seite in deinem Browser oder in der Store-App. Bei Cardmarket übergibt die App dabei den Kartennamen als Suchbegriff. Ab dann gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
+
 ### Texterkennung mit Google ML Kit
 
 Für die Texterkennung nutzt die App ML Kit von Google. Die Erkennung läuft auf dem Gerät, Kamerabilder und erkannter Text gehen nicht an Google. ML Kit sendet aber technische Diagnose- und Nutzungsdaten an Google: Gerätehersteller, Modell, Betriebssystemversion und Build, App-Name und App-Version, Leistungswerte wie die Verarbeitungsdauer, die technische Konfiguration (z. B. Bildformat und Auflösung), Ereignisse und Fehlercodes sowie eine Kennung pro Installation. Diese Kennung ist nicht dazu gedacht, dich oder dein Gerät eindeutig zu identifizieren. Google überträgt die Daten verschlüsselt, nutzt sie zur Diagnose und Analyse von ML Kit und gibt sie nach eigenen Angaben nicht an Dritte weiter. Diese Übermittlung lässt sich in ML Kit nicht abschalten.
 
 ### Käufe und Abos
 
-Käufe laufen über Google Play bzw. den App Store. Google und Apple bearbeiten deine Konto- und Zahlungsdaten in eigener Verantwortung. Die App fragt deinen Abo-Status direkt beim Store ab und speichert ihn lokal (bis 7 Tage ohne Internet gültig). Über die Entwicklerkonsolen erhalten wir Angaben zu den Käufen, etwa Bestellnummer, Produkt, Zeitpunkt, Land, Betrag und Status, aber keine Zahlungsdaten. Wir nutzen diese Angaben, um Käufe und Abos zu verwalten, Anfragen dazu zu beantworten und unsere Buchhaltung zu führen.
+Käufe laufen über Google Play bzw. den App Store. Google und Apple bearbeiten deine Konto- und Zahlungsdaten in eigener Verantwortung. Die App fragt deinen Abo-Status direkt beim Store ab und speichert ihn lokal (bis 7 Tage ohne Internet gültig). Über die Entwicklerkonsolen erhalten wir Angaben zu den Käufen, etwa Bestellnummer, Produkt, Zeitpunkt, Land, Betrag und Status, aber keine Zahlungsdaten. Wir nutzen diese Angaben, um Käufe und Abos zu verwalten, Anfragen dazu zu beantworten und unsere Buchhaltung zu führen. Löst du in der App einen Aktionscode ein, prüft die App ihn auf deinem Gerät. Die Gratiswoche schliesst du anschliessend im Store ab, dafür gilt ebenfalls dieser Abschnitt.
 
 ### Feedback
 

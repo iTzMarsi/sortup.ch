@@ -55,7 +55,7 @@ Il pagamento passa dal tuo **account Apple** o **account Google**. Gli abbonamen
 
 ## Riscattare un codice promozionale
 
-In fiera o da noi potresti ricevere un **codice promozionale**. Il tuo abbonamento parte allora con una settimana gratis e poi continua a pagamento, a meno che tu non disdica prima.
+In fiera o da noi potresti ricevere un **codice promozionale**. Il tuo abbonamento parte allora con una settimana gratis e poi continua a pagamento, a meno che tu non disdica prima. Puoi usare la settimana gratis una sola volta.
 
 Lo riscatti in **Profilo › Riscatta codice**. La conferma avviene nella finestra di Apple o Google.
 
