@@ -283,7 +283,7 @@ def build_home():
         assert n == 1, "Umschalter in index.html nicht gefunden"
         if lang != "de":
             s, n = translate_html(s, d, lang)
-            s = s.replace("/assets/qr-de.svg", f"/assets/qr-{lang}.svg")
+            s = re.sub(r"/assets/(qr|badge-apple|badge-google)-de\.", rf"/assets/\1-{lang}.", s)
             print(f"  {lang}: {n} Texte übersetzt")
         faq = faq_pairs(s)
         graph = [org(),
