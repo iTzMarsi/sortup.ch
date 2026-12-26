@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Applies to the SortUp app and the sortup.ch website. Last updated: 7 December 2026.
+Applies to the SortUp app and the sortup.ch website. Last updated: 26 December 2026.
 
 ## 1. Who is responsible?
 
@@ -20,7 +20,7 @@ We process personal data in accordance with the Swiss Federal Act on Data Protec
 - SortUp currently shows no advertising. Before we introduce advertising, we will update this privacy policy.
 - The app only processes the camera image temporarily on your device during the scan. No photo or video files are created, stored or uploaded.
 - The app stores your collection, your sessions and your settings on your device. They may end up in the device backup of your Google or Apple account, but this does not protect against loss in every case (see section 3). We do not operate a server of our own on which your collection is stored.
-- Data are passed on to third parties mainly in these cases: when downloading card, price and exchange-rate data, with technical diagnostic data of the text recognition (Google ML Kit), with purchases via Google or Apple, when you visit the website and when you send us feedback, join the waiting list or write to us. Details are in section 3.
+- Data are passed on to third parties mainly in these cases: when downloading card, price and exchange-rate data, with technical diagnostic data of the text recognition (Google ML Kit), with purchases via Google or Apple, when you visit the website and when you send us feedback or write to us. Details are in section 3.
 
 ## 3. Which data we process and why
 
@@ -82,13 +82,13 @@ The website is hosted on GitHub Pages (GitHub, Inc., USA, a Microsoft company). 
 
 ### Waiting list
 
-On sortup.ch you can sign up for the waiting list for the launch of SortUp. The form sends your e-mail address and, voluntarily, your phone type (iPhone or Android) to a cloud function at Google Cloud in Zurich. It forwards the information via our e-mail service Hostpoint to support@sortup.ch and stores nothing itself. The same applies to access logs and operation as for feedback. A hidden field only serves to protect against spam bots and stays empty for you. If sending fails, the page offers to send the same information by e-mail. We only use your information to inform you about the launch of SortUp, i.e. when the app is available in the App Store and on Google Play. We need the phone type so we can send you the right store link straight away. Each of these e-mails explains how to unsubscribe. You can unsubscribe at any time by e-mail to <support@sortup.ch>. We delete the waiting list no later than 3 months after the official launch of SortUp.
+Before the launch you could sign up for a waiting list on sortup.ch. Since SortUp became available in the App Store and on Google Play, the form no longer exists and we accept no new entries. If you signed up, your e-mail address and, if provided, your phone type (iPhone or Android) are in our mailbox support@sortup.ch at Hostpoint. The information was transmitted via a cloud function at Google Cloud in Zurich, which stored nothing itself. The same applies to its access logs as for feedback. We only use your information to inform you about the launch of SortUp and to send you the right store link. Each of these e-mails explains how to unsubscribe. You can unsubscribe at any time by e-mail to <support@sortup.ch>. We delete the waiting list no later than 3 months after the official launch of SortUp.
 
 ## 4. Disclosure abroad
 
 Some of the recipients mentioned are located outside Switzerland:
 
-- **Switzerland:** The cloud functions for feedback and the waiting list run in the Google Cloud region Zurich. E-mail and domain are with Hostpoint in Switzerland.
+- **Switzerland:** The cloud function for feedback runs in the Google Cloud region Zurich. E-mail and domain are with Hostpoint in Switzerland.
 - **EU/EEA (Germany for Cardmarket):** According to Annex 1 of the Data Protection Ordinance (DPO), these countries provide an adequate level of data protection.
 - **USA:** Google (ML Kit, Google Cloud) and GitHub (website) are based in the USA. US companies certified under the Swiss-U.S. Data Privacy Framework are considered adequately protected. Google LLC is certified under it, and GitHub also refers to this framework in its Privacy Statement. We base the disclosure to Google and GitHub on this.
 - **Other or unknown countries:** YGOPRODeck does not clearly state its operator and server location. In addition, data sources may deliver their data worldwide via content delivery networks (e.g. Cloudflare). Your request may therefore also be processed in countries without adequate data protection. We base this disclosure on Art. 17 para. 1 let. b no. 1 FADP: it is directly connected with the performance of the user agreement with you, because without these requests the app cannot load any card, price and exchange-rate data.

@@ -19,6 +19,7 @@ lead: Inizi gratis e puoi già smistare davvero. Chi scansiona di più, ha bisog
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
+| Prezzo | CHF 0 | CHF 1.90 / settimana<br>CHF 6.90 / mese<br>CHF 69 / anno | CHF 2.40 / settimana<br>CHF 8.90 / mese<br>CHF 89 / anno |
 | Scansioni | {{free_scans}} ogni 7 giorni | illimitate | illimitate |
 | Sessioni | {{free_sessions}} | illimitate | illimitate |
 | Smistamento, Rarity tap, apertura buste | ✓ | ✓ | ✓ |
@@ -30,7 +31,7 @@ lead: Inizi gratis e puoi già smistare davvero. Chi scansiona di più, ha bisog
 
 **Supporto prioritario** significa: alle domande e richieste dei clienti Business rispondiamo per primi.
 
-I prezzi li vedi nell’app e nello store. Li comunicheremo al lancio.
+Vale il prezzo che lo store ti mostra prima della sottoscrizione.
 
 :::screen plans "Piani nell’app"
 - c:.segs.per | Scegli la durata: settimana, mese o anno.

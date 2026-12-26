@@ -26,6 +26,14 @@ Sprache eine eigene URL, die Suchmaschinen indexieren können, verknüpft über 
   umgeleitet, sondern oben ein Hinweis-Link gezeigt.
 - FAQ-Einträge werden automatisch als `FAQPage`-Daten ausgegeben.
 
+## Store-Links und Download-Bereich
+
+SortUp ist seit Dezember 2026 im App Store und bei Google Play. Die Links stehen in `index.html` (Hero, FAQ, Bereich
+`#laden`), in `tools/docs/<sprache>/start.md`, in `redeem/index.html` und als `STORE` in `build_site.py` (JSON-LD,
+Smart App Banner). Auf dem Handy steht der passende Store zuerst, «App laden» in der Navigation geht direkt dorthin.
+Der alte Anker `#warteliste` zeigt auf `#laden`. QR-Codes für Besucher am Computer: `assets/qr-<sprache>.svg`.
+Preise stehen auf der Startseite (Stufen, FAQ) und in `tools/docs/<sprache>/plans.md`; bei Änderungen im Store nachführen.
+
 ## Anleitung (`/docs/`)
 
 Quelle: `tools/docs/<sprache>/<kapitel>.md`, Kapitel und Reihenfolge in `CHAPTERS` in `build_site.py`.
@@ -95,6 +103,6 @@ https://sortup.ch/redeem/?code=ABCD1234&lang=fr            # Sprache erzwingen (
 - Erlaubt sind Buchstaben, Zahlen und Bindestriche (4–40 Zeichen); alles andere zeigt das Eingabefeld.
 - Google-Play-Promo-Codes und Apple-Angebotscodes sind verschiedene Codes. Pro QR-Code darum `store=` setzen.
 - Google Play: «Einlösen» öffnet `https://play.google.com/redeem?code=…` (Code ist vorausgefüllt).
-- App Store: vorbereitet (`https://apps.apple.com/redeem?ctx=offercodes&id=6840055747&code=…`), aber aus,
-  bis SortUp im App Store ist. Einschalten: in `redeem/index.html` `IOS_LIVE = true` setzen.
+- App Store: `https://apps.apple.com/redeem?ctx=offercodes&id=6840055747&code=…` (Code ist vorausgefüllt). Abschalten:
+  in `redeem/index.html` `IOS_LIVE = false` setzen.
 - Die Seite schickt den Code nirgendwohin, setzt keine Cookies und ist für Suchmaschinen gesperrt (`noindex`).

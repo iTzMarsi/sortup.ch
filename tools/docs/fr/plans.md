@@ -19,6 +19,7 @@ lead: Tu commences gratuitement et tu peux déjà vraiment trier. Si tu scannes 
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
+| Prix | CHF 0 | CHF 1.90 / semaine<br>CHF 6.90 / mois<br>CHF 69 / an | CHF 2.40 / semaine<br>CHF 8.90 / mois<br>CHF 89 / an |
 | Scans | {{free_scans}} tous les 7 jours | illimités | illimités |
 | Sessions | {{free_sessions}} | illimitées | illimitées |
 | Tri, Rarity tap, ouverture de pack | ✓ | ✓ | ✓ |
@@ -30,7 +31,7 @@ lead: Tu commences gratuitement et tu peux déjà vraiment trier. Si tu scannes 
 
 **Support prioritaire** signifie : nous répondons d’abord aux questions et demandes des clients Business.
 
-Tu verras les prix dans l’app et dans le store. Nous les annoncerons au lancement.
+Le prix affiché par le store avant la souscription fait foi.
 
 :::screen plans "Formules dans l’app"
 - c:.segs.per | Choisir la durée : semaine, mois ou année.

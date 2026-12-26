@@ -17,7 +17,7 @@ moods: happy, excited, thinking, wow, sleepy, happy
 
 ## SortUp installieren
 
-SortUp gibt es für **iPhone** im App Store und für **Android** bei Google Play. Der Start ist für Januar 2027 geplant. Bis dahin kannst du dich auf der [Startseite](/#warteliste) in die Warteliste eintragen.
+SortUp gibt es gratis für **iPhone** (ab iOS 15.5) [im App Store](https://apps.apple.com/ch/app/sortup/id6840055747) und für **Android** [bei Google Play](https://play.google.com/store/apps/details?id=ch.sortup.scanner). Aktuell ist die App in der Schweiz verfügbar.
 
 ## Der erste Start
 

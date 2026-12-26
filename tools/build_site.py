@@ -44,6 +44,9 @@ LI = {"en": 0, "fr": 1, "it": 2}
 DOCS_DIR = ROOT / "tools" / "docs"
 CHAPTERS = ["start", "scanner", "piles", "sessions", "packs", "buying", "game", "plans", "data", "help"]
 TODAY = dt.date.today().isoformat()
+IOS_APP_ID = "6840055747"
+STORE = {"ios": f"https://apps.apple.com/ch/app/sortup/id{IOS_APP_ID}",
+         "android": "https://play.google.com/store/apps/details?id=ch.sortup.scanner"}  # auch in index.html und tools/docs/*/start.md
 
 sys.path.insert(0, str(ROOT / "tools"))
 from build_legal import switcher, LSW_CSS  # noqa: E402  (gleicher Sprach-Umschalter wie die Rechtstexte)
@@ -53,7 +56,7 @@ META = {
         title="SortUp: Sammelkarten blitzschnell nach Wert sortieren",
         desc="Handy über die Karte halten, SortUp liest Set-Code oder Kartennummer und zeigt sofort den Stapel: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG. Deine Sammlung bleibt auf deinem Handy.",
         og_title="SortUp: Sortier deinen Hort. Blitzschnell.",
-        og_desc="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Start im Januar 2027, jetzt auf die Warteliste.",
+        og_desc="Sammelkarten per Kamera nach Wert sortieren: Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon. Jetzt gratis im App Store und bei Google Play.",
         og_alt="SortUp: Hortli, der kleine Hort-Drache, neben dem Scanner mit dem Ergebnis «Einzeln»",
         app_desc="App zum Vorsortieren von Sammelkarten: Die Kamera liest Set-Code oder Kartennummer, SortUp kennt den Marktpreis und zeigt sofort den Stapel Bulk, Lot oder Einzeln. Für Yu-Gi-Oh! und Pokémon TCG, offline, ohne Konto.",
         features=["Dauerscan ohne Antippen", "Drei Stapel nach Wert: Bulk, Lot, Einzeln", "Preise in CHF, EUR oder USD", "Sitzungen mit Zielmenge", "Pack-Opening mit Gewinn pro Pack", "Ankaufs-Modus mit Angebot in Sekunden", "CSV-Export", "Spielmodus mit Hortli, XP und Abzeichen", "Läuft offline, kein Konto"],
@@ -62,7 +65,7 @@ META = {
         title="SortUp – Sort trading cards by value in a flash",
         desc="Hold your phone over the card: SortUp reads the set code or card number and instantly shows the pile – Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon TCG. Your collection stays on your phone.",
         og_title="SortUp – Sort your hoard. In a flash.",
-        og_desc="Sort trading cards by value with your camera: Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon. Launching January 2027 – join the waiting list.",
+        og_desc="Sort trading cards by value with your camera: Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon. Free now in the App Store and on Google Play.",
         og_alt="SortUp: Hortli, the little hoard dragon, next to the scanner showing «Single»",
         app_desc="App for pre-sorting trading cards: the camera reads the set code or card number, SortUp knows the market price and instantly shows the pile – Bulk, Lot or Single. For Yu-Gi-Oh! and Pokémon TCG, offline, no account.",
         features=["Continuous scanning without tapping", "Three piles by value: Bulk, Lot, Single", "Prices in CHF, EUR or USD", "Sessions with target quantity", "Pack opening with profit per pack", "Buy mode with an offer in seconds", "CSV export", "Game mode with Hortli, XP and badges", "Works offline, no account"],
@@ -71,7 +74,7 @@ META = {
         title="SortUp – Trier ses cartes à collectionner par valeur en un éclair",
         desc="Tiens ton téléphone au-dessus de la carte : SortUp lit le code de set ou le numéro et affiche aussitôt la pile – Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon TCG. Ta collection reste sur ton téléphone.",
         og_title="SortUp – Trie ton trésor. En un éclair.",
-        og_desc="Trier ses cartes par valeur avec la caméra : Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon. Lancement en janvier 2027 – inscris-toi sur la liste d’attente.",
+        og_desc="Trier ses cartes par valeur avec la caméra : Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon. Gratuit sur l’App Store et Google Play.",
         og_alt="SortUp : Hortli, le petit dragon gardien de trésor, à côté du scanner affichant «Unité»",
         app_desc="App pour pré-trier ses cartes à collectionner : la caméra lit le code de set ou le numéro, SortUp connaît le prix du marché et affiche aussitôt la pile Bulk, Lot ou Unité. Pour Yu-Gi-Oh! et Pokémon TCG, hors ligne, sans compte.",
         features=["Scan continu sans toucher l’écran", "Trois piles selon la valeur : Bulk, Lot, Unité", "Prix en CHF, EUR ou USD", "Sessions avec quantité visée", "Ouverture de packs avec gain par pack", "Mode rachat avec offre en quelques secondes", "Export CSV", "Mode jeu avec Hortli, XP et badges", "Fonctionne hors ligne, sans compte"],
@@ -80,7 +83,7 @@ META = {
         title="SortUp – Ordina le carte collezionabili per valore in un lampo",
         desc="Tieni il telefono sopra la carta: SortUp legge il codice del set o il numero e mostra subito la pila – Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon TCG. La tua collezione resta sul tuo telefono.",
         og_title="SortUp – Smista il tuo tesoro. In un lampo.",
-        og_desc="Smista le carte collezionabili per valore con la fotocamera: Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon. Lancio a gennaio 2027 – iscriviti alla lista d’attesa.",
+        og_desc="Smista le carte collezionabili per valore con la fotocamera: Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon. Ora gratis su App Store e Google Play.",
         og_alt="SortUp: Hortli, il piccolo drago del tesoro, accanto allo scanner con il risultato «Singola»",
         app_desc="App per smistare le carte collezionabili: la fotocamera legge il codice del set o il numero, SortUp conosce il prezzo di mercato e mostra subito la pila Bulk, Lotto o Singola. Per Yu-Gi-Oh! e Pokémon TCG, offline, senza account.",
         features=["Scansione continua senza toccare", "Tre pile per valore: Bulk, Lotto, Singola", "Prezzi in CHF, EUR o USD", "Sessioni con quantità obiettivo", "Apertura buste con guadagno per busta", "Modalità acquisto con offerta in pochi secondi", "Esportazione CSV", "Modalità gioco con Hortli, XP e distintivi", "Funziona offline, senza account"],
@@ -129,6 +132,7 @@ def head_common(lang, title, desc, url, og_title=None, og_desc=None, og_alt=None
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0F1020">
 <meta name="color-scheme" content="dark">
+<meta name="apple-itunes-app" content="app-id={IOS_APP_ID}">
 <link rel="canonical" href="{SITE}{url}">
 {alternates(url_of)}
 <meta property="og:type" content="{og_type}">
@@ -138,14 +142,14 @@ def head_common(lang, title, desc, url, og_title=None, og_desc=None, og_alt=None
 <meta property="og:url" content="{SITE}{url}">
 <meta property="og:locale" content="{OG_LOCALE[lang]}">
 {chr(10).join(alts)}
-<meta property="og:image" content="{SITE}/og-image.jpg">
+<meta property="og:image" content="{SITE}/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(og_alt or m['og_alt'])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(og_title or title)}">
 <meta name="twitter:description" content="{esc(og_desc or desc)}">
-<meta name="twitter:image" content="{SITE}/og-image.jpg">
+<meta name="twitter:image" content="{SITE}/og-image.jpg?v=2">
 {icons()}"""
 
 
@@ -160,8 +164,9 @@ def app_ld(lang):
     return {"@type": "MobileApplication", "@id": f"{SITE}/#app", "name": "SortUp", "url": f"{SITE}{home_url(lang)}",
             "description": m["app_desc"], "applicationCategory": "UtilitiesApplication",
             "operatingSystem": "iOS, Android", "inLanguage": ["de", "en", "fr", "it"],
-            "image": f"{SITE}/og-image.jpg", "publisher": {"@id": f"{SITE}/#org"},
+            "image": f"{SITE}/og-image.jpg?v=2", "publisher": {"@id": f"{SITE}/#org"},
             "featureList": m["features"],
+            "installUrl": list(STORE.values()), "sameAs": list(STORE.values()),
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": {
                 "de": "Gratis mit 100 Scans alle 7 Tage; Pro und Business als Abo",
                 "en": "Free with 100 scans every 7 days; Pro and Business as a subscription",
@@ -278,6 +283,7 @@ def build_home():
         assert n == 1, "Umschalter in index.html nicht gefunden"
         if lang != "de":
             s, n = translate_html(s, d, lang)
+            s = s.replace("/assets/qr-de.svg", f"/assets/qr-{lang}.svg")
             print(f"  {lang}: {n} Texte übersetzt")
         faq = faq_pairs(s)
         graph = [org(),
@@ -547,7 +553,7 @@ def docs_page(lang, chap, meta, body, toc, chapters, ui, moods=()):
     graph = [org(),
              {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, "item": SITE + u} for i, (t, u) in enumerate(crumbs)]},
              {"@type": "TechArticle" if not is_index else "CollectionPage", "headline": meta["title"], "description": meta["desc"],
-              "inLanguage": HTML_LANG[lang], "url": SITE + url, "dateModified": TODAY, "image": f"{SITE}/og-image.jpg",
+              "inLanguage": HTML_LANG[lang], "url": SITE + url, "dateModified": TODAY, "image": f"{SITE}/og-image.jpg?v=2",
               "publisher": {"@id": f"{SITE}/#org"}, "about": {"@type": "MobileApplication", "@id": f"{SITE}/#app", "name": "SortUp"},
               "isPartOf": {"@type": "WebSite", "@id": f"{SITE}/#site", "name": "SortUp", "url": f"{SITE}/"}}]
     if is_index:

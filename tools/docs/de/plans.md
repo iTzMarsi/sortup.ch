@@ -20,6 +20,7 @@ moods: thinking, happy, excited, wow, happy, idle
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
+| Preis | CHF 0 | CHF 1.90 / Woche<br>CHF 6.90 / Monat<br>CHF 69 / Jahr | CHF 2.40 / Woche<br>CHF 8.90 / Monat<br>CHF 89 / Jahr |
 | Scans | {{free_scans}} alle 7 Tage | unbegrenzt | unbegrenzt |
 | Sitzungen | {{free_sessions}} | unbegrenzt | unbegrenzt |
 | Sortieren, Rarity-Tap, Pack-Opening | ✓ | ✓ | ✓ |
@@ -31,7 +32,7 @@ moods: thinking, happy, excited, wow, happy, idle
 
 **Prioritäts-Support** heisst: Fragen und Anfragen von Business-Kunden beantworten wir zuerst.
 
-Die Preise siehst du in der App und im Store. Wir geben sie zum Start bekannt.
+Es gilt der Preis, den dir der Store vor dem Abschluss zeigt.
 
 :::screen plans "Stufen in der App"
 - c:.segs.per | Laufzeit wählen: Woche, Monat oder Jahr.

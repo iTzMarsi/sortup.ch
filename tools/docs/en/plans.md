@@ -19,6 +19,7 @@ lead: You start for free and can really sort with it. Anyone who scans more, nee
 
 | | [[free]] | [[pro]] | [[biz]] |
 |---|---|---|---|
+| Price | CHF 0 | CHF 1.90 / week<br>CHF 6.90 / month<br>CHF 69 / year | CHF 2.40 / week<br>CHF 8.90 / month<br>CHF 89 / year |
 | Scans | {{free_scans}} every 7 days | unlimited | unlimited |
 | Sessions | {{free_sessions}} | unlimited | unlimited |
 | Sorting, rarity tap, pack opening | ✓ | ✓ | ✓ |
@@ -30,7 +31,7 @@ lead: You start for free and can really sort with it. Anyone who scans more, nee
 
 **Priority support** means: we answer questions and requests from Business customers first.
 
-You’ll see the prices in the app and in the store. We’ll announce them at launch.
+The price shown by the store before you subscribe applies.
 
 :::screen plans "Plans in the app"
 - c:.segs.per | Choose the term: week, month or year.

@@ -16,7 +16,7 @@ lead: On the first start we set up the app together. It takes about two minutes,
 
 ## Install SortUp
 
-SortUp is available for **iPhone** in the App Store and for **Android** on Google Play. Launch is planned for January 2027. Until then you can join the waiting list on the [home page](/en/#warteliste).
+SortUp is free for **iPhone** (iOS 15.5 or later) [in the App Store](https://apps.apple.com/ch/app/sortup/id6840055747) and for **Android** [on Google Play](https://play.google.com/store/apps/details?id=ch.sortup.scanner). The app is currently available in Switzerland.
 
 ## The first start
 

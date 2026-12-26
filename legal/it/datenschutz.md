@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-Vale per l’app SortUp e per il sito sortup.ch. Stato: 7 dicembre 2026.
+Vale per l’app SortUp e per il sito sortup.ch. Stato: 26 dicembre 2026.
 
 ## 1. Chi è responsabile?
 
@@ -20,7 +20,7 @@ Trattiamo i dati personali secondo la legge federale svizzera sulla protezione d
 - Attualmente SortUp non mostra pubblicità. Prima di introdurre la pubblicità adegueremo la presente informativa sulla privacy.
 - Durante la scansione l’app elabora l’immagine della fotocamera solo temporaneamente sul tuo dispositivo. Non vengono creati, salvati o caricati file foto o video.
 - L’app salva la tua collezione, le tue sessioni e le tue impostazioni sul tuo dispositivo. Possono finire nel backup del dispositivo del tuo account Google o Apple, ma ciò non protegge in ogni caso dalla perdita (vedi cifra 3). Non gestiamo un server nostro su cui si trovi la tua collezione.
-- I dati vengono trasmessi a terzi soprattutto nei seguenti casi: durante il download di dati delle carte, dei prezzi e dei tassi di cambio, per i dati tecnici di diagnostica del riconoscimento del testo (Google ML Kit), per gli acquisti tramite Google o Apple, durante la visita del sito web e quando ci invii un feedback, ti iscrivi alla lista d’attesa o ci scrivi. I dettagli si trovano alla cifra 3.
+- I dati vengono trasmessi a terzi soprattutto nei seguenti casi: durante il download di dati delle carte, dei prezzi e dei tassi di cambio, per i dati tecnici di diagnostica del riconoscimento del testo (Google ML Kit), per gli acquisti tramite Google o Apple, durante la visita del sito web e quando ci invii un feedback o ci scrivi. I dettagli si trovano alla cifra 3.
 
 ## 3. Quali dati trattiamo e perché
 
@@ -82,13 +82,13 @@ Il sito web è ospitato su GitHub Pages (GitHub, Inc., USA, un’azienda di Micr
 
 ### Lista d’attesa
 
-Su sortup.ch puoi iscriverti alla lista d’attesa per il lancio di SortUp. Il modulo invia il tuo indirizzo e-mail e, facoltativamente, il tipo di telefono (iPhone o Android) a una funzione cloud presso Google Cloud a Zurigo. Questa inoltra le informazioni tramite il nostro servizio e-mail Hostpoint a support@sortup.ch e non salva nulla. Per i registri di accesso e il funzionamento vale quanto indicato per il feedback. Un campo nascosto serve solo alla protezione dai bot di spam e per te resta vuoto. Se l’invio non riesce, la pagina ti propone di inviare le stesse informazioni via e-mail. Usiamo le tue informazioni solo per informarti sul lancio di SortUp, cioè su quando l’app sarà disponibile nell’App Store e su Google Play. Il tipo di telefono ci serve per inviarti subito il link allo store giusto. Ognuna di queste e-mail indica come cancellarti. Puoi cancellarti in qualsiasi momento via e-mail a <support@sortup.ch>. Cancelliamo la lista d’attesa al più tardi 3 mesi dopo il lancio ufficiale di SortUp.
+Prima del lancio potevi iscriverti a una lista d’attesa su sortup.ch. Da quando SortUp è disponibile nell’App Store e su Google Play, il modulo non esiste più e non accettiamo nuove iscrizioni. Se ti sei iscritto, il tuo indirizzo e-mail e, se indicato, il tipo di telefono (iPhone o Android) si trovano nella nostra casella support@sortup.ch presso Hostpoint. Le informazioni sono state trasmesse tramite una funzione cloud presso Google Cloud a Zurigo, che non ha salvato nulla. Per i suoi registri di accesso vale quanto indicato per il feedback. Usiamo le tue informazioni solo per informarti sul lancio di SortUp e inviarti il link allo store giusto. Ognuna di queste e-mail indica come cancellarti. Puoi cancellarti in qualsiasi momento via e-mail a <support@sortup.ch>. Cancelliamo la lista d’attesa al più tardi 3 mesi dopo il lancio ufficiale di SortUp.
 
 ## 4. Comunicazione all’estero
 
 Alcuni dei destinatari indicati si trovano fuori dalla Svizzera:
 
-- **Svizzera:** le funzioni cloud per il feedback e la lista d’attesa funzionano nella regione Google Cloud di Zurigo. E-mail e dominio si trovano presso Hostpoint in Svizzera.
+- **Svizzera:** la funzione cloud per il feedback funziona nella regione Google Cloud di Zurigo. E-mail e dominio si trovano presso Hostpoint in Svizzera.
 - **UE/SEE (Germania per Cardmarket):** secondo l’allegato 1 dell’ordinanza sulla protezione dei dati (OPDa), questi Stati garantiscono una protezione adeguata dei dati.
 - **USA:** Google (ML Kit, Google Cloud) e GitHub (sito web) hanno sede negli USA. Le aziende statunitensi certificate secondo lo Swiss-U.S. Data Privacy Framework sono considerate adeguatamente protette. Google LLC è certificata secondo questo quadro e anche GitHub vi fa riferimento nel suo Privacy Statement. Fondiamo su di esso la comunicazione a Google e GitHub.
 - **Altri Stati o Stati sconosciuti:** YGOPRODeck non indica chiaramente il gestore e l’ubicazione dei server. Inoltre le fonti di dati possono distribuire i loro dati in tutto il mondo tramite reti di distribuzione dei contenuti (p. es. Cloudflare). La tua richiesta può quindi essere trattata anche in Stati senza una protezione adeguata dei dati. Fondiamo questa comunicazione sull’art. 17 cpv. 1 lett. b n. 1 LPD: è direttamente connessa con l’esecuzione del contratto d’uso con te, perché senza queste richieste l’app non può caricare dati delle carte, dei prezzi e dei tassi di cambio.

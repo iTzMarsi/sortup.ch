@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: 11 December 2026.
+Last updated: 26 December 2026.
 
 ## 1. Scope and provider
 
@@ -10,7 +10,6 @@ These terms of use apply to the SortUp app for Android and iOS. The provider and
 
 SortUp recognises trading cards (Yu-Gi-Oh! and Pokémon; Japanese Pokémon cards in an experimental mode, other Asian languages not supported) using the camera, estimates their price in CHF (optionally in EUR or USD) and sorts them into three piles: Bulk, Lot and Single. You can adjust the price limits of the piles. Scanning, sorting and your saved sessions also work offline. The app needs an internet connection for current card, price and exchange-rate data and for purchases.
 
-- **Beta phase:** SortUp is expected to be in a beta phase until 31 December 2026. During this time the app may still contain errors, and individual processes may change. The limits of the free version already apply. You can already take out paid Pro and Business subscriptions during the beta; sections 4 and 5 apply to them.
 - **Free:** 100 scans within 7 days and up to 2 sessions. After 7 days the scan counter is reset. The app shows you when that is. You can keep opening sessions you created earlier.
 - **Pro:** unlimited scanning and unlimited sessions, export as text and CSV, and backup as a file.
 - **Business:** everything in Pro, plus a buying mode that turns a sorting into a purchase offer using your own buying rates. Intended for dealers and shops.

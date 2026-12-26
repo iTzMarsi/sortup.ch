@@ -1,6 +1,6 @@
 # Nutzungsbedingungen (AGB)
 
-Stand: 11. Dezember 2026.
+Stand: 26. Dezember 2026.
 
 ## 1. Geltungsbereich und Anbieter
 
@@ -10,7 +10,6 @@ Diese Nutzungsbedingungen gelten für die App SortUp für Android und iOS. Anbie
 
 SortUp erkennt Sammelkarten (Yu-Gi-Oh! und Pokémon; japanische Pokémon-Karten in einem experimentellen Modus, andere asiatische Sprachen nicht) per Kamera, schätzt ihren Preis in CHF (wahlweise in EUR oder USD) und sortiert sie in drei Stapel: Bulk, Lot und Einzeln. Die Preisgrenzen der Stapel kannst du anpassen. Scannen, Sortieren und deine gespeicherten Sitzungen funktionieren auch offline. Für aktuelle Karten-, Preis- und Kursdaten und für Käufe braucht die App eine Internetverbindung.
 
-- **Beta-Phase:** SortUp ist voraussichtlich bis 31. Dezember 2026 in einer Beta-Phase. In dieser Zeit kann die App noch Fehler enthalten, und einzelne Abläufe können sich ändern. Es gelten bereits die Grenzen der Gratis-Version. Pro und Business kannst du schon in der Beta kostenpflichtig abschliessen; dafür gelten die Ziffern 4 und 5.
 - **Gratis:** 100 Scans innerhalb von 7 Tagen und bis zu 2 Sitzungen. Nach 7 Tagen wird der Scan-Zähler zurückgesetzt. Wann das ist, zeigt dir die App. Sitzungen, die du schon vorher angelegt hast, kannst du weiter öffnen.
 - **Pro:** unbegrenzt scannen und unbegrenzte Sitzungen, Export als Text und CSV sowie Datensicherung als Datei.
 - **Business:** alles aus Pro, dazu ein Ankaufsmodus, der aus einer Sortierung mit deinen eigenen Ankaufsquoten ein Ankaufsangebot erstellt. Gedacht für Händler und Shops.
