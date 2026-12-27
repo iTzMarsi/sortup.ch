@@ -52,7 +52,7 @@ SortUp nutzt ausschliesslich öffentliche Daten. Der Preis ist der **Schnitt der
 Im Scanner steht zum Beispiel **≈ CHF 0.45 · ab 0.03**: vorne der Preis, nach dem sortiert wird, dahinter das günstigste Angebot.
 
 - **Pokémon:** Preis pro Druck. Reverse Holo und reine Holo-Drucke haben ihren eigenen Preis.
-- **Yu-Gi-Oh!:** Die öffentlichen Daten kennen nur die Karte, nicht den Druck. Der Cardmarket-Preis der günstigsten Fassung gilt deshalb nur für den günstigsten Druck. Teurere Drucke wie Gold, Starlight oder Secret Rare bewertet SortUp über den US-Preis genau dieses Drucks, umgerechnet und vorsichtig abgeschlagen.
+- **Yu-Gi-Oh!:** Die öffentlichen Daten kennen nur die Karte, nicht den Druck. Der Cardmarket-Preis der günstigsten Fassung gilt deshalb nur für den günstigsten Druck. Teurere Drucke wie Gold, Starlight oder Secret Rare bewertet SortUp über den US-Preis genau dieses Drucks, umgerechnet und vorsichtig abgeschlagen. Bei Starlight, Quarter Century, Grand Master und Extended Art fehlt dieser Preis oft. Dann rät SortUp nicht, sondern markiert die Karte als **prüfen**. Könnte unter demselben Code auch so eine Fassung liegen, steht zum Beispiel «Auch als Starlight möglich» dabei. Umstellen kannst du sie in den Karteninfos.
 - **Ohne Preis:** Die Karte wird als **prüfen** markiert und kommt auf [[g]].
 
 ## Rarity-Tap

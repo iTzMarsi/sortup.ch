@@ -51,7 +51,7 @@ SortUp utilise uniquement des données publiques. Le prix est la **moyenne des v
 Le scanner affiche par exemple **≈ CHF 0.45 · dès 0.03** : d’abord le prix qui sert au tri, puis l’offre la moins chère.
 
 - **Pokémon :** prix par impression. Reverse Holo et impressions uniquement holo ont leur propre prix.
-- **Yu-Gi-Oh! :** les données publiques connaissent la carte, pas l’impression. Le prix Cardmarket de la version la moins chère ne vaut donc que pour l’impression la moins chère. Les impressions plus chères comme Gold, Starlight ou Secret Rare, SortUp les évalue d’après le prix US de cette impression précise, converti et prudemment réduit.
+- **Yu-Gi-Oh! :** les données publiques connaissent la carte, pas l’impression. Le prix Cardmarket de la version la moins chère ne vaut donc que pour l’impression la moins chère. Les impressions plus chères comme Gold, Starlight ou Secret Rare, SortUp les évalue d’après le prix US de cette impression précise, converti et prudemment réduit. Pour Starlight, Quarter Century, Grand Master et Extended Art, ce prix manque souvent. SortUp ne devine pas et marque alors la carte **à vérifier**. Si le même code peut aussi correspondre à une telle version, une note l’indique, par exemple « Peut aussi être Starlight ». Tu peux la changer dans les infos de la carte.
 - **Sans prix :** la carte est marquée **à vérifier** et va sur [[g]].
 
 ## Rarity tap

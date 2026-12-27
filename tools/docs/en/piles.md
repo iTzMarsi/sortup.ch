@@ -51,7 +51,7 @@ SortUp only uses public data. The price is the **average of sales over the last 
 The scanner shows for example **≈ CHF 0.45 · from 0.03**: first the price used for sorting, then the cheapest offer.
 
 - **Pokémon:** price per print. Reverse Holo and holo-only prints have their own price.
-- **Yu-Gi-Oh!:** the public data knows the card, not the print. So the Cardmarket price of the cheapest version only applies to the cheapest print. More expensive prints such as Gold, Starlight or Secret Rare are valued by SortUp from the US price of exactly that print, converted and cautiously reduced.
+- **Yu-Gi-Oh!:** the public data knows the card, not the print. So the Cardmarket price of the cheapest version only applies to the cheapest print. More expensive prints such as Gold, Starlight or Secret Rare are valued by SortUp from the US price of exactly that print, converted and cautiously reduced. For Starlight, Quarter Century, Grand Master and Extended Art that price is often missing. SortUp then doesn’t guess but marks the card as **check**. If the same code could also be one of these versions, you’ll see a note such as “Could also be Starlight”. You can switch it in the card info.
 - **No price:** the card is marked **check** and goes on [[g]].
 
 ## Rarity tap
