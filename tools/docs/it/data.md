@@ -6,12 +6,12 @@ mood: idle
 mood2: happy
 card: Cosa resta sul tuo telefono, backup, cambio di telefono, lingua e tutte le impostazioni.
 desc: Privacy e impostazioni in SortUp: nessun account, fotocamera solo sul dispositivo, backup del telefono e backup come file per cambiare telefono, lingua e tutte le impostazioni in breve.
-lead: Un drago non cede il suo tesoro. Nemmeno i tuoi dati. Qui trovi cosa salva SortUp, come fare il backup delle sessioni e tutto quello che puoi impostare.
+lead: Un drago non cede il suo tesoro. La tua collezione resta con te. Qui trovi cosa salva SortUp, come fare il backup delle sessioni e tutto quello che puoi impostare.
 ---
 
 **In breve**
 
-- Nessun account, nessun tracciamento. La tua collezione resta sul tuo telefono.
+- Nessun login. La tua collezione resta sul tuo telefono.
 - Per tutti, le sessioni fanno parte del normale backup del telefono. Il backup come file è incluso da [[pro]].
 - Il ripristino funziona per tutti, anche gratis.
 
@@ -19,8 +19,9 @@ lead: Un drago non cede il suo tesoro. Nemmeno i tuoi dati. Qui trovi cosa salva
 
 - **Nessun account.** Sessioni, progressi e impostazioni stanno solo sul tuo dispositivo.
 - **La fotocamera resta sul dispositivo.** Il riconoscimento del testo funziona offline. Nessuna immagine viene salvata o inviata.
-- **Da internet** SortUp carica solo dati delle carte, prezzi e tassi di cambio. Niente su di te o sulla tua collezione viene inviato.
+- **Da internet** SortUp carica solo dati delle carte, prezzi e tassi di cambio. La tua collezione non viene inviata.
 - **Il feedback** ci arriva solo se tocchi tu «Invia»: il tuo messaggio con versione dell’app, sistema e piano, senza nome, account o ID del dispositivo.
+- **Statistiche di utilizzo:** vediamo quali funzioni vengono usate e dove l’app si blocca, ma mai le tue carte, immagini o valori. Puoi disattivarle nelle impostazioni.
 
 Tutti i dettagli sono nell’[informativa sulla privacy](/it/datenschutz.html).
 
@@ -61,6 +62,7 @@ Nomi delle carte, codici del set e rarità non vengono mai tradotti.
 | Modalità acquisto | Singola %, Lotto %, bulk per carta | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Dati delle carte | Aggiorna automaticamente | a ogni avvio |
 | Backup | Crea, ripristina | – |
+| Privacy | Statistiche di utilizzo | attivo |
 
 ## Aiuto e feedback
 

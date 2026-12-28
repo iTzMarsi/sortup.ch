@@ -6,12 +6,12 @@ mood: idle
 mood2: happy
 card: What stays on your phone, backup, switching phones, language and all settings.
 desc: Privacy and settings in SortUp: no account, camera only on the device, phone backup and backup as a file for switching phones, language and all settings at a glance.
-lead: A dragon doesn’t give up its hoard. Your data doesn’t leave either. Here you’ll find what SortUp stores, how to back up your sessions and everything you can set.
+lead: A dragon doesn’t give up its hoard. Your collection stays with you. Here you’ll find what SortUp stores, how to back up your sessions and everything you can set.
 ---
 
 **At a glance**
 
-- No account, no tracking. Your collection stays on your phone.
+- No login. Your collection stays on your phone.
 - For everyone, sessions are part of the normal phone backup. A backup as a file comes with [[pro]].
 - Restoring works for everyone, free included.
 
@@ -19,8 +19,9 @@ lead: A dragon doesn’t give up its hoard. Your data doesn’t leave either. He
 
 - **No account.** Sessions, progress and settings are only on your device.
 - **The camera stays on the device.** Text recognition runs offline. No picture is stored or sent.
-- **From the internet** SortUp only loads card data, prices and exchange rates. Nothing about you or your collection is sent along.
+- **From the internet** SortUp only loads card data, prices and exchange rates. Your collection is not sent along.
 - **Feedback** only reaches us when you tap «Send» yourself: your message with app version, system and plan, without name, account or device ID.
+- **Usage statistics:** we see which features are used and where the app crashes, but never your cards, pictures or values. You can turn them off in the settings.
 
 All details are in the [privacy policy](/en/datenschutz.html).
 
@@ -61,6 +62,7 @@ Card names, set codes and rarities are never translated.
 | Buy mode | Single %, Lot %, bulk per card | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Card data | Update automatically | on every start |
 | Backup | Create backup, restore | – |
+| Privacy | Usage statistics | on |
 
 ## Help and feedback
 

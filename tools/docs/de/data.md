@@ -6,13 +6,13 @@ mood: idle
 mood2: happy
 card: Was auf deinem Handy bleibt, Datensicherung, Handywechsel, Sprache und alle Einstellungen.
 desc: Datenschutz und Einstellungen in SortUp: kein Konto, Kamera nur auf dem Gerät, Handy-Datensicherung und Sicherung als Datei für den Handywechsel, Sprache und alle Einstellungen im Überblick.
-lead: Ein Drache gibt seinen Hort nicht her. Deine Daten auch nicht. Hier steht, was SortUp speichert, wie du deine Sitzungen sicherst und was du alles einstellen kannst.
+lead: Ein Drache gibt seinen Hort nicht her. Deine Sammlung bleibt bei dir. Hier steht, was SortUp speichert, wie du deine Sitzungen sicherst und was du alles einstellen kannst.
 moods: happy, thinking, excited, wink, happy
 ---
 
 **Auf einen Blick**
 
-- Kein Konto, kein Tracking. Deine Sammlung bleibt auf deinem Handy.
+- Kein Login. Deine Sammlung bleibt auf deinem Handy.
 - Sitzungen sind bei allen Teil der normalen Handy-Datensicherung. Eine Sicherung als Datei gibt es ab [[pro]].
 - Wiederherstellen geht für alle, auch gratis.
 
@@ -20,8 +20,9 @@ moods: happy, thinking, excited, wink, happy
 
 - **Kein Konto.** Sitzungen, Fortschritt und Einstellungen liegen nur auf deinem Gerät.
 - **Die Kamera bleibt auf dem Gerät.** Die Texterkennung läuft offline. Kein Bild wird gespeichert oder verschickt.
-- **Aus dem Internet** lädt SortUp nur Kartendaten, Preise und Wechselkurse. Über dich oder deine Sammlung wird nichts mitgeschickt.
+- **Aus dem Internet** lädt SortUp nur Kartendaten, Preise und Wechselkurse. Deine Sammlung wird dabei nicht mitgeschickt.
 - **Feedback** geht nur an uns, wenn du selbst auf «Senden» tippst: deine Nachricht mit App-Version, System und Abo-Stufe, ohne Namen, Konto oder Gerätekennung.
+- **Nutzungsstatistik:** Wir sehen, welche Funktionen genutzt werden und wo die App abstürzt, aber nie deine Karten, Bilder oder Werte. Ausschalten kannst du sie in den Einstellungen.
 
 Alle Details stehen in der [Datenschutzerklärung](/datenschutz.html).
 
@@ -62,6 +63,7 @@ Kartennamen, Set-Codes und Raritäten werden nie übersetzt.
 | Ankaufs-Modus | Einzeln %, Lot %, Bulk pro Karte | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Kartendaten | Automatisch aktualisieren | bei jedem Start |
 | Datensicherung | Sicherung erstellen, wiederherstellen | – |
+| Datenschutz | Nutzungsstatistik | an |
 
 ## Hilfe und Feedback
 
