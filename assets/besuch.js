@@ -9,7 +9,7 @@
 (function () {
   'use strict';
   var API = 'https://europe-west6-sortup.cloudfunctions.net/besuch';
-  var APPLE_PT = ''; // Provider-Token aus App Store Connect › Analytics › Kampagnen. Leer = Apple-Links ohne Kampagne
+  var APPLE_PT = '129882990'; // Provider-Token aus App Store Connect › Analyse › Kampagnen, auch in tools/build_site.py
   var BEKANNT = [[/(^|\.)instagram\.com$/, 'instagram'], [/(^|\.)tiktok\.com$/, 'tiktok'], [/(^|\.)(youtube\.com|youtu\.be)$/, 'youtube'],
     [/(^|\.)(facebook\.com|fb\.me)$/, 'facebook'], [/(^|\.)(whatsapp\.com|wa\.me)$/, 'whatsapp'], [/(^|\.)(discord\.com|discord\.gg)$/, 'discord'],
     [/(^|\.)reddit\.com$/, 'reddit'], [/(^|\.)(twitter\.com|x\.com|t\.co)$/, 'x'], [/(^|\.)google\.[a-z.]+$/, 'google'],
@@ -58,7 +58,7 @@
       a.href = url.href;
     } else if (s === 'ios' && APPLE_PT && url.pathname !== '/redeem') {
       url.searchParams.set('pt', APPLE_PT);
-      url.searchParams.set('ct', ('web' + (quelle ? '-' + quelle : '') + (kampagne ? '-' + kampagne : '')).slice(0, 40));
+      url.searchParams.set('ct', ('web' + (quelle ? '-' + quelle : '') + (kampagne ? '-' + kampagne : '')).slice(0, 30));
       url.searchParams.set('mt', '8');
       a.href = url.href;
     } else if (!s && quelle && url.origin === location.origin && url.pathname !== location.pathname) {

@@ -44,8 +44,9 @@ der Montagsmail. Mehr erfassen nur nach Anpassung der Datenschutzerklärung.
 - Links für Werbung und QR-Codes: `https://sortup.ch/?utm_source=flyer`, optional `&utm_campaign=messe-januar`.
   Nur Kleinbuchstaben, Ziffern, `-` und `_`, höchstens 30 Zeichen. Ohne Angabe zählt die Seite, von der jemand kommt.
 - Die Quelle geht an die Store-Links weiter: Google Play als `referrer` (Play Console › Store-Leistung › UTM-Quelle),
-  Apple als Kampagne `web-<quelle>` (App Store Connect › Analytics › Kampagnen). Apple zeigt Werte erst ab 5.
-  `APPLE_PT` in `besuch.js` ist das Provider-Token, bei allen Kampagnen gleich.
+  Apple als Kampagne `web-<quelle>` (App Store Connect › Analytics › Kampagnen). Apple zeigt eine
+  Kampagne erst ab 5 Installationen. Das Provider-Token (`APPLE_PT`) ist bei allen Kampagnen gleich. Der Hinweis
+  «Im App Store öffnen» in Safari läuft als Kampagne `web-banner`.
 - `/redeem/` zählt nicht (`data-nicht-zaehlen`), es markiert nur die Links mit der Quelle `code`.
 - Die QR-Codes `assets/qr-<sprache>.svg` für Besucher am Computer tragen `utm_source=computer`.
 
