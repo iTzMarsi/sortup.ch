@@ -35,6 +35,20 @@ Der alte Anker `#warteliste` zeigt auf `#laden`. QR-Codes für Besucher am Compu
 Store-Knöpfe sind die offiziellen Badges (`assets/badge-apple-*.svg`, `badge-google-*.png`), Grafik nicht verändern.
 Preise stehen auf der Startseite (Stufen, FAQ) und in `tools/docs/<sprache>/plans.md`; bei Änderungen im Store nachführen.
 
+## Besuche und Store-Klicks (`assets/besuch.js`)
+
+Zählt Besuche und Klicks auf App Store und Google Play nach Quelle, ohne Cookies und ohne etwas auf dem Gerät zu
+speichern. Die Function `besuch` (App-Repo, `functions/src/web/`) führt Tagessummen in Firestore, das Ergebnis steht in
+der Montagsmail. Mehr erfassen nur nach Anpassung der Datenschutzerklärung.
+
+- Links für Werbung und QR-Codes: `https://sortup.ch/?utm_source=flyer`, optional `&utm_campaign=messe-januar`.
+  Nur Kleinbuchstaben, Ziffern, `-` und `_`, höchstens 30 Zeichen. Ohne Angabe zählt die Seite, von der jemand kommt.
+- Die Quelle geht an die Store-Links weiter: Google Play als `referrer` (Play Console › Store-Leistung › UTM-Quelle),
+  Apple als Kampagne `web-<quelle>` (App Store Connect › Analytics › Kampagnen). Apple zeigt Werte erst ab 5.
+  `APPLE_PT` in `besuch.js` ist das Provider-Token, bei allen Kampagnen gleich.
+- `/redeem/` zählt nicht (`data-nicht-zaehlen`), es markiert nur die Links mit der Quelle `code`.
+- Die QR-Codes `assets/qr-<sprache>.svg` für Besucher am Computer tragen `utm_source=computer`.
+
 ## Anleitung (`/docs/`)
 
 Quelle: `tools/docs/<sprache>/<kapitel>.md`, Kapitel und Reihenfolge in `CHAPTERS` in `build_site.py`.

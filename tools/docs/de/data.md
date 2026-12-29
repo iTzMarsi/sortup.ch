@@ -21,7 +21,7 @@ moods: happy, thinking, excited, wink, happy
 - **Kein Konto.** Sitzungen, Fortschritt und Einstellungen liegen nur auf deinem Gerät.
 - **Die Kamera bleibt auf dem Gerät.** Die Texterkennung läuft offline. Kein Bild wird gespeichert oder verschickt.
 - **Aus dem Internet** lädt SortUp nur Kartendaten, Preise und Wechselkurse. Deine Sammlung wird dabei nicht mitgeschickt.
-- **Feedback** geht nur an uns, wenn du selbst auf «Senden» tippst: deine Nachricht mit App-Version, System und Abo-Stufe, ohne Namen, Konto oder Gerätekennung.
+- **Feedback** geht nur an uns, wenn du selbst auf «Senden» tippst: nur deine Sterne und dein Text, ohne Namen, Konto oder Gerätekennung.
 - **Nutzungsstatistik:** Wir sehen, welche Funktionen genutzt werden und wo die App abstürzt, aber nie deine Karten, Bilder oder Werte. Ausschalten kannst du sie in den Einstellungen.
 
 Alle Details stehen in der [Datenschutzerklärung](/datenschutz.html).

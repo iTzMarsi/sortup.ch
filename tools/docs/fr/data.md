@@ -20,7 +20,7 @@ lead: Un dragon ne lâche pas son trésor. Ta collection reste chez toi. Ici, tu
 - **Pas de compte.** Sessions, progression et réglages sont uniquement sur ton appareil.
 - **La caméra reste sur l’appareil.** La reconnaissance de texte fonctionne hors ligne. Aucune image n’est enregistrée ni envoyée.
 - **Depuis internet**, SortUp charge seulement les données de cartes, les prix et les taux de change. Ta collection n’est pas envoyée.
-- **Le feedback** ne nous parvient que si tu touches toi-même « Envoyer » : ton message avec la version de l’app, le système et la formule, sans nom, compte ni identifiant d’appareil.
+- **Le feedback** ne nous parvient que si tu touches toi-même « Envoyer » : seulement tes étoiles et ton texte, sans nom, compte ni identifiant d’appareil.
 - **Statistiques d’utilisation :** nous voyons quelles fonctions sont utilisées et où l’app plante, mais jamais tes cartes, tes images ou leurs valeurs. Tu peux les désactiver dans les réglages.
 
 Tous les détails se trouvent dans la [politique de confidentialité](/fr/datenschutz.html).

@@ -615,6 +615,7 @@ def docs_page(lang, chap, meta, body, toc, chapters, ui, moods=()):
 {toc_html}
 </div>
 <footer class="dfoot"><div class="in">{foot}</div></footer>
+<script src="/assets/besuch.js"></script>
 <script>window.DOCS_UI = {ui_js};</script>
 <script src="/assets/kit.js"></script>
 <script src="/assets/docs.js"></script>

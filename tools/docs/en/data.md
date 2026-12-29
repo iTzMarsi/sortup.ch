@@ -20,7 +20,7 @@ lead: A dragon doesn’t give up its hoard. Your collection stays with you. Here
 - **No account.** Sessions, progress and settings are only on your device.
 - **The camera stays on the device.** Text recognition runs offline. No picture is stored or sent.
 - **From the internet** SortUp only loads card data, prices and exchange rates. Your collection is not sent along.
-- **Feedback** only reaches us when you tap «Send» yourself: your message with app version, system and plan, without name, account or device ID.
+- **Feedback** only reaches us when you tap «Send» yourself: just your stars and your text, without name, account or device ID.
 - **Usage statistics:** we see which features are used and where the app crashes, but never your cards, pictures or values. You can turn them off in the settings.
 
 All details are in the [privacy policy](/en/datenschutz.html).

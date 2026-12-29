@@ -20,7 +20,7 @@ lead: Un drago non cede il suo tesoro. La tua collezione resta con te. Qui trovi
 - **Nessun account.** Sessioni, progressi e impostazioni stanno solo sul tuo dispositivo.
 - **La fotocamera resta sul dispositivo.** Il riconoscimento del testo funziona offline. Nessuna immagine viene salvata o inviata.
 - **Da internet** SortUp carica solo dati delle carte, prezzi e tassi di cambio. La tua collezione non viene inviata.
-- **Il feedback** ci arriva solo se tocchi tu «Invia»: il tuo messaggio con versione dell’app, sistema e piano, senza nome, account o ID del dispositivo.
+- **Il feedback** ci arriva solo se tocchi tu «Invia»: solo le tue stelle e il tuo testo, senza nome, account o ID del dispositivo.
 - **Statistiche di utilizzo:** vediamo quali funzioni vengono usate e dove l’app si blocca, ma mai le tue carte, immagini o valori. Puoi disattivarle nelle impostazioni.
 
 Tutti i dettagli sono nell’[informativa sulla privacy](/it/datenschutz.html).
