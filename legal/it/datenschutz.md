@@ -23,7 +23,7 @@ Trattiamo i dati personali secondo la legge federale svizzera sulla protezione d
 - Attualmente SortUp non mostra pubblicità. Prima di introdurre la pubblicità adegueremo la presente informativa sulla privacy.
 - Durante la scansione l’app elabora l’immagine della fotocamera solo temporaneamente sul tuo dispositivo. Non vengono creati, salvati o caricati file foto o video.
 - L’app salva la tua collezione, le tue sessioni e le tue impostazioni sul tuo dispositivo. Possono finire nel backup del dispositivo del tuo account Google o Apple, ma ciò non protegge in ogni caso dalla perdita (vedi cifra 3). Non gestiamo un server nostro su cui si trovi la tua collezione.
-- I dati vengono trasmessi a terzi soprattutto nei seguenti casi: durante il download di dati delle carte, dei prezzi e dei tassi di cambio, per i dati tecnici di diagnostica del riconoscimento del testo (Google ML Kit), per gli acquisti tramite Google o Apple e la valutazione degli abbonamenti, per le statistiche di utilizzo e i rapporti sugli arresti anomali (Google Firebase), durante la visita del sito web e quando ci invii un feedback o ci scrivi. I dettagli si trovano alla cifra 3.
+- I dati vengono trasmessi a terzi soprattutto nei seguenti casi: durante il download di dati delle carte, dei prezzi e dei tassi di cambio, durante il recupero del numero dell’ultima versione, per i dati tecnici di diagnostica del riconoscimento del testo (Google ML Kit), per gli acquisti tramite Google o Apple e la valutazione degli abbonamenti, per le statistiche di utilizzo e i rapporti sugli arresti anomali (Google Firebase), durante la visita del sito web e quando ci invii un feedback o ci scrivi. I dettagli si trovano alla cifra 3.
 
 ## 3. Quali dati trattiamo e perché
 
@@ -48,6 +48,10 @@ L’app scarica questi dati direttamente dai fornitori indicati di seguito. Per 
 Il catalogo delle carte Pokémon proviene da [TCGdex](https://www.tcgdex.net/privacy-policy) (licenza MIT) ed è incluso nell’app. Per questo l’app non stabilisce alcuna connessione con TCGdex.
 
 Se tocchi un link nell’app, ad esempio «Vedi su Cardmarket» per una carta, la gestione dell’abbonamento o sortup.ch, la pagina si apre nel tuo browser o nell’app dello store. Nel caso di Cardmarket l’app trasmette il nome della carta come termine di ricerca. Da quel momento valgono le disposizioni sulla protezione dei dati del rispettivo fornitore.
+
+### Avviso di nuove versioni
+
+Per poterti segnalare un aggiornamento, dalla versione 3.0.11 l’app scarica da sortup.ch, al massimo una volta al giorno, un piccolo file con il numero dell’ultima versione. Per motivi tecnici GitHub, che ospita il nostro sito web, riceve necessariamente il tuo indirizzo IP, l’ora e il file richiesto (vedi «Sito web sortup.ch»). Non inviamo alcun identificativo, né la versione della tua app, né informazioni sulla tua collezione.
 
 ### Riconoscimento del testo con Google ML Kit
 

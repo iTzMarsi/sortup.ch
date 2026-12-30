@@ -23,7 +23,7 @@ We process personal data in accordance with the Swiss Federal Act on Data Protec
 - SortUp currently shows no advertising. Before we introduce advertising, we will update this privacy policy.
 - The app only processes the camera image temporarily on your device during the scan. No photo or video files are created, stored or uploaded.
 - The app stores your collection, your sessions and your settings on your device. They may end up in the device backup of your Google or Apple account, but this does not protect against loss in every case (see section 3). We do not operate a server of our own on which your collection is stored.
-- Data are passed on to third parties mainly in these cases: when downloading card, price and exchange-rate data, with technical diagnostic data of the text recognition (Google ML Kit), with purchases via Google or Apple and the evaluation of subscriptions, with the usage statistics and crash reports (Google Firebase), when you visit the website and when you send us feedback or write to us. Details are in section 3.
+- Data are passed on to third parties mainly in these cases: when downloading card, price and exchange-rate data, when retrieving the latest version number, with technical diagnostic data of the text recognition (Google ML Kit), with purchases via Google or Apple and the evaluation of subscriptions, with the usage statistics and crash reports (Google Firebase), when you visit the website and when you send us feedback or write to us. Details are in section 3.
 
 ## 3. Which data we process and why
 
@@ -48,6 +48,10 @@ The app downloads these data directly from the providers listed below. In doing 
 The Pokémon card catalogue comes from [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT licence) and is included in the app. The app does not connect to TCGdex for this.
 
 If you tap a link in the app, for example "View on Cardmarket" on a card, subscription management or sortup.ch, the page opens in your browser or in the store app. In the case of Cardmarket, the app passes on the card name as a search term. From then on, the privacy policy of the respective provider applies.
+
+### Notice about new versions
+
+So that the app can let you know about an update, from version 3.0.11 it retrieves a small file with the latest version number from sortup.ch at most once a day. In doing so, GitHub, as the host of our website, necessarily receives your IP address, the time and the requested file for technical reasons (see "Website sortup.ch"). We do not send an identifier, your app version or any information about your collection.
 
 ### Text recognition with Google ML Kit
 

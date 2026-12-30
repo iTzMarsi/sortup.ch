@@ -23,7 +23,7 @@ Wir bearbeiten Personendaten nach dem Schweizer Datenschutzgesetz (DSG).
 - SortUp zeigt derzeit keine Werbung. Bevor wir Werbung einführen, passen wir diese Datenschutzerklärung an.
 - Die App verarbeitet das Kamerabild während des Scans nur vorübergehend auf deinem Gerät. Es werden keine Foto- oder Videodateien erstellt, gespeichert oder hochgeladen.
 - Deine Sammlung, deine Sitzungen und deine Einstellungen speichert die App auf deinem Gerät. Sie können im Geräte-Backup deines Google- oder Apple-Kontos landen, aber das schützt nicht in jedem Fall vor Verlust (siehe Ziffer 3). Einen eigenen Server, auf dem deine Sammlung liegt, betreiben wir nicht.
-- Daten gehen vor allem in diesen Fällen an Dritte: beim Herunterladen von Karten-, Preis- und Kursdaten, bei technischen Diagnosedaten der Texterkennung (Google ML Kit), bei Käufen über Google oder Apple und der Auswertung der Abos, bei der Nutzungsstatistik und bei Absturzberichten (Google Firebase), beim Besuch der Website und wenn du uns Feedback sendest oder uns schreibst. Einzelheiten stehen in Ziffer 3.
+- Daten gehen vor allem in diesen Fällen an Dritte: beim Herunterladen von Karten-, Preis- und Kursdaten, beim Abruf der neusten Versionsnummer, bei technischen Diagnosedaten der Texterkennung (Google ML Kit), bei Käufen über Google oder Apple und der Auswertung der Abos, bei der Nutzungsstatistik und bei Absturzberichten (Google Firebase), beim Besuch der Website und wenn du uns Feedback sendest oder uns schreibst. Einzelheiten stehen in Ziffer 3.
 
 ## 3. Welche Daten wir bearbeiten und wofür
 
@@ -48,6 +48,10 @@ Die App lädt diese Daten direkt bei den unten genannten Anbietern herunter. Dab
 Der Pokémon-Kartenkatalog stammt von [TCGdex](https://www.tcgdex.net/privacy-policy) (MIT-Lizenz) und ist in der App enthalten. Dafür baut die App keine Verbindung zu TCGdex auf.
 
 Tippst du in der App auf einen Link, zum Beispiel bei einer Karte auf «Auf Cardmarket ansehen», zur Abo-Verwaltung oder zu sortup.ch, öffnet sich die Seite in deinem Browser oder in der Store-App. Bei Cardmarket übergibt die App dabei den Kartennamen als Suchbegriff. Ab dann gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
+
+### Hinweis auf neue Versionen {#update-hinweis}
+
+Damit dich die App auf ein Update hinweisen kann, ruft sie ab Version 3.0.11 höchstens einmal am Tag eine kleine Datei mit der neusten Versionsnummer von sortup.ch ab. Dabei erhält GitHub als Hoster unserer Website technisch zwingend deine IP-Adresse, den Zeitpunkt und die angefragte Datei (siehe «Website sortup.ch»). Eine Kennung, deine App-Version oder Angaben zu deiner Sammlung senden wir nicht mit.
 
 ### Texterkennung mit Google ML Kit
 
