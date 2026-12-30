@@ -43,11 +43,11 @@ Vale il prezzo che lo store ti mostra prima della sottoscrizione.
 
 ## Come contano le scansioni gratuite
 
-Hai **{{free_scans}} scansioni ogni 7 giorni**, contate dalla tua prima scansione. La pagina iniziale mostra quante ne restano e quando arrivano le nuove. Le carte aggiunte a mano non contano come scansioni.
+Hai **{{free_scans}} scansioni ogni 7 giorni**, contate dalla tua prima scansione. La pagina iniziale mostra quante ne restano, il profilo anche quando arrivano le nuove. Le carte aggiunte a mano non contano come scansioni.
 
 ## Abbonarsi
 
-1. Tocca **Passa a Pro**, nella pagina iniziale, nel profilo o quando raggiungi un limite.
+1. Tocca **Passa a Pro** nel profilo, oppure **Sblocca** nella pagina iniziale o quando raggiungi un limite.
 2. Scegli piano e durata.
 3. Conferma nella finestra di Apple o Google.
 
@@ -55,7 +55,7 @@ Il pagamento passa dal tuo **account Apple** o **account Google**. Gli abbonamen
 
 ## Riscattare un codice promozionale
 
-In fiera o da noi potresti ricevere un **codice promozionale**. Il tuo abbonamento parte allora con una settimana gratis e poi continua a pagamento, a meno che tu non disdica prima. Puoi usare la settimana gratis una sola volta.
+In fiera o da noi potresti ricevere un **codice promozionale**. Il tuo abbonamento parte allora con una settimana gratis e poi continua a pagamento, a meno che tu non disdica prima. I codici valgono solo per **nuovi abbonamenti**, quindi puoi usare la settimana gratis una sola volta.
 
 Lo riscatti in **Profilo › Riscatta codice**. La conferma avviene nella finestra di Apple o Google.
 

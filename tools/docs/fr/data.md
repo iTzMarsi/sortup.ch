@@ -47,8 +47,9 @@ Les noms de cartes, codes de set et raretés ne sont jamais traduits.
 | Domaine | Réglage | Par défaut |
 |---|---|---|
 | Profil | Nom, objectif hebdo | – / {{goal_default}} cartes |
-| Affichage | Mode jeu ou mode outil | Mode jeu |
-| Jeux | Yu-Gi-Oh!, Pokémon avec JP, scanner les Pokémon en 4K | tout activé |
+| Profil › Affichage | Mode jeu ou mode outil | Mode jeu |
+| Jeux | Yu-Gi-Oh!, Pokémon | activé |
+| Jeux | Cartes japonaises (expérimental), scanner les Pokémon en 4K | désactivé |
 | Devise | CHF, EUR, USD | CHF |
 | Seuils des piles | Bulk sous, Unité dès | CHF {{red_below}} / {{green_from}} |
 | Seuils des piles | Demander la rareté à partir d’un écart de | activé, CHF {{rarity_diff}} |
@@ -62,7 +63,7 @@ Les noms de cartes, codes de set et raretés ne sont jamais traduits.
 | Mode rachat | Unité %, Lot %, bulk par carte | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Données de cartes | Mettre à jour automatiquement | à chaque démarrage |
 | Sauvegarde | Créer, restaurer | – |
-| Confidentialité | Statistiques d’utilisation | activé |
+| Confidentialité | Statistiques d’utilisation | ton choix au premier lancement |
 
 ## Aide et feedback
 

@@ -43,11 +43,11 @@ The price shown by the store before you subscribe applies.
 
 ## How the free scans count
 
-You have **{{free_scans}} scans per 7 days**, counted from your first scan. The home screen shows how many are left and when new ones come. Cards added by hand don’t count as scans.
+You have **{{free_scans}} scans per 7 days**, counted from your first scan. The home screen shows how many are left, the profile also shows when new ones come. Cards added by hand don’t count as scans.
 
 ## Subscribe
 
-1. Tap **Upgrade**, on the home screen, in the profile or when you hit a limit.
+1. Tap **Upgrade** in the profile, or **Unlock** on the home screen or when you hit a limit.
 2. Choose plan and term.
 3. Confirm in Apple’s or Google’s window.
 
@@ -55,7 +55,7 @@ Payment goes through your **Apple Account** or **Google account**. Subscriptions
 
 ## Redeem a promo code
 
-You may get a **promo code** at a fair or from us. It starts your subscription with a free week, after which it continues as a paid subscription unless you cancel before. You can use the free week only once.
+You may get a **promo code** at a fair or from us. It starts your subscription with a free week, after which it continues as a paid subscription unless you cancel before. Codes are only valid for **new subscriptions**, so you can use the free week only once.
 
 Redeem it under **Profile › Redeem code**. You confirm in Apple’s or Google’s window.
 

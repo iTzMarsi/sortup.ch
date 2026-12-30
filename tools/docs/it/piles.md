@@ -99,4 +99,4 @@ In **Impostazioni › Dati delle carte › Aggiorna automaticamente** scegli qua
 
 ## Rivalutare
 
-Viene salvato il prezzo **del momento della scansione**. Con **Rivaluta (prezzi di oggi)** nella sessione vedi una sessione vecchia ai prezzi di oggi. Le carte che oggi andrebbero in un’altra pila restano dove sono e vengono segnate. Così riordini in modo mirato.
+Viene salvato il prezzo **del momento della scansione**. Con **Rivaluta** accanto al valore di mercato della sessione vedi una sessione vecchia ai prezzi di oggi. Le carte che oggi andrebbero in un’altra pila restano dove sono e vengono segnate. Così riordini in modo mirato.

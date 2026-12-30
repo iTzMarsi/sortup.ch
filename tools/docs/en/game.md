@@ -93,4 +93,4 @@ The Night Owl is my favourite badge. But get enough sleep anyway, the cards aren
 
 ## Tool mode
 
-In **tool mode** the mascot, XP, streaks and effects disappear, every feature stays. Switch at any time under **Settings › Appearance**, or right at the first start.
+In **tool mode** the mascot, XP, streaks and effects disappear, every feature stays. Switch at any time under **Profile › Appearance**, or right at the first start.

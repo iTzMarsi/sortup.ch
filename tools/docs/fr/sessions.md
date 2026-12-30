@@ -61,7 +61,7 @@ Les cartes identiques partagent une ligne, avec la quantité (×3).
 - **Appui long :** sélectionner plusieurs cartes, puis les supprimer ou les **déplacer vers une autre session**.
 - **Glisser deux fois vers la gauche :** le premier glissement demande, le second supprime. Avec plusieurs cartes identiques, il en retire une.
 
-Tu peux trier par **plus récentes**, **plus chères**, **moins chères** ou **nom**.
+Tu peux trier par **plus récentes**, **plus chères**, **moins chères**, **nom** ou **rareté**.
 
 :::say tip
 Scanné dans la mauvaise session ? Appui long sur la première carte, touche les autres, choisis **Déplacer vers …**.

@@ -38,7 +38,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Scanning","item":"https://sortup.ch/en/docs/scanner/"}]},{"@type":"TechArticle","headline":"Scanning","description":"How to scan with SortUp: continuous scanning without tapping, set code and Pokémon number, light, zoom, focus, typing a code, undo, feedback by frame, sound or vibration, and scan area.","inLanguage":"en","url":"https://sortup.ch/en/docs/scanner/","dateModified":"2026-12-29","image":"https://sortup.ch/og-image.jpg?v=2","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://sortup.ch/en/docs/"},{"@type":"ListItem","position":3,"name":"Scanning","item":"https://sortup.ch/en/docs/scanner/"}]},{"@type":"TechArticle","headline":"Scanning","description":"How to scan with SortUp: continuous scanning without tapping, set code and Pokémon number, light, zoom, focus, typing a code, undo, feedback by frame, sound or vibration, and scan area.","inLanguage":"en","url":"https://sortup.ch/en/docs/scanner/","dateModified":"2026-12-30","image":"https://sortup.ch/og-image.jpg?v=2","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -65,7 +65,7 @@
 <div class="crumbs"><a href="/en/">SortUp</a> › <a href="/en/docs/">Guide</a> › <span>Scanning</span></div><div class="ahead"><span data-hortli="excited" data-nocard></span><div><span class="kick"><i class="su" data-su="tempo"></i>Chapter 02</span><h1>Scanning</h1></div></div><p class="lead">You hold your phone over the card, I read the code and show you the pile. No tapping, no shutter button.</p><div class="prose"><p><strong>At a glance</strong></p>
 <ul>
 <li>Phone flat over the card, code in the glowing field, done. Counting happens by itself.</li>
-<li>Same card again: take it away briefly and put it back, or tap the result.</li>
+<li>Same card again: take it away briefly and put it back, or tap <strong>+1</strong> next to the result.</li>
 <li>Counted wrong? <strong>Undo</strong> in the toolbar.</li>
 </ul>
 <h2 id="the-scanner-at-a-glance"><a class="anc" href="#the-scanner-at-a-glance" aria-hidden="true">#</a>The scanner at a glance</h2>
@@ -86,7 +86,7 @@
 <h3 id="pokemon"><a class="anc" href="#pokemon" aria-hidden="true">#</a>Pokémon</h3>
 <p>SortUp reads the <strong>number at the bottom left</strong>, for example <code>SVI EN 081/198</code>, or <code>SV2a 201/165</code> on Japanese cards (experimental mode, <a class="xref" href="/en/docs/data/#all-settings-at-a-glance">Settings</a> › Games). Older cards without a readable set code are recognised by name, HP and attack. For that, the <strong>whole card has to be in the frame</strong>.</p>
 <p>If several cards match and they belong to different piles, a <strong>choice</strong> appears at the bottom with number, set and hints like «Full Art» or «Reverse». If the scanner still reads the number, it picks by itself. Tap <strong>Check later</strong> and the card is marked «check», with the cheapest option as a provisional value. Put it on <a class="pile g" href="/en/docs/piles/#the-three-piles">Single</a>. If the scanner then reads the card clearly, it replaces the entry until you take the card away.</p>
-<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Good to know</b><p><strong>Scan Pokémon in 4K</strong> is switched on in the settings and reads the small numbers on old cards more sharply. If the phone gets hot or the preview stutters, switch it off.</p></div></aside>
+<aside class="say info"><span data-hortli="wow" data-nocard></span><div class="bub"><b class="t">Good to know</b><p><strong>Scan Pokémon in 4K</strong> (Settings › Games, default: off) reads the small numbers on old cards more sharply. It uses more battery. If the phone gets hot or the preview stutters, switch it off again.</p></div></aside>
 <h2 id="the-toolbar"><a class="anc" href="#the-toolbar" aria-hidden="true">#</a>The toolbar</h2>
 <div class="tbl"><table>
 <thead>
@@ -123,7 +123,8 @@
 </tbody>
 </table></div>
 <h2 id="the-same-card-several-times"><a class="anc" href="#the-same-card-several-times" aria-hidden="true">#</a>The same card several times</h2>
-<p>With several identical cards in front of you, take the card <strong>away briefly</strong> and put the next one down. In a binder, where the picture never goes fully empty, the same card counts again once it has been out of view for about <strong>3 seconds</strong>. Or tap the result: <strong>tap = same card again (+1)</strong>. You can also change quantities later in the <a class="xref" href="/en/docs/sessions/">session</a>.</p>
+<p>With several identical cards in front of you, take the card <strong>away briefly</strong> and put the next one down. In a binder, where the picture never goes fully empty, the same card counts again once it has been out of view for about <strong>3 seconds</strong>. Or tap <strong>+1</strong> next to the result. You can also change quantities later in the <a class="xref" href="/en/docs/sessions/">session</a>.</p>
+<p>Tapping the <strong>result itself</strong> opens the card info: how the price is worked out, other rarities to switch to and <strong>View on <a class="xref" href="/en/docs/piles/#where-the-prices-come-from">Cardmarket</a></strong>. Nothing is counted when you do.</p>
 <h2 id="feedback-when-a-card-counts"><a class="anc" href="#feedback-when-a-card-counts" aria-hidden="true">#</a>Feedback when a card counts</h2>
 <ul>
 <li><strong>Counted:</strong> the edge flashes in the pile colour, the counter at the bottom jumps.</li>

@@ -62,7 +62,7 @@ Gleiche Karten stehen in einer Zeile, mit Menge (×3).
 - **Lange drücken:** mehrere Karten auswählen, dann löschen oder **in eine andere Sitzung verschieben**.
 - **Zweimal nach links wischen:** Die erste Wischgeste fragt nach, die zweite löscht. Bei mehreren gleichen Karten nimmt sie eine weg.
 
-Sortieren kannst du nach **Neueste**, **Teuerste**, **Günstigste** oder **Name**.
+Sortieren kannst du nach **Neueste**, **Teuerste**, **Günstigste**, **Name** oder **Rarität**.
 
 :::say tip
 In die falsche Sitzung gescannt? Lange auf die erste Karte drücken, die anderen antippen, **Verschieben nach …** wählen.

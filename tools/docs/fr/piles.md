@@ -99,4 +99,4 @@ Sous **Réglages › Données de cartes › Mettre à jour automatiquement**, tu
 
 ## Réévaluer
 
-Le prix enregistré est celui **du moment du scan**. Avec **Réévaluer (prix du jour)** dans la session, tu vois une ancienne session aux prix d’aujourd’hui. Les cartes qui iraient aujourd’hui dans une autre pile restent où elles sont et sont marquées. Ainsi, tu re-tries de façon ciblée.
+Le prix enregistré est celui **du moment du scan**. Avec **Réévaluer** à côté de la valeur de marché de la session, tu vois une ancienne session aux prix d’aujourd’hui. Les cartes qui iraient aujourd’hui dans une autre pile restent où elles sont et sont marquées. Ainsi, tu re-tries de façon ciblée.

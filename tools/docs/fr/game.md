@@ -93,4 +93,4 @@ L’oiseau de nuit, c’est mon badge préféré. Mais dors quand même assez, l
 
 ## Mode outil
 
-En **mode outil**, la mascotte, l’XP, les séries et les effets disparaissent, toutes les fonctions restent. Tu changes à tout moment sous **Réglages › Affichage**, et dès le premier lancement.
+En **mode outil**, la mascotte, l’XP, les séries et les effets disparaissent, toutes les fonctions restent. Tu changes à tout moment sous **Profil › Affichage**, et dès le premier lancement.

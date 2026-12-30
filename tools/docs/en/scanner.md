@@ -12,7 +12,7 @@ lead: You hold your phone over the card, I read the code and show you the pile. 
 **At a glance**
 
 - Phone flat over the card, code in the glowing field, done. Counting happens by itself.
-- Same card again: take it away briefly and put it back, or tap the result.
+- Same card again: take it away briefly and put it back, or tap **+1** next to the result.
 - Counted wrong? **Undo** in the toolbar.
 
 ## The scanner at a glance
@@ -54,7 +54,7 @@ SortUp reads the **number at the bottom left**, for example `SVI EN 081/198`, or
 If several cards match and they belong to different piles, a **choice** appears at the bottom with number, set and hints like «Full Art» or «Reverse». If the scanner still reads the number, it picks by itself. Tap **Check later** and the card is marked «check», with the cheapest option as a provisional value. Put it on [[g]]. If the scanner then reads the card clearly, it replaces the entry until you take the card away.
 
 :::say info
-**Scan Pokémon in 4K** is switched on in the settings and reads the small numbers on old cards more sharply. If the phone gets hot or the preview stutters, switch it off.
+**Scan Pokémon in 4K** (Settings › Games, default: off) reads the small numbers on old cards more sharply. It uses more battery. If the phone gets hot or the preview stutters, switch it off again.
 :::
 
 ## The toolbar
@@ -70,7 +70,9 @@ If several cards match and they belong to different piles, a **choice** appears 
 
 ## The same card several times
 
-With several identical cards in front of you, take the card **away briefly** and put the next one down. In a binder, where the picture never goes fully empty, the same card counts again once it has been out of view for about **3 seconds**. Or tap the result: **tap = same card again (+1)**. You can also change quantities later in the session.
+With several identical cards in front of you, take the card **away briefly** and put the next one down. In a binder, where the picture never goes fully empty, the same card counts again once it has been out of view for about **3 seconds**. Or tap **+1** next to the result. You can also change quantities later in the session.
+
+Tapping the **result itself** opens the card info: how the price is worked out, other rarities to switch to and **View on Cardmarket**. Nothing is counted when you do.
 
 ## Feedback when a card counts
 

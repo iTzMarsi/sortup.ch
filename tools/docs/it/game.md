@@ -93,4 +93,4 @@ Il Nottambulo è il mio distintivo preferito. Ma dormi comunque abbastanza, le c
 
 ## Modalità strumento
 
-In **modalità strumento** spariscono mascotte, XP, serie ed effetti, tutte le funzioni restano. Cambi in qualsiasi momento in **Impostazioni › Aspetto**, e già al primo avvio.
+In **modalità strumento** spariscono mascotte, XP, serie ed effetti, tutte le funzioni restano. Cambi in qualsiasi momento in **Profilo › Aspetto**, e già al primo avvio.

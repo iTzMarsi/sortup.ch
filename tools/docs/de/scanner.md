@@ -13,7 +13,7 @@ moods: wink, happy, thinking, excited, wow, sleepy, thinking, excited
 **Auf einen Blick**
 
 - Handy flach über die Karte, Code ins leuchtende Feld, fertig. Gezählt wird von selbst.
-- Gleiche Karte nochmal: kurz wegnehmen und wieder hinlegen oder aufs Ergebnis tippen.
+- Gleiche Karte nochmal: kurz wegnehmen und wieder hinlegen oder auf **+1** neben dem Ergebnis tippen.
 - Falsch gezählt? **Rückgängig** in der Werkzeugleiste.
 
 ## Der Scanner auf einen Blick
@@ -55,7 +55,7 @@ SortUp liest die **Nummer unten links**, zum Beispiel `SVI EN 081/198`, bei japa
 Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten eine **Auswahl** mit Nummer, Set und Hinweisen wie «Full Art» oder «Reverse». Liest der Scanner die Nummer doch noch, wählt er selbst. Tippst du auf **Später prüfen**, wird die Karte als «prüfen» markiert, mit der günstigsten Möglichkeit als vorläufigem Wert. Leg sie auf [[g]]. Liest der Scanner die Karte danach eindeutig, ersetzt er den Eintrag, bis du die Karte wegnimmst.
 
 :::say info
-**Pokémon in 4K scannen** ist in den Einstellungen eingeschaltet und liest kleine Nummern alter Karten schärfer. Wird das Handy heiss oder ruckelt die Vorschau, schalte es aus.
+**Pokémon in 4K scannen** (Einstellungen › Spiele, Standard: aus) liest kleine Nummern alter Karten schärfer. Es braucht mehr Akku. Wird das Handy heiss oder ruckelt die Vorschau, schalte es wieder aus.
 :::
 
 ## Die Werkzeugleiste
@@ -71,7 +71,9 @@ Passen mehrere Karten und liegen sie in verschiedenen Stapeln, erscheint unten e
 
 ## Dieselbe Karte mehrmals
 
-Liegen mehrere gleiche Karten vor dir, nimm die Karte **kurz weg** und leg die nächste hin. Im Ordner, wo das Bild nie ganz leer wird, zählt dieselbe Karte wieder, sobald sie rund **3 Sekunden** nicht mehr im Bild war. Oder tipp aufs Ergebnis: **Antippen = gleiche Karte nochmal (+1)**. Mengen kannst du auch später in der Sitzung ändern.
+Liegen mehrere gleiche Karten vor dir, nimm die Karte **kurz weg** und leg die nächste hin. Im Ordner, wo das Bild nie ganz leer wird, zählt dieselbe Karte wieder, sobald sie rund **3 Sekunden** nicht mehr im Bild war. Oder tipp auf **+1** neben dem Ergebnis. Mengen kannst du auch später in der Sitzung ändern.
+
+Tippst du auf das **Ergebnis selbst**, öffnen sich die Karteninfos: wie der Preis zustande kommt, andere Raritäten zum Umstellen und **Auf Cardmarket ansehen**. Gezählt wird dabei nichts.
 
 ## Rückmeldung beim Zählen
 

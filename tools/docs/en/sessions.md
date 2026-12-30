@@ -61,7 +61,7 @@ Identical cards share one row, with a quantity (×3).
 - **Long press:** select several cards, then delete them or **move them to another session**.
 - **Swipe left twice:** the first swipe asks, the second deletes. With several identical cards it removes one.
 
-You can sort by **newest**, **most expensive**, **cheapest** or **name**.
+You can sort by **newest**, **most expensive**, **cheapest**, **name** or **rarity**.
 
 :::say tip
 Scanned into the wrong session? Long-press the first card, tap the others, choose **Move to …**.

@@ -21,12 +21,13 @@ SortUp è disponibile gratis per **iPhone** (da iOS 15.5) [sull’App Store](htt
 ## Il primo avvio
 
 1. **Consenso** alle CG e all’informativa sulla privacy. In alto a destra cambi la lingua.
-2. **Apri una busta.** Trascina il dito lungo i dentini in alto, un pezzo alla volta. Ne esco io, Hortli. Se preferisci lavorare senza mascotte, scegli qui la **modalità strumento** (vedi [Hortli e modalità gioco](../game/#modalita-strumento)).
-3. **Il tuo nome**, resta solo sul tuo telefono.
-4. **Il tuo obiettivo**, poi preparo la pagina iniziale.
-5. **Scegli l’obiettivo settimanale.**
-6. **Carica i dati delle carte.**
-7. **Si parte!**
+2. **Statistiche di utilizzo:** consentile con **Va bene** oppure scegli **Disattiva**. Puoi cambiare idea più tardi nelle impostazioni.
+3. **Apri una busta.** Trascina il dito lungo i dentini in alto, un pezzo alla volta. Ne esco io, Hortli. Se preferisci lavorare senza mascotte, scegli qui la **modalità strumento** (vedi [Hortli e modalità gioco](../game/#modalita-strumento)).
+4. **Il tuo nome**, resta solo sul tuo telefono.
+5. **Il tuo obiettivo**, poi preparo la pagina iniziale.
+6. **Scegli l’obiettivo settimanale.**
+7. **Carica i dati delle carte.**
+8. **Si parte!** **Avvia la scansione** apre subito lo scanner.
 
 :::screen onboarding "Onboarding: a cosa ti serve l’app?"
 - .onb-h | Ti chiedo il tuo obiettivo e ti chiamo per nome.

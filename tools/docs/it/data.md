@@ -47,8 +47,9 @@ Nomi delle carte, codici del set e rarità non vengono mai tradotti.
 | Area | Impostazione | Predefinito |
 |---|---|---|
 | Profilo | Nome, obiettivo settimanale | – / {{goal_default}} carte |
-| Aspetto | Modalità gioco o modalità strumento | Modalità gioco |
-| Giochi | Yu-Gi-Oh!, Pokémon incl. JP, scansiona Pokémon in 4K | tutto attivo |
+| Profilo › Aspetto | Modalità gioco o modalità strumento | Modalità gioco |
+| Giochi | Yu-Gi-Oh!, Pokémon | attivo |
+| Giochi | Carte giapponesi (sperimentale), scansiona Pokémon in 4K | disattivato |
 | Valuta | CHF, EUR, USD | CHF |
 | Soglie delle pile | Bulk sotto, Singola da | CHF {{red_below}} / {{green_from}} |
 | Soglie delle pile | Chiedi la rarità da una differenza di | attivo, CHF {{rarity_diff}} |
@@ -62,7 +63,7 @@ Nomi delle carte, codici del set e rarità non vengono mai tradotti.
 | Modalità acquisto | Singola %, Lotto %, bulk per carta | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Dati delle carte | Aggiorna automaticamente | a ogni avvio |
 | Backup | Crea, ripristina | – |
-| Privacy | Statistiche di utilizzo | attivo |
+| Privacy | Statistiche di utilizzo | la tua scelta al primo avvio |
 
 ## Aiuto e feedback
 

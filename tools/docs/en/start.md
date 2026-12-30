@@ -21,12 +21,13 @@ SortUp is free for **iPhone** (iOS 15.5 or later) [in the App Store](https://app
 ## The first start
 
 1. **Consent** to the terms and the privacy policy. You can switch the language at the top right.
-2. **Tear open a pack.** Drag your finger along the zigzag at the top, bit by bit. Out I come, Hortli. If you’d rather work without a mascot, pick **tool mode** here (see [Hortli & game mode](../game/#tool-mode)).
-3. **Your name**, it stays on your phone only.
-4. **Your goal**, then I set up the home screen.
-5. **Choose a weekly goal.**
-6. **Load the card data.**
-7. **Let’s go!**
+2. **Usage statistics:** allow them with **Got it** or choose **Turn off**. You can change this later in the settings.
+3. **Tear open a pack.** Drag your finger along the zigzag at the top, bit by bit. Out I come, Hortli. If you’d rather work without a mascot, pick **tool mode** here (see [Hortli & game mode](../game/#tool-mode)).
+4. **Your name**, it stays on your phone only.
+5. **Your goal**, then I set up the home screen.
+6. **Choose a weekly goal.**
+7. **Load the card data.**
+8. **Let’s go!** **Start scanning** opens the scanner right away.
 
 :::screen onboarding "Onboarding: what do you use the app for?"
 - .onb-h | I ask about your goal and call you by your name.

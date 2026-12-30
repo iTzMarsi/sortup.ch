@@ -12,7 +12,7 @@ lead: Tieni il telefono sopra la carta, io leggo il codice e ti mostro la pila. 
 **In breve**
 
 - Telefono piatto sopra la carta, codice nel campo luminoso, fatto. Il conteggio avviene da solo.
-- Stessa carta di nuovo: toglila un attimo e rimettila, oppure tocca il risultato.
+- Stessa carta di nuovo: toglila un attimo e rimettila, oppure tocca **+1** accanto al risultato.
 - Contato male? **Annulla** nella barra degli strumenti.
 
 ## Lo scanner in breve
@@ -54,7 +54,7 @@ SortUp legge il **numero in basso a sinistra**, per esempio `SVI IT 081/198`, o 
 Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelta** con numero, set e indicazioni come «Full Art» o «Reverse». Se lo scanner legge comunque il numero, sceglie da solo. Con **Verifica dopo** la carta viene segnata «da verificare», con l’opzione più economica come valore provvisorio. Mettila su [[g]]. Se poi lo scanner legge la carta chiaramente, sostituisce la voce finché non togli la carta.
 
 :::say info
-**Scansiona Pokémon in 4K** è attivo nelle impostazioni e legge in modo più nitido i numeri piccoli delle carte vecchie. Se il telefono si scalda o l’anteprima scatta, disattivalo.
+**Scansiona Pokémon in 4K** (Impostazioni › Giochi, predefinito: disattivato) legge in modo più nitido i numeri piccoli delle carte vecchie. Consuma più batteria. Se il telefono si scalda o l’anteprima scatta, disattivalo di nuovo.
 :::
 
 ## La barra degli strumenti
@@ -70,7 +70,9 @@ Se corrispondono più carte e vanno in pile diverse, in basso appare una **scelt
 
 ## La stessa carta più volte
 
-Con più carte uguali davanti, togli la carta **un attimo** e metti la successiva. In un raccoglitore, dove l’immagine non è mai del tutto vuota, la stessa carta conta di nuovo appena è rimasta fuori dall’immagine per circa **3 secondi**. Oppure tocca il risultato: **tocco = stessa carta di nuovo (+1)**. Le quantità si possono cambiare anche dopo nella sessione.
+Con più carte uguali davanti, togli la carta **un attimo** e metti la successiva. In un raccoglitore, dove l’immagine non è mai del tutto vuota, la stessa carta conta di nuovo appena è rimasta fuori dall’immagine per circa **3 secondi**. Oppure tocca **+1** accanto al risultato. Le quantità si possono cambiare anche dopo nella sessione.
+
+Se tocchi il **risultato stesso**, si aprono le informazioni sulla carta: come nasce il prezzo, altre rarità tra cui scegliere e **Vedi su Cardmarket**. In quel momento non viene contato nulla.
 
 ## Riscontro quando una carta viene contata
 

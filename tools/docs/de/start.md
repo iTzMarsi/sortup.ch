@@ -22,12 +22,13 @@ SortUp gibt es gratis für **iPhone** (ab iOS 15.5) [im App Store](https://apps.
 ## Der erste Start
 
 1. **Zustimmung** zu AGB und Datenschutzerklärung. Oben rechts wechselst du die Sprache.
-2. **Ein Pack aufreissen.** Zieh den Finger über die Zacken oben, Stück für Stück. Raus komme ich, Hortli. Wer lieber ohne Maskottchen arbeitet, wählt hier den **Tool-Modus** (siehe [Hortli & Spielmodus](../game/#tool-modus)).
-3. **Dein Name**, er bleibt nur auf deinem Handy.
-4. **Dein Ziel**, danach richte ich die Startseite ein.
-5. **Wochenziel** wählen.
-6. **Kartendaten laden.**
-7. **Los geht's!**
+2. **Nutzungsstatistik:** mit **Alles klar** erlauben oder **Ausschalten**. Ändern kannst du das später in den Einstellungen.
+3. **Ein Pack aufreissen.** Zieh den Finger über die Zacken oben, Stück für Stück. Raus komme ich, Hortli. Wer lieber ohne Maskottchen arbeitet, wählt hier den **Tool-Modus** (siehe [Hortli & Spielmodus](../game/#tool-modus)).
+4. **Dein Name**, er bleibt nur auf deinem Handy.
+5. **Dein Ziel**, danach richte ich die Startseite ein.
+6. **Wochenziel** wählen.
+7. **Kartendaten laden.**
+8. **Los geht's!** **Scan starten** öffnet direkt den Scanner.
 
 :::screen onboarding "Onboarding: Wofür nutzt du die App?"
 - .onb-h | Ich frage dich nach deinem Ziel und spreche dich mit deinem Namen an.

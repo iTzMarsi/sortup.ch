@@ -61,7 +61,7 @@ Le carte uguali stanno in una riga, con la quantità (×3).
 - **Pressione lunga:** selezionare più carte, poi cancellarle o **spostarle in un’altra sessione**.
 - **Scorrere due volte verso sinistra:** il primo scorrimento chiede, il secondo cancella. Con più carte uguali ne toglie una.
 
-Puoi ordinare per **più recenti**, **più care**, **più economiche** o **nome**.
+Puoi ordinare per **più recenti**, **più care**, **più economiche**, **nome** o **rarità**.
 
 :::say tip
 Scansionato nella sessione sbagliata? Pressione lunga sulla prima carta, tocca le altre, scegli **Sposta in …**.

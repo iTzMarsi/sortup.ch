@@ -100,4 +100,4 @@ Unter **Einstellungen › Kartendaten › Automatisch aktualisieren** wählst du
 
 ## Neu bewerten
 
-Gespeichert wird der Preis **vom Zeitpunkt des Scans**. Mit **Neu bewerten (heutige Preise)** in der Sitzung siehst du eine ältere Sitzung zu heutigen Preisen. Karten, die heute in einen anderen Stapel gehören, bleiben liegen und werden markiert. So sortierst du gezielt um.
+Gespeichert wird der Preis **vom Zeitpunkt des Scans**. Mit **Neu bewerten** beim Marktwert der Sitzung siehst du eine ältere Sitzung zu heutigen Preisen. Karten, die heute in einen anderen Stapel gehören, bleiben liegen und werden markiert. So sortierst du gezielt um.

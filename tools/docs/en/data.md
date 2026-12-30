@@ -47,8 +47,9 @@ Card names, set codes and rarities are never translated.
 | Area | Setting | Default |
 |---|---|---|
 | Profile | Name, weekly goal | – / {{goal_default}} cards |
-| Appearance | Game mode or tool mode | Game mode |
-| Games | Yu-Gi-Oh!, Pokémon incl. JP, scan Pokémon in 4K | all on |
+| Profile › Appearance | Game mode or tool mode | Game mode |
+| Games | Yu-Gi-Oh!, Pokémon | on |
+| Games | Japanese cards (experimental), scan Pokémon in 4K | off |
 | Currency | CHF, EUR, USD | CHF |
 | Pile thresholds | Bulk below, Single from | CHF {{red_below}} / {{green_from}} |
 | Pile thresholds | Ask for rarity from a price spread of | on, CHF {{rarity_diff}} |
@@ -62,7 +63,7 @@ Card names, set codes and rarities are never translated.
 | Buy mode | Single %, Lot %, bulk per card | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Card data | Update automatically | on every start |
 | Backup | Create backup, restore | – |
-| Privacy | Usage statistics | on |
+| Privacy | Usage statistics | your choice at the first start |
 
 ## Help and feedback
 

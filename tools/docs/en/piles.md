@@ -99,4 +99,4 @@ Under **Settings › Card data › Update automatically** you choose when SortUp
 
 ## Revalue
 
-The price **from the time of the scan** is stored. With **Revalue (today’s prices)** in the session you see an older session at today’s prices. Cards that belong in another pile today stay where they are and get marked. That way you re-sort on purpose.
+The price **from the time of the scan** is stored. With **Revalue** next to the session’s market value you see an older session at today’s prices. Cards that belong in another pile today stay where they are and get marked. That way you re-sort on purpose.

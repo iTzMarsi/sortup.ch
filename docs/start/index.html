@@ -38,7 +38,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/Nunito-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Los geht's","item":"https://sortup.ch/docs/start/"}]},{"@type":"TechArticle","headline":"Los geht's","description":"SortUp einrichten: Zustimmung, Hortli-Intro, Name, Ziel, Wochenziel, Spiele wählen und die Kartendaten einmal laden. In zwei Minuten startklar.","inLanguage":"de-CH","url":"https://sortup.ch/docs/start/","dateModified":"2026-12-29","image":"https://sortup.ch/og-image.jpg?v=2","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sortup.ch/#org","name":"SortUp","url":"https://sortup.ch/","logo":{"@type":"ImageObject","url":"https://sortup.ch/icon-512.png","width":512,"height":512},"email":"support@sortup.ch","areaServed":"CH"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SortUp","item":"https://sortup.ch/"},{"@type":"ListItem","position":2,"name":"Anleitung","item":"https://sortup.ch/docs/"},{"@type":"ListItem","position":3,"name":"Los geht's","item":"https://sortup.ch/docs/start/"}]},{"@type":"TechArticle","headline":"Los geht's","description":"SortUp einrichten: Zustimmung, Hortli-Intro, Name, Ziel, Wochenziel, Spiele wählen und die Kartendaten einmal laden. In zwei Minuten startklar.","inLanguage":"de-CH","url":"https://sortup.ch/docs/start/","dateModified":"2026-12-30","image":"https://sortup.ch/og-image.jpg?v=2","publisher":{"@id":"https://sortup.ch/#org"},"about":{"@type":"MobileApplication","@id":"https://sortup.ch/#app","name":"SortUp"},"isPartOf":{"@type":"WebSite","@id":"https://sortup.ch/#site","name":"SortUp","url":"https://sortup.ch/"}}]}</script>
 <link rel="stylesheet" href="/assets/kit.css">
 <link rel="stylesheet" href="/assets/docs.css">
 <script src="/lang-switch.js" defer></script>
@@ -73,12 +73,13 @@
 <h2 id="der-erste-start"><a class="anc" href="#der-erste-start" aria-hidden="true">#</a>Der erste Start</h2>
 <ol>
 <li><strong>Zustimmung</strong> zu AGB und Datenschutzerklärung. Oben rechts wechselst du die Sprache.</li>
+<li><strong>Nutzungsstatistik:</strong> mit <strong>Alles klar</strong> erlauben oder <strong>Ausschalten</strong>. Ändern kannst du das später in den <a class="xref" href="/docs/data/#alle-einstellungen-im-ueberblick">Einstellungen</a>.</li>
 <li><strong>Ein Pack aufreissen.</strong> Zieh den Finger über die Zacken oben, Stück für Stück. Raus komme ich, Hortli. Wer lieber ohne Maskottchen arbeitet, wählt hier den <strong><a class="xref" href="/docs/game/#tool-modus">Tool-Modus</a></strong> (siehe <a href="../game/#tool-modus">Hortli &amp; Spielmodus</a>).</li>
 <li><strong>Dein Name</strong>, er bleibt nur auf deinem Handy.</li>
 <li><strong>Dein Ziel</strong>, danach richte ich die Startseite ein.</li>
 <li><strong>Wochenziel</strong> wählen.</li>
 <li><strong>Kartendaten laden.</strong></li>
-<li><strong>Los geht's!</strong></li>
+<li><strong>Los geht's!</strong> <strong>Scan starten</strong> öffnet direkt den <a class="xref" href="/docs/scanner/">Scanner</a>.</li>
 </ol>
 <figure class="shot"><div class="stage"><div class="pointer"><span data-hortli="excited" data-point data-nocard></span></div><div class="phone" role="img" aria-label="Mockup der App-Ansicht"><div class="island"></div><div class="screen" data-screen="onboarding"></div></div></div><ol class="legend"><li data-target=".onb-h" data-at="r"><span>Ich frage dich nach deinem Ziel und spreche dich mit deinem Namen an.</span></li><li data-target=".pers.on" data-at="r"><span><strong>Sammlung aufräumen</strong> passt für die meisten. Neue Sitzungen starten dann als «Sortieren».</span></li><li data-target=".pers:nth-of-type(4)" data-at="l"><span><strong>Ankauf</strong> und <strong>Packs öffnen</strong> legen neue Sitzungen gleich als Ankauf bzw. Pack-Opening an.</span></li><li data-target=".scanbtn" data-at="r"><span>Weiter. Alles andere bleibt trotzdem verfügbar.</span></li></ol><figcaption>Onboarding: Wofür nutzt du die App?</figcaption></figure>
 <h2 id="dein-ziel-wofuer-nutzt-du-sortup"><a class="anc" href="#dein-ziel-wofuer-nutzt-du-sortup" aria-hidden="true">#</a>Dein Ziel: wofür nutzt du SortUp?</h2>
@@ -140,12 +141,12 @@
 <h2 id="kartendaten-laden"><a class="anc" href="#kartendaten-laden" aria-hidden="true">#</a>Kartendaten laden</h2>
 <p>Damit SortUp offline Preise kennt, lädt die App einmal die Kartendaten mit Preisen und Wechselkursen (etwa <strong>20 MB</strong>, WLAN empfohlen). Danach scannst du ohne Internet, im Keller genauso wie an der Messe. Neue Preise holt die App beim Öffnen selbst, mehr dazu unter <a href="../piles/#kartendaten-und-aktualisierung">Stapel &amp; Preise</a>.</p>
 <h2 id="spiele-waehlen"><a class="anc" href="#spiele-waehlen" aria-hidden="true">#</a>Spiele wählen</h2>
-<p>Unter <strong><a class="xref" href="/docs/data/#alle-einstellungen-im-ueberblick">Einstellungen</a> › Spiele</strong> schaltest du die Kartenspiele ein:</p>
+<p>Unter <strong>Einstellungen › Spiele</strong> schaltest du die Kartenspiele ein:</p>
 <ul>
 <li><strong>Yu-Gi-Oh!</strong>: <a class="xref" href="/docs/scanner/#was-sortup-liest">Set-Code</a> wie <code>LOB-DE001</code></li>
 <li><strong>Pokémon</strong>: Nummer unten links wie <code>SVI EN 081/198</code>. Japanische Karten wie <code>SV2a 201/165</code> mit <strong>Japanische Karten (experimentell)</strong>, andere asiatische Sprachen werden nicht unterstützt</li>
 </ul>
-<p>Sind beide aktiv, wechselst du im <a class="xref" href="/docs/scanner/">Scanner</a> mit einem Tipp auf den Spielnamen oben.</p></div><nav class="pager" aria-label="Kapitel blättern"><a href="/docs/"><small>← Zurück</small><b>Übersicht</b></a><a class="next" href="/docs/scanner/"><small>Weiter →</small><b>Scannen</b></a></nav>
+<p>Sind beide aktiv, wechselst du im Scanner mit einem Tipp auf den Spielnamen oben.</p></div><nav class="pager" aria-label="Kapitel blättern"><a href="/docs/"><small>← Zurück</small><b>Übersicht</b></a><a class="next" href="/docs/scanner/"><small>Weiter →</small><b>Scannen</b></a></nav>
 </article></main>
 <aside class="toc" aria-label="Auf dieser Seite"><h6>Auf dieser Seite</h6><ol><li><a href="#sortup-installieren" data-mood="happy">SortUp installieren</a></li><li><a href="#der-erste-start" data-mood="excited">Der erste Start</a></li><li><a href="#dein-ziel-wofuer-nutzt-du-sortup" data-mood="thinking">Dein Ziel: wofür nutzt du SortUp?</a></li><li><a href="#wochenziel-waehlen" data-mood="wow">Wochenziel wählen</a></li><li><a href="#kartendaten-laden" data-mood="sleepy">Kartendaten laden</a></li><li><a href="#spiele-waehlen" data-mood="happy">Spiele wählen</a></li></ol><div class="mini"><span data-hortli="happy" data-nocard class="poke-me"></span></div></aside>
 </div>

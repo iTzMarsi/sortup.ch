@@ -21,12 +21,13 @@ SortUp est disponible gratuitement pour **iPhone** (dès iOS 15.5) [sur l’App 
 ## Le premier lancement
 
 1. **Consentement** aux CG et à la politique de confidentialité. En haut à droite, tu changes la langue.
-2. **Déchire un pack.** Fais glisser ton doigt le long des dents en haut, petit à petit. Et voilà, c’est moi, Hortli. Si tu préfères travailler sans mascotte, choisis ici le **mode outil** (voir [Hortli & mode jeu](../game/#mode-outil)).
-3. **Ton nom**, il reste uniquement sur ton téléphone.
-4. **Ton objectif**, ensuite j’organise la page d’accueil.
-5. **Choisis ton objectif hebdo.**
-6. **Charge les données de cartes.**
-7. **C’est parti !**
+2. **Statistiques d’utilisation :** autorise-les avec **C’est compris** ou choisis **Désactiver**. Tu peux changer cela plus tard dans les réglages.
+3. **Déchire un pack.** Fais glisser ton doigt le long des dents en haut, petit à petit. Et voilà, c’est moi, Hortli. Si tu préfères travailler sans mascotte, choisis ici le **mode outil** (voir [Hortli & mode jeu](../game/#mode-outil)).
+4. **Ton nom**, il reste uniquement sur ton téléphone.
+5. **Ton objectif**, ensuite j’organise la page d’accueil.
+6. **Choisis ton objectif hebdo.**
+7. **Charge les données de cartes.**
+8. **C’est parti !** **Lancer le scan** ouvre directement le scanner.
 
 :::screen onboarding "Onboarding : à quoi te sert l’app ?"
 - .onb-h | Je te demande ton objectif et je t’appelle par ton nom.

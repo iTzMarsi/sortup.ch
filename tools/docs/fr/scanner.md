@@ -12,7 +12,7 @@ lead: Tu tiens ton téléphone au-dessus de la carte, je lis le code et je te mo
 **En un coup d’œil**
 
 - Téléphone à plat au-dessus de la carte, code dans le champ lumineux, c’est tout. Le comptage se fait tout seul.
-- Même carte encore une fois : retire-la un instant et repose-la, ou touche le résultat.
+- Même carte encore une fois : retire-la un instant et repose-la, ou touche **+1** à côté du résultat.
 - Mal compté ? **Annuler** dans la barre d’outils.
 
 ## Le scanner en un coup d’œil
@@ -54,7 +54,7 @@ SortUp lit le **numéro en bas à gauche**, par exemple `SVI FR 081/198`, ou `SV
 Si plusieurs cartes correspondent et qu’elles vont dans des piles différentes, un **choix** apparaît en bas avec numéro, set et indications comme « Full Art » ou « Reverse ». Si le scanner lit quand même le numéro, il choisit tout seul. Avec **Vérifier plus tard**, la carte est marquée « à vérifier », avec l’option la moins chère comme valeur provisoire. Pose-la sur [[g]]. Si le scanner lit ensuite la carte clairement, il remplace l’entrée jusqu’à ce que tu retires la carte.
 
 :::say info
-**Scanner les Pokémon en 4K** est activé dans les réglages et lit plus nettement les petits numéros des vieilles cartes. Si le téléphone chauffe ou si l’aperçu saccade, désactive-le.
+**Scanner les Pokémon en 4K** (Réglages › Jeux, par défaut : désactivé) lit plus nettement les petits numéros des vieilles cartes. Cela consomme plus de batterie. Si le téléphone chauffe ou si l’aperçu saccade, désactive-le à nouveau.
 :::
 
 ## La barre d’outils
@@ -70,7 +70,9 @@ Si plusieurs cartes correspondent et qu’elles vont dans des piles différentes
 
 ## La même carte plusieurs fois
 
-Avec plusieurs cartes identiques devant toi, retire la carte **un instant** et pose la suivante. Dans un classeur, où l’image n’est jamais tout à fait vide, la même carte compte à nouveau dès qu’elle est restée hors de l’image pendant environ **3 secondes**. Ou touche le résultat : **toucher = même carte encore une fois (+1)**. Tu peux aussi changer les quantités plus tard dans la session.
+Avec plusieurs cartes identiques devant toi, retire la carte **un instant** et pose la suivante. Dans un classeur, où l’image n’est jamais tout à fait vide, la même carte compte à nouveau dès qu’elle est restée hors de l’image pendant environ **3 secondes**. Ou touche **+1** à côté du résultat. Tu peux aussi changer les quantités plus tard dans la session.
+
+Si tu touches le **résultat lui-même**, les infos de la carte s’ouvrent : comment le prix est calculé, d’autres raretés à choisir et **Voir sur Cardmarket**. Rien n’est compté à ce moment-là.
 
 ## Retour quand une carte est comptée
 

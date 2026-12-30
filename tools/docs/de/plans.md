@@ -44,11 +44,11 @@ Es gilt der Preis, den dir der Store vor dem Abschluss zeigt.
 
 ## Wie die Gratis-Scans zählen
 
-Du hast **{{free_scans}} Scans pro 7 Tage**, gerechnet ab deinem ersten Scan. Auf der Startseite siehst du, wie viele noch übrig sind und ab wann es neue gibt. Von Hand hinzugefügte Karten zählen nicht als Scan.
+Du hast **{{free_scans}} Scans pro 7 Tage**, gerechnet ab deinem ersten Scan. Auf der Startseite siehst du, wie viele noch übrig sind, im Profil auch, ab wann es neue gibt. Von Hand hinzugefügte Karten zählen nicht als Scan.
 
 ## Abo abschliessen
 
-1. Auf **Upgrade** tippen, auf der Startseite, im Profil oder wenn ein Limit erreicht ist.
+1. Im Profil auf **Upgrade** tippen oder auf **Freischalten**, auf der Startseite oder wenn ein Limit erreicht ist.
 2. Stufe und Laufzeit wählen.
 3. Im Fenster von Apple oder Google bestätigen.
 
@@ -56,7 +56,7 @@ Bezahlt wird über deinen **Apple-Account** bzw. dein **Google-Konto**. Abos ver
 
 ## Aktionscode einlösen
 
-An der Messe oder von uns bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einer Gratis-Woche und läuft danach kostenpflichtig weiter, ausser du kündigst vorher. Die Gratis-Woche kannst du nur einmal nutzen.
+An der Messe oder von uns bekommst du vielleicht einen **Aktionscode**. Damit startet dein Abo mit einer Gratis-Woche und läuft danach kostenpflichtig weiter, ausser du kündigst vorher. Codes gelten nur für **neue Abos**, die Gratis-Woche kannst du also nur einmal nutzen.
 
 Einlösen kannst du ihn unter **Profil › Code einlösen**. Bestätigt wird im Fenster von Apple bzw. Google.
 

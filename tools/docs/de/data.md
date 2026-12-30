@@ -48,8 +48,9 @@ Kartennamen, Set-Codes und Raritäten werden nie übersetzt.
 | Bereich | Einstellung | Standard |
 |---|---|---|
 | Profil | Name, Wochenziel | – / {{goal_default}} Karten |
-| Darstellung | Spielmodus oder Tool-Modus | Spielmodus |
-| Spiele | Yu-Gi-Oh!, Pokémon inkl. JP, Pokémon in 4K scannen | alle an |
+| Profil › Darstellung | Spielmodus oder Tool-Modus | Spielmodus |
+| Spiele | Yu-Gi-Oh!, Pokémon | an |
+| Spiele | Japanische Karten (experimentell), Pokémon in 4K scannen | aus |
 | Währung | CHF, EUR, USD | CHF |
 | Stapel-Grenzen | Bulk unter, Einzeln ab | CHF {{red_below}} / {{green_from}} |
 | Stapel-Grenzen | Rarität abfragen ab Preisspanne | an, CHF {{rarity_diff}} |
@@ -63,7 +64,7 @@ Kartennamen, Set-Codes und Raritäten werden nie übersetzt.
 | Ankaufs-Modus | Einzeln %, Lot %, Bulk pro Karte | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Kartendaten | Automatisch aktualisieren | bei jedem Start |
 | Datensicherung | Sicherung erstellen, wiederherstellen | – |
-| Datenschutz | Nutzungsstatistik | an |
+| Datenschutz | Nutzungsstatistik | deine Wahl beim ersten Start |
 
 ## Hilfe und Feedback
 

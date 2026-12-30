@@ -94,4 +94,4 @@ Die Nachteule ist mein Lieblingsabzeichen. Aber schlaf trotzdem genug, die Karte
 
 ## Tool-Modus
 
-Im **Tool-Modus** fallen Maskottchen, XP, Streaks und Effekte weg, alle Funktionen bleiben. Umschalten kannst du jederzeit unter **Einstellungen › Darstellung**, und schon beim ersten Start.
+Im **Tool-Modus** fallen Maskottchen, XP, Streaks und Effekte weg, alle Funktionen bleiben. Umschalten kannst du jederzeit unter **Profil › Darstellung**, und schon beim ersten Start.

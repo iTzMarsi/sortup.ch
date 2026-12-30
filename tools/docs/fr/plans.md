@@ -43,11 +43,11 @@ Le prix affiché par le store avant la souscription fait foi.
 
 ## Comment comptent les scans gratuits
 
-Tu as **{{free_scans}} scans par 7 jours**, comptés à partir de ton premier scan. La page d’accueil montre combien il en reste et quand les nouveaux arrivent. Les cartes ajoutées à la main ne comptent pas comme scans.
+Tu as **{{free_scans}} scans par 7 jours**, comptés à partir de ton premier scan. La page d’accueil montre combien il en reste, le profil indique aussi quand les nouveaux arrivent. Les cartes ajoutées à la main ne comptent pas comme scans.
 
 ## S’abonner
 
-1. Touche **Passer à Pro**, sur la page d’accueil, dans le profil ou quand une limite est atteinte.
+1. Touche **Passer à Pro** dans le profil, ou **Débloquer** sur la page d’accueil ou quand une limite est atteinte.
 2. Choisis la formule et la durée.
 3. Confirme dans la fenêtre d’Apple ou de Google.
 
@@ -55,7 +55,7 @@ Le paiement passe par ton **compte Apple** ou ton **compte Google**. Les abonnem
 
 ## Utiliser un code promo
 
-Au salon ou de notre part, tu reçois peut-être un **code promo**. Ton abonnement démarre alors avec une semaine gratuite, puis continue en payant, sauf si tu résilies avant. Tu ne peux utiliser la semaine gratuite qu’une seule fois.
+Au salon ou de notre part, tu reçois peut-être un **code promo**. Ton abonnement démarre alors avec une semaine gratuite, puis continue en payant, sauf si tu résilies avant. Les codes ne sont valables que pour les **nouveaux abonnements** : tu ne peux donc utiliser la semaine gratuite qu’une seule fois.
 
 Tu l’utilises sous **Profil › Utiliser un code**. La confirmation se fait dans la fenêtre d’Apple ou de Google.
 
