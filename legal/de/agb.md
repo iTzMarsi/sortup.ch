@@ -1,6 +1,6 @@
 # Nutzungsbedingungen (AGB)
 
-Stand: 26. Dezember 2026.
+Stand: 30. Dezember 2026.
 
 ## 1. Geltungsbereich und Anbieter
 
@@ -24,20 +24,20 @@ Wir räumen dir ein einfaches, nicht übertragbares Recht ein, die App auf deine
 - Karten- oder Preisdaten automatisiert aus der App auszulesen und weiterzuverbreiten;
 - technische Schutz- oder Nutzungsbeschränkungen zu umgehen.
 
-Deine eigenen Exporte und Sicherungsdateien darfst du für deine Zwecke verwenden. Alle Rechte an der App bleiben bei uns.
+Deine eigenen Exporte und Sicherungsdateien darfst du für deine Zwecke verwenden. Die Rechte an der App liegen bei uns oder den jeweiligen Rechteinhabern, zum Beispiel bei Open-Source-Software.
 
 ## 4. Abos und Käufe
 
 - Käufe laufen ausschliesslich über Google Play bzw. den App Store. Es gelten die dort angezeigten Preise in CHF.
 - Pro und Business gibt es als Abo mit wöchentlicher, monatlicher oder jährlicher Laufzeit. Für längere Laufzeiten können Rabatte gelten. Laufzeit, Preis, Zahlungsweise und allfällige Rabatte werden dir vor dem Abschluss im Store angezeigt und gelten wie dort angegeben.
 - Ein Abo verlängert sich automatisch um die gleiche Laufzeit, wenn du es nicht rechtzeitig vor Ablauf kündigst. Du kündigst in den Abo-Einstellungen deines Google- bzw. Apple-Kontos. Die Kündigungsfrist richtet sich nach den Regeln des jeweiligen Stores. Nach einer Kündigung kannst du das Abo bis zum Ende der bereits bezahlten Laufzeit weiter nutzen.
-- Probezeiträume können wir über Aktionscodes anbieten. Ein Abo, das du mit einem solchen Code startest, verlängert sich nach der Gratiszeit kostenpflichtig, wenn du es nicht vorher im Store kündigst. Was nach Ablauf gilt, wird dir beim Einlösen im Store angezeigt. Eine Gratiszeit per Aktionscode kannst du nur einmal nutzen. Aktionscodes können befristet sein, wir können eine Aktion jederzeit beenden, und sie lassen sich nicht gegen Geld eintauschen.
+- Probezeiträume können wir über Aktionscodes anbieten. Ein Abo, das du mit einem solchen Code startest, verlängert sich nach der Gratiszeit kostenpflichtig, wenn du es nicht vorher im Store kündigst. Was nach Ablauf gilt, wird dir beim Einlösen im Store angezeigt. Ein Aktionscode gilt nur, wenn du noch nie ein SortUp-Abo hattest, ausser wir geben bei der Aktion etwas anderes an. Eine Gratiszeit per Aktionscode gibt es nur einmal pro Person. Aktionscodes können befristet sein, wir können eine Aktion jederzeit beenden, und sie lassen sich nicht gegen Geld eintauschen. Eine Gratiszeit, die schon läuft, bleibt bis zu ihrem Ende bestehen.
 - Preisänderungen für laufende Abos erfolgen nach dem Verfahren des jeweiligen Stores. Du wirst vorher informiert.
 - Ein Kauf gilt nur im Store, in dem du ihn getätigt hast. Ein Wechsel zwischen Android und iOS überträgt das Abo nicht. Auf neuen Geräten mit demselben Store-Konto kannst du Käufe wiederherstellen.
 
 ## 5. Rückerstattung
 
-Rückerstattungen laufen über Google bzw. Apple nach deren Richtlinien. Bei Google Play können wir in begründeten Fällen auch selbst eine Rückerstattung auslösen, bei Apple kann das nur Apple. In der Schweiz besteht für Online-Käufe kein gesetzliches Widerrufsrecht. Widerrufs- oder Erstattungsrechte, die dir die Stores einräumen, die anteilige Erstattung nach Ziffer 10 sowie zwingende gesetzliche Ansprüche bleiben vorbehalten.
+Rückerstattungen laufen über Google bzw. Apple nach deren Richtlinien. Bei Google Play können wir in begründeten Fällen auch selbst eine Rückerstattung auslösen, bei Apple kann das nur Apple. In der Schweiz besteht für gewöhnliche Online-Käufe grundsätzlich kein gesetzliches Widerrufsrecht. Widerrufs- oder Erstattungsrechte, die dir die Stores einräumen, die anteilige Erstattung nach Ziffer 10 sowie zwingende gesetzliche Ansprüche bleiben vorbehalten.
 
 ## 6. Alter und Minderjährige
 
@@ -45,7 +45,7 @@ SortUp richtet sich an Personen ab 16 Jahren. Wer noch nicht volljährig ist, da
 
 ## 7. Preisschätzungen ohne Gewähr
 
-Die Preise in SortUp sind automatisch berechnete Schätzungen. Sie sind eher vorsichtig angesetzt und sollen dir helfen, Karten schnell vorzusortieren. Sie sind keine verbindliche Bewertung, kein Angebot zum Kauf oder Verkauf und keine Anlageberatung. Auch das Angebot im Ankaufsmodus (Business) ist nur ein Vorschlag. Welche Preise du mit deinen Kundinnen und Kunden vereinbarst, entscheidest allein du.
+Die Preise in SortUp sind automatisch berechnete Schätzungen. Sie sollen dir helfen, Karten schnell vorzusortieren. Sie sind keine verbindliche Bewertung, kein Angebot zum Kauf oder Verkauf und keine Anlageberatung. Auch das Angebot im Ankaufsmodus (Business) ist nur ein Vorschlag. Welche Preise du mit deinen Kundinnen und Kunden vereinbarst, entscheidest allein du.
 
 **So entsteht die Schätzung**
 
@@ -83,18 +83,18 @@ SortUp ist ein unabhängiges Hilfsmittel für Sammlerinnen, Sammler und Händler
 - **Yu-Gi-Oh!:** SortUp ist nicht mit Konami oder anderen Rechteinhabern von Yu-Gi-Oh! verbunden und wird von ihnen weder unterstützt noch geprüft.
 - **Pokémon:** SortUp ist nicht mit Nintendo, Creatures Inc., GAME FREAK inc. oder The Pokémon Company verbunden und wird von ihnen weder unterstützt noch geprüft.
 - «Yu-Gi-Oh!», «Pokémon», Karten-, Set- und Raritätsbezeichnungen und die zugehörigen Logos sind Marken oder geschützte Bezeichnungen ihrer Inhaber.
-- Wir verwenden diese Bezeichnungen nur, soweit es nötig ist, um Karten zu beschreiben und zu identifizieren. SortUp zeigt keine Kartenbilder oder Logos der Rechteinhaber und verwendet deren Marken nicht im eigenen Namen oder Logo.
+- Wir verwenden diese Bezeichnungen nur, soweit es nötig ist, um Karten zu beschreiben und zu identifizieren. Die App zeigt keine Kartenbilder oder Logos der Rechteinhaber, und wir verwenden deren Marken nicht im eigenen Namen oder Logo.
 - Dasselbe gilt für Cardmarket, TCGplayer, YGOPRODeck und TCGdex: Wir nennen sie als Datenquellen, sind aber nicht mit ihnen verbunden.
 
 Rechteinhaber, die einen Inhalt beanstanden möchten, erreichen uns unter <support@sortup.ch>.
 
 ## 10. Verfügbarkeit und Weiterentwicklung
 
-Wir bemühen uns um einen störungsfreien Betrieb, garantieren aber keine ununterbrochene Verfügbarkeit, insbesondere nicht für Datenquellen und Stores von Dritten. Wir dürfen die App weiterentwickeln und Funktionen ändern, solange die in Ziffer 2 genannten Funktionen deines Abos erhalten bleiben. Stellen wir die App ein, kündigen wir das mindestens 30 Tage im Voraus an und beenden die automatische Verlängerung der Abos. Fällt eine wesentliche Funktion eines bezahlten Abos dauerhaft weg oder stellen wir die App ein, kannst du dein Abo beenden. Für bereits bezahlte, nicht genutzte Zeiträume erstatten wir dir den anteiligen Betrag, über den Store, soweit er das zulässt, sonst auf anderem Weg.
+Wir bemühen uns um einen störungsfreien Betrieb, garantieren aber keine ununterbrochene Verfügbarkeit, insbesondere nicht für Datenquellen und Stores von Dritten. Wir dürfen die App weiterentwickeln und Funktionen ändern, solange die in Ziffer 2 genannten Funktionen deines Abos erhalten bleiben. Stellen wir die App ein, kündigen wir das mindestens 30 Tage im Voraus an und beenden die automatische Verlängerung der Abos. Müssen wir sie früher einstellen, etwa wegen einer Behörde, eines Stores oder eines Rechteinhabers, informieren wir dich so rasch als möglich. Fällt eine wesentliche Funktion eines bezahlten Abos dauerhaft weg oder stellen wir die App ein, kannst du dein Abo beenden. Für bereits bezahlte, nicht genutzte Zeiträume erstatten wir dir den anteiligen Betrag, über den Store, soweit er das zulässt, sonst auf anderem Weg.
 
 ## 11. Deine Verantwortung
 
-Du nutzt die App rechtmässig und auf eigene Verantwortung. Deine Sammlungsdaten werden lokal auf deinem Gerät gespeichert. Je nach Einstellung deines Geräts kommen sie zusätzlich ins Geräte-Backup deines Google- bzw. Apple-Kontos. Dieses Backup bringt deine Daten nicht in jedem Fall zurück, zum Beispiel nicht nach einer Neuinstallation auf dem iPhone (Einzelheiten in der [Datenschutzerklärung](datenschutz.html#backups-und-teilen)). Darauf haben wir keinen Einfluss, und wir garantieren keine Wiederherstellung. Mit Pro kannst du zusätzlich eine Sicherungsdatei erstellen. Wiederherstellen kannst du sie in jeder Version. Ob und wie du diese Möglichkeiten nutzt, liegt bei dir. Gehen Sitzungen oder andere Daten verloren, etwa beim Löschen oder Neuinstallieren der App, beim Zurücksetzen des Geräts oder bei einem Gerätewechsel, haften wir dafür nach Ziffer 12 nicht.
+Du nutzt die App rechtmässig und auf eigene Verantwortung. Deine Sammlungsdaten werden lokal auf deinem Gerät gespeichert. Je nach Einstellung deines Geräts kommen sie zusätzlich ins Geräte-Backup deines Google- bzw. Apple-Kontos. Dieses Backup bringt deine Daten nicht in jedem Fall zurück, zum Beispiel nicht nach einer Neuinstallation auf dem iPhone (Einzelheiten in der [Datenschutzerklärung](datenschutz.html#backups-und-teilen)). Darauf haben wir keinen Einfluss, und wir garantieren keine Wiederherstellung. Mit Pro kannst du zusätzlich eine Sicherungsdatei erstellen. Wiederherstellen kannst du sie in jeder Version. Ob und wie du diese Möglichkeiten nutzt, liegt bei dir. Gehen Sitzungen oder andere Daten verloren, etwa beim Löschen oder Neuinstallieren der App, beim Zurücksetzen des Geräts oder bei einem Gerätewechsel, haften wir dafür bei leichter Fahrlässigkeit nicht (Ziffer 12).
 
 ## 12. Haftung
 
@@ -128,7 +128,7 @@ Wie wir mit Personendaten umgehen, steht in der Datenschutzerklärung auf [sortu
 
 ## 15. Änderungen dieser Bedingungen
 
-Wir können diese Bedingungen aus sachlichen Gründen ändern, etwa bei neuen Funktionen oder geändertem Recht. Wesentliche Änderungen zeigen wir dir in der App an. Die App kannst du danach erst weiter nutzen, wenn du der neuen Fassung zugestimmt hast. Für ein laufendes Abo gilt die neue Fassung ab der nächsten Verlängerung. Bist du nicht einverstanden, kannst du das Abo vorher kündigen und bis zum Ende der bezahlten Laufzeit zu den bisherigen Bedingungen nutzen.
+Wir können diese Bedingungen aus sachlichen Gründen ändern, etwa bei neuen Funktionen oder geändertem Recht. Wesentliche Änderungen zeigen wir dir in der App an. Hast du kein laufendes Abo, kannst du die App danach erst weiter nutzen, wenn du der neuen Fassung zugestimmt hast. Für ein laufendes Abo gilt die neue Fassung ab der nächsten Verlängerung. Bist du nicht einverstanden, kannst du das Abo vorher kündigen und bis zum Ende der bezahlten Laufzeit zu den bisherigen Bedingungen nutzen.
 
 ## 16. Anwendbares Recht und Gerichtsstand
 
