@@ -1,6 +1,6 @@
 # Condizioni d’uso (CG)
 
-Stato: 26 dicembre 2026.
+Stato: 30 dicembre 2026.
 
 ## 1. Campo d’applicazione e fornitore
 
@@ -24,20 +24,20 @@ Ti concediamo un diritto semplice e non trasferibile di utilizzare l’app sui t
 - estrarre dall’app in modo automatizzato dati delle carte o dei prezzi e diffonderli;
 - aggirare misure tecniche di protezione o limitazioni d’uso.
 
-Puoi usare le tue esportazioni e i tuoi file di backup per i tuoi scopi. Tutti i diritti sull’app restano nostri.
+Puoi usare le tue esportazioni e i tuoi file di backup per i tuoi scopi. I diritti sull’app appartengono a noi o ai rispettivi titolari dei diritti, per esempio nel caso di software open source.
 
 ## 4. Abbonamenti e acquisti
 
 - Gli acquisti avvengono esclusivamente tramite Google Play o l’App Store. Valgono i prezzi in CHF indicati lì.
 - Pro e Business sono disponibili come abbonamento con durata settimanale, mensile o annuale. Per durate più lunghe possono valere degli sconti. Durata, prezzo, modalità di pagamento ed eventuali sconti ti vengono mostrati nello store prima della sottoscrizione e valgono come indicato lì.
 - Un abbonamento si rinnova automaticamente per la stessa durata se non lo disdici in tempo prima della scadenza. Disdici nelle impostazioni degli abbonamenti del tuo account Google o Apple. Il termine di disdetta è disciplinato dalle regole del rispettivo store. Dopo la disdetta puoi continuare a usare l’abbonamento fino alla fine del periodo già pagato.
-- Possiamo offrire periodi di prova tramite codici promozionali. Un abbonamento avviato con un tale codice si rinnova a pagamento dopo il periodo gratuito, se non lo disdici prima nello store. Cosa vale alla loro scadenza ti viene mostrato nello store al momento del riscatto. Puoi usufruire di un periodo gratuito tramite codice promozionale una sola volta. I codici promozionali possono essere limitati nel tempo, possiamo terminare una promozione in qualsiasi momento e non possono essere convertiti in denaro.
+- Possiamo offrire periodi di prova tramite codici promozionali. Un abbonamento avviato con un tale codice si rinnova a pagamento dopo il periodo gratuito, se non lo disdici prima nello store. Cosa vale alla loro scadenza ti viene mostrato nello store al momento del riscatto. Un codice promozionale è valido solo se non hai mai avuto un abbonamento SortUp, salvo diversa indicazione da parte nostra per la promozione. Un periodo gratuito tramite codice promozionale è concesso una sola volta per persona. I codici promozionali possono essere limitati nel tempo, possiamo terminare una promozione in qualsiasi momento e non possono essere convertiti in denaro. Un periodo gratuito già in corso resta valido fino alla sua fine.
 - Le modifiche di prezzo per gli abbonamenti in corso avvengono secondo la procedura del rispettivo store. Ne sarai informato prima.
 - Un acquisto vale solo nello store in cui l’hai effettuato. Passare da Android a iOS o viceversa non trasferisce l’abbonamento. Sui nuovi dispositivi con lo stesso account dello store puoi ripristinare gli acquisti.
 
 ## 5. Rimborso
 
-I rimborsi avvengono tramite Google o Apple secondo le loro direttive. Su Google Play, in casi giustificati, possiamo anche disporre noi stessi un rimborso; con Apple può farlo solo Apple. In Svizzera non esiste un diritto di revoca legale per gli acquisti online. Restano riservati i diritti di revoca o di rimborso che ti concedono gli store, il rimborso proporzionale secondo la cifra 10 nonché le pretese legali imperative.
+I rimborsi avvengono tramite Google o Apple secondo le loro direttive. Su Google Play, in casi giustificati, possiamo anche disporre noi stessi un rimborso; con Apple può farlo solo Apple. In Svizzera in linea di principio non esiste un diritto di revoca legale per i normali acquisti online. Restano riservati i diritti di revoca o di rimborso che ti concedono gli store, il rimborso proporzionale secondo la cifra 10 nonché le pretese legali imperative.
 
 ## 6. Età e minorenni
 
@@ -45,7 +45,7 @@ SortUp si rivolge a persone dai 16 anni in su. Chi non è ancora maggiorenne pu�
 
 ## 7. Stime di prezzo senza garanzia
 
-I prezzi in SortUp sono stime calcolate automaticamente. Sono piuttosto prudenti e servono ad aiutarti a preselezionare rapidamente le carte. Non costituiscono una valutazione vincolante, né un’offerta di acquisto o di vendita, né una consulenza in investimenti. Anche l’offerta nella modalità acquisto (Business) è solo una proposta. Quali prezzi concordi con le tue clienti e i tuoi clienti lo decidi solo tu.
+I prezzi in SortUp sono stime calcolate automaticamente. Servono ad aiutarti a preselezionare rapidamente le carte. Non costituiscono una valutazione vincolante, né un’offerta di acquisto o di vendita, né una consulenza in investimenti. Anche l’offerta nella modalità acquisto (Business) è solo una proposta. Quali prezzi concordi con le tue clienti e i tuoi clienti lo decidi solo tu.
 
 **Come nasce la stima**
 
@@ -83,18 +83,18 @@ SortUp è uno strumento indipendente per collezioniste, collezionisti e commerci
 - **Yu-Gi-Oh!:** SortUp non è affiliato a Konami né ad altri titolari dei diritti di Yu-Gi-Oh! e non è né sostenuto né verificato da essi.
 - **Pokémon:** SortUp non è affiliato a Nintendo, Creatures Inc., GAME FREAK inc. o The Pokémon Company e non è né sostenuto né verificato da essi.
 - «Yu-Gi-Oh!», «Pokémon», i nomi di carte, set e rarità e i relativi loghi sono marchi o denominazioni protette dei rispettivi titolari.
-- Usiamo queste denominazioni solo nella misura necessaria per descrivere e identificare le carte. SortUp non mostra immagini di carte né loghi dei titolari dei diritti e non usa i loro marchi nel proprio nome o logo.
+- Usiamo queste denominazioni solo nella misura necessaria per descrivere e identificare le carte. L’app non mostra immagini di carte né loghi dei titolari dei diritti, e noi non usiamo i loro marchi nel nostro nome o logo.
 - Lo stesso vale per Cardmarket, TCGplayer, YGOPRODeck e TCGdex: li citiamo come fonti di dati, ma non siamo affiliati a essi.
 
 I titolari dei diritti che desiderano contestare un contenuto possono contattarci all’indirizzo <support@sortup.ch>.
 
 ## 10. Disponibilità e sviluppo
 
-Ci impegniamo per un funzionamento senza interruzioni, ma non garantiamo una disponibilità continua, in particolare non per le fonti di dati e gli store di terzi. Possiamo sviluppare l’app e modificare funzioni, purché le funzioni del tuo abbonamento indicate alla cifra 2 restino garantite. Se cessiamo l’app, lo annunciamo con almeno 30 giorni di anticipo e terminiamo il rinnovo automatico degli abbonamenti. Se una funzione essenziale di un abbonamento a pagamento viene meno in modo permanente o se cessiamo l’app, puoi terminare il tuo abbonamento. Per i periodi già pagati e non utilizzati ti rimborsiamo l’importo pro rata, tramite lo store se lo consente, altrimenti in altro modo.
+Ci impegniamo per un funzionamento senza interruzioni, ma non garantiamo una disponibilità continua, in particolare non per le fonti di dati e gli store di terzi. Possiamo sviluppare l’app e modificare funzioni, purché le funzioni del tuo abbonamento indicate alla cifra 2 restino garantite. Se cessiamo l’app, lo annunciamo con almeno 30 giorni di anticipo e terminiamo il rinnovo automatico degli abbonamenti. Se dobbiamo cessarla prima, per esempio a causa di un’autorità, di uno store o di un titolare dei diritti, ti informiamo il più rapidamente possibile. Se una funzione essenziale di un abbonamento a pagamento viene meno in modo permanente o se cessiamo l’app, puoi terminare il tuo abbonamento. Per i periodi già pagati e non utilizzati ti rimborsiamo l’importo pro rata, tramite lo store se lo consente, altrimenti in altro modo.
 
 ## 11. La tua responsabilità
 
-Usi l’app in modo lecito e sotto la tua responsabilità. I dati della tua collezione sono salvati localmente sul tuo dispositivo. A seconda delle impostazioni del dispositivo, finiscono inoltre nel backup del dispositivo del tuo account Google o Apple. Questo backup non sempre ripristina i tuoi dati, ad esempio non dopo una reinstallazione su iPhone (dettagli nell’[informativa sulla privacy](datenschutz.html#backups-und-teilen)). Non abbiamo alcuna influenza su questo e non garantiamo alcun ripristino. Con Pro puoi inoltre creare un file di backup. Puoi ripristinarlo in ogni versione. Se e come usi queste possibilità dipende da te. Se le sessioni o altri dati vanno persi, ad esempio quando elimini o reinstalli l’app, ripristini il dispositivo o cambi dispositivo, non ne rispondiamo secondo la cifra 12.
+Usi l’app in modo lecito e sotto la tua responsabilità. I dati della tua collezione sono salvati localmente sul tuo dispositivo. A seconda delle impostazioni del dispositivo, finiscono inoltre nel backup del dispositivo del tuo account Google o Apple. Questo backup non sempre ripristina i tuoi dati, ad esempio non dopo una reinstallazione su iPhone (dettagli nell’[informativa sulla privacy](datenschutz.html#backups-und-teilen)). Non abbiamo alcuna influenza su questo e non garantiamo alcun ripristino. Con Pro puoi inoltre creare un file di backup. Puoi ripristinarlo in ogni versione. Se e come usi queste possibilità dipende da te. Se le sessioni o altri dati vanno persi, ad esempio quando elimini o reinstalli l’app, ripristini il dispositivo o cambi dispositivo, in caso di negligenza lieve non ne rispondiamo (cifra 12).
 
 ## 12. Responsabilità
 
@@ -128,7 +128,7 @@ Come trattiamo i dati personali è descritto nell’informativa sulla privacy su
 
 ## 15. Modifiche delle presenti condizioni
 
-Possiamo modificare queste condizioni per motivi oggettivi, ad esempio in caso di nuove funzioni o di modifiche del diritto. Ti mostriamo le modifiche sostanziali nell’app. In seguito puoi continuare a usare l’app solo dopo aver accettato la nuova versione. Per un abbonamento in corso la nuova versione vale dal rinnovo successivo. Se non sei d’accordo, puoi disdire l’abbonamento prima e usarlo alle condizioni precedenti fino alla fine del periodo pagato.
+Possiamo modificare queste condizioni per motivi oggettivi, ad esempio in caso di nuove funzioni o di modifiche del diritto. Ti mostriamo le modifiche sostanziali nell’app. Se non hai un abbonamento in corso, in seguito puoi continuare a usare l’app solo dopo aver accettato la nuova versione. Per un abbonamento in corso la nuova versione vale dal rinnovo successivo. Se non sei d’accordo, puoi disdire l’abbonamento prima e usarlo alle condizioni precedenti fino alla fine del periodo pagato.
 
 ## 16. Diritto applicabile e foro competente
 

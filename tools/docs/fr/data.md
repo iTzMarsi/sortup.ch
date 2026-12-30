@@ -6,12 +6,12 @@ mood: idle
 mood2: happy
 card: Ce qui reste sur ton téléphone, sauvegarde, changement de téléphone, langue et tous les réglages.
 desc: Confidentialité et réglages dans SortUp : pas de compte, caméra uniquement sur l’appareil, sauvegarde du téléphone et sauvegarde en fichier pour changer de téléphone, langue et tous les réglages en un coup d’œil.
-lead: Un dragon ne lâche pas son trésor. Tes données non plus. Ici, tu vois ce que SortUp enregistre, comment sauvegarder tes sessions et tout ce que tu peux régler.
+lead: Un dragon ne lâche pas son trésor. Ta collection reste chez toi. Ici, tu vois ce que SortUp enregistre, comment sauvegarder tes sessions et tout ce que tu peux régler.
 ---
 
 **En un coup d’œil**
 
-- Pas de compte, pas de pistage. Ta collection reste sur ton téléphone.
+- Pas de connexion. Ta collection reste sur ton téléphone.
 - Pour tout le monde, les sessions font partie de la sauvegarde normale du téléphone. La sauvegarde en fichier est incluse dès [[pro]].
 - Restaurer fonctionne pour tout le monde, aussi en gratuit.
 
@@ -19,8 +19,9 @@ lead: Un dragon ne lâche pas son trésor. Tes données non plus. Ici, tu vois c
 
 - **Pas de compte.** Sessions, progression et réglages sont uniquement sur ton appareil.
 - **La caméra reste sur l’appareil.** La reconnaissance de texte fonctionne hors ligne. Aucune image n’est enregistrée ni envoyée.
-- **Depuis internet**, SortUp charge seulement les données de cartes, les prix et les taux de change. Rien sur toi ou ta collection n’est envoyé.
-- **Le feedback** ne nous parvient que si tu touches toi-même « Envoyer » : ton message avec la version de l’app, le système et la formule, sans nom, compte ni identifiant d’appareil.
+- **Depuis internet**, SortUp charge seulement les données de cartes, les prix et les taux de change. Ta collection n’est pas envoyée.
+- **Le feedback** ne nous parvient que si tu touches toi-même « Envoyer » : seulement tes étoiles et ton texte, sans nom, compte ni identifiant d’appareil.
+- **Statistiques d’utilisation :** nous voyons quelles fonctions sont utilisées et où l’app plante, mais jamais tes cartes, tes images ou leurs valeurs. Tu peux les désactiver dans les réglages.
 
 Tous les détails se trouvent dans la [politique de confidentialité](/fr/datenschutz.html).
 
@@ -61,6 +62,7 @@ Les noms de cartes, codes de set et raretés ne sont jamais traduits.
 | Mode rachat | Unité %, Lot %, bulk par carte | {{buy_single_pct}} % / {{buy_lot_pct}} % / CHF {{buy_bulk_chf}} |
 | Données de cartes | Mettre à jour automatiquement | à chaque démarrage |
 | Sauvegarde | Créer, restaurer | – |
+| Confidentialité | Statistiques d’utilisation | activé |
 
 ## Aide et feedback
 

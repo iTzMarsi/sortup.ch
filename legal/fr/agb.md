@@ -1,6 +1,6 @@
 # Conditions d’utilisation (CG)
 
-État : 26 décembre 2026.
+État : 30 décembre 2026.
 
 ## 1. Champ d’application et fournisseur
 
@@ -24,20 +24,20 @@ Nous t’accordons un droit simple et non transférable d’utiliser l’app sur
 - d’extraire de l’app des données de cartes ou de prix de manière automatisée et de les diffuser ;
 - de contourner des mesures techniques de protection ou des restrictions d’utilisation.
 
-Tu peux utiliser tes propres exports et fichiers de sauvegarde pour tes besoins. Tous les droits sur l’app nous restent acquis.
+Tu peux utiliser tes propres exports et fichiers de sauvegarde pour tes besoins. Les droits sur l’app nous appartiennent ou appartiennent aux ayants droit respectifs, par exemple pour les logiciels open source.
 
 ## 4. Abonnements et achats
 
 - Les achats se font exclusivement via Google Play ou l’App Store. Les prix en CHF qui y sont affichés s’appliquent.
 - Pro et Business sont proposés sous forme d’abonnement d’une durée hebdomadaire, mensuelle ou annuelle. Des rabais peuvent s’appliquer aux durées plus longues. La durée, le prix, le mode de paiement et les éventuels rabais te sont indiqués dans le store avant la souscription et s’appliquent tels qu’indiqués.
 - Un abonnement se renouvelle automatiquement pour la même durée si tu ne le résilies pas à temps avant son échéance. Tu le résilies dans les réglages d’abonnement de ton compte Google ou Apple. Le délai de résiliation est régi par les règles du store concerné. Après une résiliation, tu peux continuer à utiliser l’abonnement jusqu’à la fin de la période déjà payée.
-- Nous pouvons proposer des périodes d’essai via des codes promotionnels. Un abonnement que tu démarres avec un tel code se renouvelle à titre payant après la période gratuite si tu ne le résilies pas avant dans le store. Ce qui s’applique à leur échéance t’est indiqué dans le store lors de l’utilisation du code. Tu ne peux bénéficier qu’une seule fois d’une période gratuite via un code promotionnel. Les codes promotionnels peuvent être limités dans le temps, nous pouvons mettre fin à une action à tout moment et ils ne peuvent pas être échangés contre de l’argent.
+- Nous pouvons proposer des périodes d’essai via des codes promotionnels. Un abonnement que tu démarres avec un tel code se renouvelle à titre payant après la période gratuite si tu ne le résilies pas avant dans le store. Ce qui s’applique à leur échéance t’est indiqué dans le store lors de l’utilisation du code. Un code promotionnel n’est valable que si tu n’as encore jamais eu d’abonnement SortUp, sauf indication contraire de notre part lors de l’action. Une période gratuite via un code promotionnel n’est accordée qu’une seule fois par personne. Les codes promotionnels peuvent être limités dans le temps, nous pouvons mettre fin à une action à tout moment et ils ne peuvent pas être échangés contre de l’argent. Une période gratuite déjà en cours est maintenue jusqu’à sa fin.
 - Les modifications de prix des abonnements en cours suivent la procédure du store concerné. Tu en es informé·e au préalable.
 - Un achat n’est valable que dans le store où tu l’as effectué. Passer d’Android à iOS ou inversement ne transfère pas l’abonnement. Sur de nouveaux appareils avec le même compte store, tu peux restaurer tes achats.
 
 ## 5. Remboursement
 
-Les remboursements passent par Google ou Apple selon leurs directives. Sur Google Play, nous pouvons aussi déclencher nous-mêmes un remboursement dans les cas justifiés ; chez Apple, seul Apple peut le faire. En Suisse, il n’existe pas de droit légal de révocation pour les achats en ligne. Les droits de révocation ou de remboursement que t’accordent les stores, le remboursement au prorata selon le chiffre 10 ainsi que les prétentions légales impératives demeurent réservés.
+Les remboursements passent par Google ou Apple selon leurs directives. Sur Google Play, nous pouvons aussi déclencher nous-mêmes un remboursement dans les cas justifiés ; chez Apple, seul Apple peut le faire. En Suisse, il n’existe en principe pas de droit légal de révocation pour les achats en ligne ordinaires. Les droits de révocation ou de remboursement que t’accordent les stores, le remboursement au prorata selon le chiffre 10 ainsi que les prétentions légales impératives demeurent réservés.
 
 ## 6. Âge et mineurs
 
@@ -45,7 +45,7 @@ SortUp s’adresse aux personnes de 16 ans et plus. Les personnes qui ne sont pa
 
 ## 7. Estimations de prix sans garantie
 
-Les prix dans SortUp sont des estimations calculées automatiquement. Ils sont plutôt prudents et doivent t’aider à présélectionner rapidement des cartes. Ils ne constituent ni une évaluation contraignante, ni une offre d’achat ou de vente, ni un conseil en placement. L’offre du mode rachat (Business) n’est elle aussi qu’une proposition. Toi seul·e décides des prix que tu conviens avec tes clientes et clients.
+Les prix dans SortUp sont des estimations calculées automatiquement. Elles doivent t’aider à présélectionner rapidement des cartes. Elles ne constituent ni une évaluation contraignante, ni une offre d’achat ou de vente, ni un conseil en placement. L’offre du mode rachat (Business) n’est elle aussi qu’une proposition. Toi seul·e décides des prix que tu conviens avec tes clientes et clients.
 
 **Comment l’estimation est calculée**
 
@@ -83,18 +83,18 @@ SortUp est un outil indépendant pour les collectionneuses, les collectionneurs 
 - **Yu-Gi-Oh! :** SortUp n’est pas lié à Konami ni à d’autres ayants droit de Yu-Gi-Oh! et n’est ni soutenu ni vérifié par eux.
 - **Pokémon :** SortUp n’est pas lié à Nintendo, Creatures Inc., GAME FREAK inc. ou The Pokémon Company et n’est ni soutenu ni vérifié par eux.
 - « Yu-Gi-Oh! », « Pokémon », les noms de cartes, de sets et de raretés ainsi que les logos correspondants sont des marques ou des désignations protégées de leurs titulaires.
-- Nous n’utilisons ces désignations que dans la mesure nécessaire pour décrire et identifier des cartes. SortUp n’affiche aucune image de carte ni aucun logo des ayants droit et n’utilise pas leurs marques dans son propre nom ou logo.
+- Nous n’utilisons ces désignations que dans la mesure nécessaire pour décrire et identifier des cartes. L’app n’affiche aucune image de carte ni aucun logo des ayants droit, et nous n’utilisons pas leurs marques dans notre propre nom ou logo.
 - Il en va de même pour Cardmarket, TCGplayer, YGOPRODeck et TCGdex : nous les citons comme sources de données, mais n’avons aucun lien avec eux.
 
 Les ayants droit qui souhaitent contester un contenu peuvent nous joindre à <support@sortup.ch>.
 
 ## 10. Disponibilité et évolution
 
-Nous nous efforçons d’assurer un fonctionnement sans perturbation, mais ne garantissons pas une disponibilité ininterrompue, en particulier pas pour les sources de données et les stores de tiers. Nous pouvons faire évoluer l’app et modifier des fonctions tant que les fonctions de ton abonnement mentionnées au chiffre 2 sont maintenues. Si nous cessons d’exploiter l’app, nous l’annonçons au moins 30 jours à l’avance et mettons fin au renouvellement automatique des abonnements. Si une fonction essentielle d’un abonnement payant disparaît durablement ou si nous cessons d’exploiter l’app, tu peux mettre fin à ton abonnement. Pour les périodes déjà payées mais non utilisées, nous te remboursons le montant au prorata, via le store dans la mesure où il le permet, sinon par un autre moyen.
+Nous nous efforçons d’assurer un fonctionnement sans perturbation, mais ne garantissons pas une disponibilité ininterrompue, en particulier pas pour les sources de données et les stores de tiers. Nous pouvons faire évoluer l’app et modifier des fonctions tant que les fonctions de ton abonnement mentionnées au chiffre 2 sont maintenues. Si nous cessons d’exploiter l’app, nous l’annonçons au moins 30 jours à l’avance et mettons fin au renouvellement automatique des abonnements. Si nous devons cesser plus tôt, par exemple à cause d’une autorité, d’un store ou d’un ayant droit, nous t’en informons le plus rapidement possible. Si une fonction essentielle d’un abonnement payant disparaît durablement ou si nous cessons d’exploiter l’app, tu peux mettre fin à ton abonnement. Pour les périodes déjà payées mais non utilisées, nous te remboursons le montant au prorata, via le store dans la mesure où il le permet, sinon par un autre moyen.
 
 ## 11. Ta responsabilité
 
-Tu utilises l’app de manière licite et sous ta propre responsabilité. Tes données de collection sont enregistrées localement sur ton appareil. Selon les réglages de ton appareil, elles sont en outre intégrées à la sauvegarde de l’appareil de ton compte Google ou Apple. Cette sauvegarde ne permet pas toujours de récupérer tes données, par exemple pas après une réinstallation sur iPhone (détails dans la [politique de confidentialité](datenschutz.html#backups-und-teilen)). Nous n’avons aucune influence sur ce point et ne garantissons aucune restauration. Avec Pro, tu peux en plus créer un fichier de sauvegarde. Tu peux le restaurer dans toutes les versions. C’est à toi de décider si et comment tu utilises ces possibilités. Si des sessions ou d’autres données sont perdues, par exemple lors de la suppression ou de la réinstallation de l’app, de la réinitialisation de l’appareil ou d’un changement d’appareil, nous n’en répondons pas conformément au chiffre 12.
+Tu utilises l’app de manière licite et sous ta propre responsabilité. Tes données de collection sont enregistrées localement sur ton appareil. Selon les réglages de ton appareil, elles sont en outre intégrées à la sauvegarde de l’appareil de ton compte Google ou Apple. Cette sauvegarde ne permet pas toujours de récupérer tes données, par exemple pas après une réinstallation sur iPhone (détails dans la [politique de confidentialité](datenschutz.html#backups-und-teilen)). Nous n’avons aucune influence sur ce point et ne garantissons aucune restauration. Avec Pro, tu peux en plus créer un fichier de sauvegarde. Tu peux le restaurer dans toutes les versions. C’est à toi de décider si et comment tu utilises ces possibilités. Si des sessions ou d’autres données sont perdues, par exemple lors de la suppression ou de la réinstallation de l’app, de la réinitialisation de l’appareil ou d’un changement d’appareil, nous n’en répondons pas en cas de négligence légère (chiffre 12).
 
 ## 12. Responsabilité
 
@@ -128,7 +128,7 @@ La manière dont nous traitons les données personnelles est décrite dans la po
 
 ## 15. Modifications des présentes conditions
 
-Nous pouvons modifier ces conditions pour des raisons objectives, par exemple en cas de nouvelles fonctions ou de modification du droit. Nous t’affichons les modifications importantes dans l’app. Tu ne peux ensuite continuer à utiliser l’app qu’après avoir accepté la nouvelle version. Pour un abonnement en cours, la nouvelle version s’applique à partir du prochain renouvellement. Si tu n’es pas d’accord, tu peux résilier l’abonnement avant et l’utiliser aux conditions précédentes jusqu’à la fin de la période payée.
+Nous pouvons modifier ces conditions pour des raisons objectives, par exemple en cas de nouvelles fonctions ou de modification du droit. Nous t’affichons les modifications importantes dans l’app. Si tu n’as pas d’abonnement en cours, tu ne peux ensuite continuer à utiliser l’app qu’après avoir accepté la nouvelle version. Pour un abonnement en cours, la nouvelle version s’applique à partir du prochain renouvellement. Si tu n’es pas d’accord, tu peux résilier l’abonnement avant et l’utiliser aux conditions précédentes jusqu’à la fin de la période payée.
 
 ## 16. Droit applicable et for
 

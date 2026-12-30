@@ -45,6 +45,7 @@ DOCS_DIR = ROOT / "tools" / "docs"
 CHAPTERS = ["start", "scanner", "piles", "sessions", "packs", "buying", "game", "plans", "data", "help"]
 TODAY = dt.date.today().isoformat()
 IOS_APP_ID = "6840055747"
+APPLE_PT = "129882990"  # Provider-Token für Kampagnen (App Store Connect › Analyse), auch in assets/besuch.js
 STORE = {"ios": f"https://apps.apple.com/ch/app/sortup/id{IOS_APP_ID}",
          "android": "https://play.google.com/store/apps/details?id=ch.sortup.scanner"}  # auch in index.html und tools/docs/*/start.md
 
@@ -132,7 +133,7 @@ def head_common(lang, title, desc, url, og_title=None, og_desc=None, og_alt=None
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0F1020">
 <meta name="color-scheme" content="dark">
-<meta name="apple-itunes-app" content="app-id={IOS_APP_ID}">
+<meta name="apple-itunes-app" content="app-id={IOS_APP_ID}, affiliate-data=pt={APPLE_PT}&amp;ct=web-banner&amp;mt=8">
 <link rel="canonical" href="{SITE}{url}">
 {alternates(url_of)}
 <meta property="og:type" content="{og_type}">
@@ -615,6 +616,7 @@ def docs_page(lang, chap, meta, body, toc, chapters, ui, moods=()):
 {toc_html}
 </div>
 <footer class="dfoot"><div class="in">{foot}</div></footer>
+<script src="/assets/besuch.js"></script>
 <script>window.DOCS_UI = {ui_js};</script>
 <script src="/assets/kit.js"></script>
 <script src="/assets/docs.js"></script>

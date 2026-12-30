@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: 26 December 2026.
+Last updated: 30 December 2026.
 
 ## 1. Scope and provider
 
@@ -24,20 +24,20 @@ We grant you a simple, non-transferable right to use the app on your devices for
 - read out card or price data from the app by automated means and redistribute it;
 - circumvent technical protection or usage restrictions.
 
-You may use your own exports and backup files for your purposes. All rights to the app remain with us.
+You may use your own exports and backup files for your purposes. The rights to the app belong to us or to the respective rights holders, for example in the case of open-source software.
 
 ## 4. Subscriptions and purchases
 
 - Purchases are made exclusively via Google Play or the App Store. The prices in CHF shown there apply.
 - Pro and Business are available as subscriptions with a weekly, monthly or yearly term. Discounts may apply to longer terms. The term, price, payment method and any discounts are shown to you in the store before you subscribe and apply as stated there.
 - A subscription renews automatically for the same term unless you cancel it in good time before it expires. You cancel in the subscription settings of your Google or Apple account. The notice period is governed by the rules of the respective store. After cancelling, you can keep using the subscription until the end of the term already paid for.
-- We may offer trial periods via promo codes. A subscription you start with such a code renews at a charge after the free period unless you cancel it in the store beforehand. What applies after they expire is shown to you in the store when you redeem them. You can use a free period via promo code only once. Promo codes may be limited in time, we may end a promotion at any time, and they cannot be exchanged for money.
+- We may offer trial periods via promo codes. A subscription you start with such a code renews at a charge after the free period unless you cancel it in the store beforehand. What applies after they expire is shown to you in the store when you redeem them. A promo code is only valid if you have never had a SortUp subscription, unless we state otherwise for the promotion. A free period via promo code is available only once per person. Promo codes may be limited in time, we may end a promotion at any time, and they cannot be exchanged for money. A free period that is already running continues until it ends.
 - Price changes for running subscriptions follow the procedure of the respective store. You will be informed beforehand.
 - A purchase only applies in the store where you made it. Switching between Android and iOS does not transfer the subscription. You can restore purchases on new devices with the same store account.
 
 ## 5. Refunds
 
-Refunds are handled by Google or Apple in accordance with their policies. On Google Play we can also issue a refund ourselves in justified cases; with Apple only Apple can do so. In Switzerland there is no statutory right of withdrawal for online purchases. Rights of withdrawal or refund granted to you by the stores, the pro rata refund under section 10 and mandatory statutory claims, remain reserved.
+Refunds are handled by Google or Apple in accordance with their policies. On Google Play we can also issue a refund ourselves in justified cases; with Apple only Apple can do so. In Switzerland there is in principle no statutory right of withdrawal for ordinary online purchases. Rights of withdrawal or refund granted to you by the stores, the pro rata refund under section 10 and mandatory statutory claims, remain reserved.
 
 ## 6. Age and minors
 
@@ -45,7 +45,7 @@ SortUp is intended for people aged 16 and over. Anyone who is not yet of age may
 
 ## 7. Price estimates without guarantee
 
-The prices in SortUp are automatically calculated estimates. They are set rather cautiously and are meant to help you pre-sort cards quickly. They are not a binding valuation, not an offer to buy or sell and not investment advice. The offer in buying mode (Business) is also only a suggestion. You alone decide which prices you agree with your customers.
+The prices in SortUp are automatically calculated estimates. They are meant to help you pre-sort cards quickly. They are not a binding valuation, not an offer to buy or sell and not investment advice. The offer in buying mode (Business) is also only a suggestion. You alone decide which prices you agree with your customers.
 
 **How the estimate is made**
 
@@ -83,18 +83,18 @@ SortUp is an independent tool for collectors and dealers. It is not an official 
 - **Yu-Gi-Oh!:** SortUp is not affiliated with Konami or other rights holders of Yu-Gi-Oh! and is neither endorsed nor reviewed by them.
 - **Pokémon:** SortUp is not affiliated with Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company and is neither endorsed nor reviewed by them.
 - "Yu-Gi-Oh!", "Pokémon", card, set and rarity names and the associated logos are trademarks or protected designations of their owners.
-- We only use these designations to the extent necessary to describe and identify cards. SortUp does not show any card images or logos of the rights holders and does not use their trademarks in its own name or logo.
+- We only use these designations to the extent necessary to describe and identify cards. The app does not show any card images or logos of the rights holders, and we do not use their trademarks in our own name or logo.
 - The same applies to Cardmarket, TCGplayer, YGOPRODeck and TCGdex: we name them as data sources but are not affiliated with them.
 
 Rights holders who wish to object to any content can reach us at <support@sortup.ch>.
 
 ## 10. Availability and further development
 
-We strive for trouble-free operation but do not guarantee uninterrupted availability, in particular not for third-party data sources and stores. We may further develop the app and change functions as long as the functions of your subscription listed in section 2 are retained. If we discontinue the app, we will announce this at least 30 days in advance and end the automatic renewal of subscriptions. If an essential function of a paid subscription is permanently lost or we discontinue the app, you can end your subscription. For periods already paid but not used, we will refund you the pro rata amount, via the store where it permits this, otherwise by other means.
+We strive for trouble-free operation but do not guarantee uninterrupted availability, in particular not for third-party data sources and stores. We may further develop the app and change functions as long as the functions of your subscription listed in section 2 are retained. If we discontinue the app, we will announce this at least 30 days in advance and end the automatic renewal of subscriptions. If we have to discontinue it sooner, for example because of an authority, a store or a rights holder, we will inform you as quickly as possible. If an essential function of a paid subscription is permanently lost or we discontinue the app, you can end your subscription. For periods already paid but not used, we will refund you the pro rata amount, via the store where it permits this, otherwise by other means.
 
 ## 11. Your responsibility
 
-You use the app lawfully and at your own risk. Your collection data are stored locally on your device. Depending on your device settings, they are also included in the device backup of your Google or Apple account. This backup does not always bring your data back, for example not after reinstalling on the iPhone (details in the [privacy policy](datenschutz.html#backups-und-teilen)). We have no influence on this and do not guarantee any restoration. With Pro you can additionally create a backup file. You can restore it in every version. Whether and how you use these options is up to you. If sessions or other data are lost, for example when deleting or reinstalling the app, resetting the device or switching devices, we are not liable for this in accordance with section 12.
+You use the app lawfully and at your own risk. Your collection data are stored locally on your device. Depending on your device settings, they are also included in the device backup of your Google or Apple account. This backup does not always bring your data back, for example not after reinstalling on the iPhone (details in the [privacy policy](datenschutz.html#backups-und-teilen)). We have no influence on this and do not guarantee any restoration. With Pro you can additionally create a backup file. You can restore it in every version. Whether and how you use these options is up to you. If sessions or other data are lost, for example when deleting or reinstalling the app, resetting the device or switching devices, we are not liable for this in the event of slight negligence (section 12).
 
 ## 12. Liability
 
@@ -128,7 +128,7 @@ How we handle personal data is set out in the privacy policy at [sortup.ch/daten
 
 ## 15. Changes to these terms
 
-We may change these terms for objective reasons, for example in the case of new functions or changes in the law. We will show you material changes in the app. You can then only continue using the app once you have agreed to the new version. For a running subscription, the new version applies from the next renewal. If you do not agree, you can cancel the subscription beforehand and use it under the previous terms until the end of the paid term.
+We may change these terms for objective reasons, for example in the case of new functions or changes in the law. We will show you material changes in the app. If you have no running subscription, you can then only continue using the app once you have agreed to the new version. For a running subscription, the new version applies from the next renewal. If you do not agree, you can cancel the subscription beforehand and use it under the previous terms until the end of the paid term.
 
 ## 16. Applicable law and place of jurisdiction
 
